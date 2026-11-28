@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-28T18:18:14.329Z",
- "odds_generated_at": "2026-11-28T18:18:06.617Z",
+ "generated_at": "2026-11-28T20:18:13.313Z",
+ "odds_generated_at": "2026-11-28T20:18:03.233Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "California Golden Bears @ Minnesota Golden Gophers",
-   "commence_time": "2026-11-29T01:00:00Z",
+   "game": "Tennessee Tech Golden Eagles @ Eastern Kentucky Colonels",
+   "commence_time": "2026-11-28T21:00:00Z",
    "market": "h2h",
-   "bet": "Minnesota Golden Gophers moneyline",
+   "bet": "Tennessee Tech Golden Eagles moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
+    "book": "theScore Bet",
     "price": "-240"
    },
    "worst": {
@@ -42,56 +42,38 @@
   },
   {
    "sport": "College Football",
-   "game": "Coastal Carolina Chanticleers @ James Madison Dukes",
-   "commence_time": "2026-11-28T19:00:00Z",
-   "market": "totals",
-   "bet": "Over 54.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 18.03,
-   "implied_gap_pts": 5
-  },
-  {
-   "sport": "NHL",
-   "game": "Toronto Maple Leafs @ Pittsburgh Penguins",
-   "commence_time": "2026-11-29T00:10:00Z",
-   "market": "spreads",
-   "bet": "Pittsburgh Penguins -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+195"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+160"
-   },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ Morgan St Bears",
-   "commence_time": "2026-11-28T19:00:00Z",
+   "game": "USC Trojans @ UCLA Bruins",
+   "commence_time": "2026-11-28T20:30:00Z",
    "market": "h2h",
-   "bet": "Morgan St Bears moneyline",
+   "bet": "USC Trojans moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-130"
+    "price": "-170"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-157"
+    "book": "Hard Rock Bet",
+    "price": "-210"
    },
-   "extra_profit_per_100": 13.23,
+   "extra_profit_per_100": 11.2,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "NBA",
+   "game": "Orlando Magic @ Washington Wizards",
+   "commence_time": "2026-11-28T22:10:00Z",
+   "market": "h2h",
+   "bet": "Washington Wizards moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+170"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 30,
    "implied_gap_pts": 4.6
   },
   {
@@ -113,6 +95,60 @@
    "implied_gap_pts": 4.5
   },
   {
+   "sport": "NHL",
+   "game": "Montréal Canadiens @ Vegas Golden Knights",
+   "commence_time": "2026-11-28T21:10:00Z",
+   "market": "spreads",
+   "bet": "Montréal Canadiens +1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "-230"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-286"
+   },
+   "extra_profit_per_100": 8.51,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Tennessee Tech Golden Eagles @ Eastern Kentucky Colonels",
+   "commence_time": "2026-11-28T21:00:00Z",
+   "market": "spreads",
+   "bet": "Tennessee Tech Golden Eagles -6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-121"
+   },
+   "extra_profit_per_100": 15.4,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "NBA",
+   "game": "Orlando Magic @ Washington Wizards",
+   "commence_time": "2026-11-28T22:10:00Z",
+   "market": "h2h",
+   "bet": "Orlando Magic moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-166"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-200"
+   },
+   "extra_profit_per_100": 10.24,
+   "implied_gap_pts": 4.3
+  },
+  {
    "sport": "College Basketball",
    "game": "Rider Broncs @ Army Knights",
    "commence_time": "2026-11-29T00:00:00Z",
@@ -132,49 +168,13 @@
   },
   {
    "sport": "College Basketball",
-   "game": "California Golden Bears @ Minnesota Golden Gophers",
-   "commence_time": "2026-11-29T01:00:00Z",
-   "market": "h2h",
-   "bet": "California Golden Bears moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+240"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+198"
-   },
-   "extra_profit_per_100": 42,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "NHL",
-   "game": "Washington Capitals @ St Louis Blues",
-   "commence_time": "2026-11-29T00:10:00Z",
+   "game": "Buffalo Bulls @ Towson Tigers",
+   "commence_time": "2026-11-28T20:30:00Z",
    "market": "spreads",
-   "bet": "Washington Capitals -1.5",
+   "bet": "Buffalo Bulls +4.5",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "+210"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+175"
-   },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "VMI Keydets @ Richmond Spiders",
-   "commence_time": "2026-11-28T23:00:00Z",
-   "market": "spreads",
-   "bet": "VMI Keydets +14.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
+    "book": "BetMGM",
     "price": "-102"
    },
    "worst": {
