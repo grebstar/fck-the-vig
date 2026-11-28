@@ -1,44 +1,152 @@
 {
- "generated_at": "2026-11-28T22:18:24.164Z",
- "odds_generated_at": "2026-11-28T22:18:11.473Z",
+ "generated_at": "2026-11-28T23:39:02.826Z",
+ "odds_generated_at": "2026-11-28T23:38:49.909Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NBA",
-   "game": "Indiana Pacers @ Chicago Bulls",
-   "commence_time": "2026-11-29T01:10:00Z",
+   "sport": "College Basketball",
+   "game": "Saint Joseph's Hawks @ Monmouth Hawks",
+   "commence_time": "2026-11-29T00:00:00Z",
    "market": "h2h",
-   "bet": "Chicago Bulls moneyline",
+   "bet": "Saint Joseph's Hawks moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "+110"
+    "book": "DraftKings",
+    "price": "-198"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-107"
+    "price": "-265"
    },
-   "extra_profit_per_100": 16.54,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 12.77,
+   "implied_gap_pts": 6.2
+  },
+  {
+   "sport": "NFL",
+   "game": "Las Vegas Raiders @ Cleveland Browns",
+   "commence_time": "2026-11-30T01:20:00Z",
+   "market": "h2h",
+   "bet": "Las Vegas Raiders moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+238"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+185"
+   },
+   "extra_profit_per_100": 53,
+   "implied_gap_pts": 5.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Nashville Predators @ Detroit Red Wings",
+   "commence_time": "2026-11-29T00:10:00Z",
+   "market": "spreads",
+   "bet": "Detroit Red Wings +1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "BetMGM",
+    "price": "-235"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-305"
+   },
+   "extra_profit_per_100": 9.76,
+   "implied_gap_pts": 5.2
+  },
+  {
+   "sport": "NFL",
+   "game": "Las Vegas Raiders @ Cleveland Browns",
+   "commence_time": "2026-11-30T01:20:00Z",
+   "market": "h2h",
+   "bet": "Cleveland Browns moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "-230"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-292"
+   },
+   "extra_profit_per_100": 9.23,
+   "implied_gap_pts": 4.8
   },
   {
    "sport": "College Basketball",
-   "game": "Stonehill Skyhawks @ Notre Dame Fighting Irish",
+   "game": "California Golden Bears @ Minnesota Golden Gophers",
    "commence_time": "2026-11-29T01:00:00Z",
-   "market": "spreads",
-   "bet": "Stonehill Skyhawks +29.5",
+   "market": "h2h",
+   "bet": "Minnesota Golden Gophers moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-102"
+    "price": "-255"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-120"
+    "price": "-325"
    },
-   "extra_profit_per_100": 14.71,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 8.45,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Saint Joseph's Hawks @ Monmouth Hawks",
+   "commence_time": "2026-11-29T00:00:00Z",
+   "market": "h2h",
+   "bet": "Monmouth Hawks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+200"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+164"
+   },
+   "extra_profit_per_100": 36,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Washington Capitals @ St Louis Blues",
+   "commence_time": "2026-11-29T00:10:00Z",
+   "market": "spreads",
+   "bet": "Washington Capitals -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+168"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 28,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "NHL",
+   "game": "Nashville Predators @ Detroit Red Wings",
+   "commence_time": "2026-11-29T00:10:00Z",
+   "market": "spreads",
+   "bet": "Nashville Predators -1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+235"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+195"
+   },
+   "extra_profit_per_100": 40,
+   "implied_gap_pts": 4
   },
   {
    "sport": "NHL",
@@ -59,130 +167,22 @@
    "implied_gap_pts": 4
   },
   {
-   "sport": "College Football",
-   "game": "Oregon State Beavers @ Fresno State Bulldogs",
-   "commence_time": "2026-11-29T03:00:00Z",
-   "market": "h2h",
-   "bet": "Fresno State Bulldogs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-115"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-135"
-   },
-   "extra_profit_per_100": 12.89,
-   "implied_gap_pts": 4
-  },
-  {
    "sport": "College Basketball",
-   "game": "South Alabama Jaguars @ South Dakota St Jackrabbits",
-   "commence_time": "2026-11-28T23:00:00Z",
-   "market": "h2h",
-   "bet": "South Dakota St Jackrabbits moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-115"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-135"
-   },
-   "extra_profit_per_100": 12.89,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "California Golden Bears @ Minnesota Golden Gophers",
-   "commence_time": "2026-11-29T01:00:00Z",
-   "market": "h2h",
-   "bet": "Minnesota Golden Gophers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-265"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-325"
-   },
-   "extra_profit_per_100": 6.97,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Football",
-   "game": "Pittsburgh Panthers @ California Golden Bears",
-   "commence_time": "2026-11-29T00:30:00Z",
-   "market": "totals",
-   "bet": "Over 47.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 13.27,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Football",
-   "game": "Oregon State Beavers @ Fresno State Bulldogs",
-   "commence_time": "2026-11-29T03:00:00Z",
-   "market": "h2h",
-   "bet": "Oregon State Beavers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+110"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "extra_profit_per_100": 14.76,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "NHL",
-   "game": "Winnipeg Jets @ New Jersey Devils",
-   "commence_time": "2026-11-29T00:10:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 14.09,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "NHL",
-   "game": "Nashville Predators @ Detroit Red Wings",
-   "commence_time": "2026-11-29T00:10:00Z",
+   "game": "Loyola (Chi) Ramblers @ Massachusetts Minutemen",
+   "commence_time": "2026-11-29T18:00:00Z",
    "market": "spreads",
-   "bet": "Nashville Predators +1.5",
-   "books_compared": 6,
+   "bet": "Massachusetts Minutemen +1.5",
+   "books_compared": 4,
    "best": {
-    "book": "BetMGM",
-    "price": "-250"
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-300"
+    "book": "DraftKings",
+    "price": "-117"
    },
-   "extra_profit_per_100": 6.67,
-   "implied_gap_pts": 3.6
+   "extra_profit_per_100": 14.53,
+   "implied_gap_pts": 3.9
   }
  ]
 }
