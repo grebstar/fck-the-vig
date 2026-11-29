@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T08:18:13.157Z",
- "odds_generated_at": "2026-11-29T08:18:03.352Z",
+ "generated_at": "2026-11-29T10:18:13.850Z",
+ "odds_generated_at": "2026-11-29T10:18:04.344Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -10,7 +10,7 @@
    "commence_time": "2026-11-29T21:00:00Z",
    "market": "h2h",
    "bet": "Tarleton State Texans moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "DraftKings",
     "price": "-225"
@@ -21,6 +21,24 @@
    },
    "extra_profit_per_100": 11.65,
    "implied_gap_pts": 6.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Canisius Golden Griffins @ UIC Flames",
+   "commence_time": "2026-11-29T18:30:00Z",
+   "market": "spreads",
+   "bet": "UIC Flames -22.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 5.6
   },
   {
    "sport": "College Basketball",
@@ -38,24 +56,6 @@
     "price": "-152"
    },
    "extra_profit_per_100": 16.18,
-   "implied_gap_pts": 5.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Maine Black Bears @ Niagara Purple Eagles",
-   "commence_time": "2026-11-29T17:00:00Z",
-   "market": "h2h",
-   "bet": "Maine Black Bears moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-132"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-165"
-   },
-   "extra_profit_per_100": 15.15,
    "implied_gap_pts": 5.4
   },
   {
@@ -85,14 +85,32 @@
    "books_compared": 6,
    "best": {
     "book": "DraftKings",
-    "price": "+233"
+    "price": "+234"
    },
    "worst": {
     "book": "BetRivers",
     "price": "+185"
    },
-   "extra_profit_per_100": 48,
+   "extra_profit_per_100": 49,
    "implied_gap_pts": 5.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Canisius Golden Griffins @ UIC Flames",
+   "commence_time": "2026-11-29T18:30:00Z",
+   "market": "spreads",
+   "bet": "Canisius Golden Griffins +22.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+102"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 18.67,
+   "implied_gap_pts": 5
   },
   {
    "sport": "College Basketball",
@@ -100,7 +118,7 @@
    "commence_time": "2026-11-29T21:00:00Z",
    "market": "h2h",
    "bet": "Texas Southern Tigers moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "BetRivers",
     "price": "+230"
@@ -113,40 +131,22 @@
    "implied_gap_pts": 4.8
   },
   {
-   "sport": "NBA",
-   "game": "Atlanta Hawks @ New York Knicks",
-   "commence_time": "2026-11-29T23:10:00Z",
+   "sport": "College Basketball",
+   "game": "Maine Black Bears @ Niagara Purple Eagles",
+   "commence_time": "2026-11-29T17:00:00Z",
    "market": "h2h",
-   "bet": "New York Knicks moneyline",
+   "bet": "Maine Black Bears moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "-200"
+    "book": "DraftKings",
+    "price": "-135"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-250"
+    "price": "-165"
    },
-   "extra_profit_per_100": 10,
+   "extra_profit_per_100": 13.46,
    "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "NBA",
-   "game": "Atlanta Hawks @ New York Knicks",
-   "commence_time": "2026-11-29T23:10:00Z",
-   "market": "h2h",
-   "bet": "Atlanta Hawks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+200"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+165"
-   },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 4.4
   },
   {
    "sport": "NFL",
@@ -161,28 +161,28 @@
    },
    "worst": {
     "book": "DraftKings",
-    "price": "-285"
+    "price": "-286"
    },
-   "extra_profit_per_100": 8.39,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 8.51,
+   "implied_gap_pts": 4.4
   },
   {
    "sport": "College Basketball",
-   "game": "Maine Black Bears @ Niagara Purple Eagles",
-   "commence_time": "2026-11-29T17:00:00Z",
+   "game": "South Dakota St Jackrabbits @ Fresno St Bulldogs",
+   "commence_time": "2026-11-29T23:00:00Z",
    "market": "h2h",
-   "bet": "Niagara Purple Eagles moneyline",
+   "bet": "Fresno St Bulldogs moneyline",
    "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+130"
+    "book": "theScore Bet",
+    "price": "-130"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+110"
+    "book": "Hard Rock Bet",
+    "price": "-155"
    },
-   "extra_profit_per_100": 20,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 12.4,
+   "implied_gap_pts": 4.3
   }
  ]
 }
