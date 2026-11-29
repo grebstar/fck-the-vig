@@ -1,16 +1,34 @@
 {
- "generated_at": "2026-11-29T02:18:12.022Z",
- "odds_generated_at": "2026-11-29T02:18:02.301Z",
+ "generated_at": "2026-11-29T04:18:12.001Z",
+ "odds_generated_at": "2026-11-29T04:18:03.802Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "College Basketball",
+   "game": "Tarleton State Texans @ Texas Southern Tigers",
+   "commence_time": "2026-11-29T21:00:00Z",
+   "market": "h2h",
+   "bet": "Tarleton State Texans moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "-225"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-305"
+   },
+   "extra_profit_per_100": 11.65,
+   "implied_gap_pts": 6.1
+  },
   {
    "sport": "College Basketball",
    "game": "Davidson Wildcats @ Florida Atlantic Owls",
    "commence_time": "2026-11-29T19:00:00Z",
    "market": "h2h",
    "bet": "Davidson Wildcats moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-120"
@@ -23,6 +41,24 @@
    "implied_gap_pts": 5.8
   },
   {
+   "sport": "College Basketball",
+   "game": "Utah State Aggies @ New Mexico Lobos",
+   "commence_time": "2026-11-29T19:00:00Z",
+   "market": "h2h",
+   "bet": "Utah State Aggies moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-122"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-152"
+   },
+   "extra_profit_per_100": 16.18,
+   "implied_gap_pts": 5.4
+  },
+  {
    "sport": "NFL",
    "game": "Las Vegas Raiders @ Cleveland Browns",
    "commence_time": "2026-11-30T01:20:00Z",
@@ -31,14 +67,104 @@
    "books_compared": 6,
    "best": {
     "book": "DraftKings",
-    "price": "+229"
+    "price": "+234"
    },
    "worst": {
     "book": "BetRivers",
     "price": "+185"
    },
-   "extra_profit_per_100": 44,
+   "extra_profit_per_100": 49,
+   "implied_gap_pts": 5.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Tarleton State Texans @ Texas Southern Tigers",
+   "commence_time": "2026-11-29T21:00:00Z",
+   "market": "h2h",
+   "bet": "Texas Southern Tigers moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "BetRivers",
+    "price": "+230"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "+185"
+   },
+   "extra_profit_per_100": 45,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Vermont Catamounts @ Hofstra Pride",
+   "commence_time": "2026-11-29T19:30:00Z",
+   "market": "h2h",
+   "bet": "Vermont Catamounts moneyline",
+   "books_compared": 3,
+   "best": {
+    "book": "DraftKings",
+    "price": "+114"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-106"
+   },
+   "extra_profit_per_100": 19.66,
    "implied_gap_pts": 4.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Davidson Wildcats @ Florida Atlantic Owls",
+   "commence_time": "2026-11-29T19:00:00Z",
+   "market": "h2h",
+   "bet": "Florida Atlantic Owls moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+120"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+100"
+   },
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Vermont Catamounts @ Hofstra Pride",
+   "commence_time": "2026-11-29T19:30:00Z",
+   "market": "h2h",
+   "bet": "Hofstra Pride moneyline",
+   "books_compared": 3,
+   "best": {
+    "book": "FanDuel",
+    "price": "-113"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-135"
+   },
+   "extra_profit_per_100": 14.43,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "NFL",
+   "game": "Las Vegas Raiders @ Cleveland Browns",
+   "commence_time": "2026-11-30T01:20:00Z",
+   "market": "h2h",
+   "bet": "Cleveland Browns moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "-230"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-286"
+   },
+   "extra_profit_per_100": 8.51,
+   "implied_gap_pts": 4.4
   },
   {
    "sport": "NHL",
@@ -57,132 +183,6 @@
    },
    "extra_profit_per_100": 40,
    "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Davidson Wildcats @ Florida Atlantic Owls",
-   "commence_time": "2026-11-29T19:00:00Z",
-   "market": "h2h",
-   "bet": "Florida Atlantic Owls moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "BetRivers",
-    "price": "+118"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+100"
-   },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Vermont Catamounts @ Hofstra Pride",
-   "commence_time": "2026-11-29T19:30:00Z",
-   "market": "h2h",
-   "bet": "Vermont Catamounts moneyline",
-   "books_compared": 3,
-   "best": {
-    "book": "DraftKings",
-    "price": "+120"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+102"
-   },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "NBA",
-   "game": "Orlando Magic @ Detroit Pistons",
-   "commence_time": "2026-11-29T23:10:00Z",
-   "market": "h2h",
-   "bet": "Detroit Pistons moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-175"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-210"
-   },
-   "extra_profit_per_100": 9.52,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "NFL",
-   "game": "Las Vegas Raiders @ Cleveland Browns",
-   "commence_time": "2026-11-30T01:20:00Z",
-   "market": "h2h",
-   "bet": "Cleveland Browns moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "-230"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "-280"
-   },
-   "extra_profit_per_100": 7.77,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "NFL",
-   "game": "New England Patriots @ Los Angeles Chargers",
-   "commence_time": "2026-11-29T21:05:00Z",
-   "market": "h2h",
-   "bet": "Los Angeles Chargers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+155"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+132"
-   },
-   "extra_profit_per_100": 23,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Loyola (Chi) Ramblers @ Massachusetts Minutemen",
-   "commence_time": "2026-11-29T18:00:00Z",
-   "market": "spreads",
-   "bet": "Massachusetts Minutemen +1.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "-117"
-   },
-   "extra_profit_per_100": 14.53,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "NBA",
-   "game": "Orlando Magic @ Detroit Pistons",
-   "commence_time": "2026-11-29T23:10:00Z",
-   "market": "h2h",
-   "bet": "Orlando Magic moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "+176"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "+150"
-   },
-   "extra_profit_per_100": 26,
-   "implied_gap_pts": 3.8
   }
  ]
 }
