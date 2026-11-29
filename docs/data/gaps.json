@@ -1,98 +1,170 @@
 {
- "generated_at": "2026-11-29T12:18:15.711Z",
- "odds_generated_at": "2026-11-29T12:18:05.284Z",
+ "generated_at": "2026-11-29T14:18:15.253Z",
+ "odds_generated_at": "2026-11-29T14:18:07.159Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "College Basketball",
-   "game": "Tarleton State Texans @ Texas Southern Tigers",
-   "commence_time": "2026-11-29T21:00:00Z",
+   "sport": "NFL",
+   "game": "New England Patriots @ Los Angeles Chargers",
+   "commence_time": "2026-11-29T21:05:00Z",
    "market": "h2h",
-   "bet": "Tarleton State Texans moneyline",
+   "bet": "Los Angeles Chargers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+160"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+128"
+   },
+   "extra_profit_per_100": 32,
+   "implied_gap_pts": 5.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Radford Highlanders @ UMass Lowell River Hawks",
+   "commence_time": "2026-11-29T18:00:00Z",
+   "market": "h2h",
+   "bet": "UMass Lowell River Hawks moneyline",
    "books_compared": 5,
    "best": {
+    "book": "FanDuel",
+    "price": "-110"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-137"
+   },
+   "extra_profit_per_100": 17.92,
+   "implied_gap_pts": 5.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Colgate Raiders @ Merrimack Warriors",
+   "commence_time": "2026-11-29T17:00:00Z",
+   "market": "h2h",
+   "bet": "Colgate Raiders moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "+105"
+   },
+   "worst": {
     "book": "DraftKings",
-    "price": "-225"
+    "price": "-118"
+   },
+   "extra_profit_per_100": 20.25,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UTSA Roadrunners @ SIU-Edwardsville Cougars",
+   "commence_time": "2026-11-29T21:00:00Z",
+   "market": "spreads",
+   "bet": "SIU-Edwardsville Cougars +1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetMGM",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 18.32,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Colgate Raiders @ Merrimack Warriors",
+   "commence_time": "2026-11-29T17:00:00Z",
+   "market": "h2h",
+   "bet": "Merrimack Warriors moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 18.04,
+   "implied_gap_pts": 5.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Radford Highlanders @ UMass Lowell River Hawks",
+   "commence_time": "2026-11-29T18:00:00Z",
+   "market": "spreads",
+   "bet": "Radford Highlanders +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-122"
+   },
+   "extra_profit_per_100": 18.03,
+   "implied_gap_pts": 5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Memphis Tigers @ Dayton Flyers",
+   "commence_time": "2026-11-29T18:00:00Z",
+   "market": "h2h",
+   "bet": "Memphis Tigers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-240"
    },
    "worst": {
     "book": "BetRivers",
     "price": "-305"
    },
-   "extra_profit_per_100": 11.65,
-   "implied_gap_pts": 6.1
+   "extra_profit_per_100": 8.88,
+   "implied_gap_pts": 4.7
   },
   {
    "sport": "College Basketball",
-   "game": "Utah State Aggies @ New Mexico Lobos",
-   "commence_time": "2026-11-29T19:00:00Z",
-   "market": "h2h",
-   "bet": "Utah State Aggies moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-122"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-152"
-   },
-   "extra_profit_per_100": 16.18,
-   "implied_gap_pts": 5.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "South Florida Bulls @ Saint Louis Billikens",
-   "commence_time": "2026-11-29T20:30:00Z",
-   "market": "h2h",
-   "bet": "Saint Louis Billikens moneyline",
+   "game": "Loyola (Chi) Ramblers @ Massachusetts Minutemen",
+   "commence_time": "2026-11-29T18:00:00Z",
+   "market": "spreads",
+   "bet": "Massachusetts Minutemen +1.5",
    "books_compared": 6,
    "best": {
     "book": "DraftKings",
-    "price": "-205"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-265"
-   },
-   "extra_profit_per_100": 11.04,
-   "implied_gap_pts": 5.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Tarleton State Texans @ Texas Southern Tigers",
-   "commence_time": "2026-11-29T21:00:00Z",
-   "market": "h2h",
-   "bet": "Texas Southern Tigers moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+230"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "+185"
-   },
-   "extra_profit_per_100": 45,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Maine Black Bears @ Niagara Purple Eagles",
-   "commence_time": "2026-11-29T17:00:00Z",
-   "market": "h2h",
-   "bet": "Maine Black Bears moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-135"
+    "price": "-104"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-165"
+    "price": "-125"
    },
-   "extra_profit_per_100": 13.46,
-   "implied_gap_pts": 4.8
+   "extra_profit_per_100": 16.15,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Radford Highlanders @ UMass Lowell River Hawks",
+   "commence_time": "2026-11-29T18:00:00Z",
+   "market": "spreads",
+   "bet": "UMass Lowell River Hawks -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
   },
   {
    "sport": "College Basketball",
@@ -111,78 +183,6 @@
    },
    "extra_profit_per_100": 16.67,
    "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "South Dakota St Jackrabbits @ Fresno St Bulldogs",
-   "commence_time": "2026-11-29T23:00:00Z",
-   "market": "h2h",
-   "bet": "Fresno St Bulldogs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-130"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-155"
-   },
-   "extra_profit_per_100": 12.4,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Utah State Aggies @ New Mexico Lobos",
-   "commence_time": "2026-11-29T19:00:00Z",
-   "market": "h2h",
-   "bet": "New Mexico Lobos moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+120"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+102"
-   },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Vermont Catamounts @ Hofstra Pride",
-   "commence_time": "2026-11-29T19:30:00Z",
-   "market": "h2h",
-   "bet": "Vermont Catamounts moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-107"
-   },
-   "extra_profit_per_100": 16.54,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "NBA",
-   "game": "Orlando Magic @ Detroit Pistons",
-   "commence_time": "2026-11-29T23:10:00Z",
-   "market": "spreads",
-   "bet": "Detroit Pistons -4.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-118"
-   },
-   "extra_profit_per_100": 15.25,
-   "implied_gap_pts": 4.1
   }
  ]
 }
