@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T00:07:36.861Z",
- "odds_generated_at": "2026-11-30T00:07:28.144Z",
+ "generated_at": "2026-11-30T00:18:12.292Z",
+ "odds_generated_at": "2026-11-30T00:18:02.775Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -136,7 +136,7 @@
    "commence_time": "2026-12-01T00:00:00Z",
    "market": "totals",
    "bet": "Over 6.5",
-   "books_compared": 5,
+   "books_compared": 4,
    "best": {
     "book": "theScore Bet",
     "price": "+115"
