@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-30T08:18:11.746Z",
- "odds_generated_at": "2026-11-30T08:18:02.992Z",
+ "generated_at": "2026-11-30T10:18:16.362Z",
+ "odds_generated_at": "2026-11-30T10:18:05.277Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "NHL",
    "game": "Ottawa Senators @ Nashville Predators",
-   "commence_time": "2026-11-30T18:00:00Z",
+   "commence_time": "2026-11-30T18:10:00Z",
    "market": "spreads",
    "bet": "Ottawa Senators -1.5",
    "books_compared": 6,
@@ -25,7 +25,7 @@
   {
    "sport": "NHL",
    "game": "Chicago Blackhawks @ Winnipeg Jets",
-   "commence_time": "2026-12-01T00:30:00Z",
+   "commence_time": "2026-12-01T00:40:00Z",
    "market": "h2h",
    "bet": "Chicago Blackhawks moneyline",
    "books_compared": 6,
@@ -39,6 +39,60 @@
    },
    "extra_profit_per_100": 40,
    "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Florida A&M Rattlers @ Kennesaw St Owls",
+   "commence_time": "2026-12-01T00:00:00Z",
+   "market": "spreads",
+   "bet": "Florida A&M Rattlers +26.5",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "-117"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-137"
+   },
+   "extra_profit_per_100": 12.48,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Montana St Bobcats @ South Dakota Coyotes",
+   "commence_time": "2026-12-01T01:00:00Z",
+   "market": "h2h",
+   "bet": "Montana St Bobcats moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-192"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-230"
+   },
+   "extra_profit_per_100": 8.6,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Florida A&M Rattlers @ Kennesaw St Owls",
+   "commence_time": "2026-12-01T00:00:00Z",
+   "market": "spreads",
+   "bet": "Kennesaw St Owls -26.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetRivers",
+    "price": "+112"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-104"
+   },
+   "extra_profit_per_100": 15.85,
+   "implied_gap_pts": 3.8
   },
   {
    "sport": "NFL",
@@ -61,7 +115,7 @@
   {
    "sport": "NHL",
    "game": "Montréal Canadiens @ Utah Mammoth",
-   "commence_time": "2026-12-01T02:30:00Z",
+   "commence_time": "2026-12-01T02:40:00Z",
    "market": "spreads",
    "bet": "Utah Mammoth +1.5",
    "books_compared": 3,
@@ -79,7 +133,7 @@
   {
    "sport": "NHL",
    "game": "Columbus Blue Jackets @ Pittsburgh Penguins",
-   "commence_time": "2026-12-01T00:00:00Z",
+   "commence_time": "2026-12-01T00:10:00Z",
    "market": "spreads",
    "bet": "Pittsburgh Penguins -1.5",
    "books_compared": 5,
@@ -95,94 +149,40 @@
    "implied_gap_pts": 3.5
   },
   {
-   "sport": "College Basketball",
-   "game": "SE Missouri St Redhawks @ Wichita St Shockers",
-   "commence_time": "2026-12-01T00:30:00Z",
-   "market": "spreads",
-   "bet": "Wichita St Shockers -19.5",
+   "sport": "NBA",
+   "game": "Boston Celtics @ Dallas Mavericks",
+   "commence_time": "2026-12-01T01:10:00Z",
+   "market": "h2h",
+   "bet": "Boston Celtics moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-112"
+    "book": "theScore Bet",
+    "price": "-145"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-129"
+    "price": "-167"
    },
-   "extra_profit_per_100": 11.77,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 9.09,
+   "implied_gap_pts": 3.4
   },
   {
-   "sport": "NBA",
-   "game": "Washington Wizards @ Charlotte Hornets",
-   "commence_time": "2026-12-01T00:10:00Z",
-   "market": "spreads",
-   "bet": "Washington Wizards +3.5",
+   "sport": "College Basketball",
+   "game": "SE Missouri St Redhawks @ Wichita St Shockers",
+   "commence_time": "2026-12-01T00:30:00Z",
+   "market": "totals",
+   "bet": "Over 150.5",
    "books_compared": 5,
    "best": {
     "book": "theScore Bet",
-    "price": "-105"
+    "price": "+100"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-120"
+    "price": "-114"
    },
-   "extra_profit_per_100": 11.91,
+   "extra_profit_per_100": 12.28,
    "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NHL",
-   "game": "Ottawa Senators @ Nashville Predators",
-   "commence_time": "2026-11-30T18:00:00Z",
-   "market": "spreads",
-   "bet": "Nashville Predators +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-210"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-245"
-   },
-   "extra_profit_per_100": 6.8,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Chicago St Cougars @ Evansville Purple Aces",
-   "commence_time": "2026-12-01T01:00:00Z",
-   "market": "h2h",
-   "bet": "Chicago St Cougars moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+300"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+255"
-   },
-   "extra_profit_per_100": 45,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "SE Missouri St Redhawks @ Wichita St Shockers",
-   "commence_time": "2026-12-01T00:30:00Z",
-   "market": "spreads",
-   "bet": "SE Missouri St Redhawks +19.5",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "-108"
-   },
-   "extra_profit_per_100": 12.41,
-   "implied_gap_pts": 3.1
   }
  ]
 }
