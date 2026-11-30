@@ -1,45 +1,9 @@
 {
- "generated_at": "2026-11-29T22:18:15.483Z",
- "odds_generated_at": "2026-11-29T22:18:05.542Z",
+ "generated_at": "2026-11-30T00:07:36.861Z",
+ "odds_generated_at": "2026-11-30T00:07:28.144Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "Drake Bulldogs @ North Texas Mean Green",
-   "commence_time": "2026-11-29T23:30:00Z",
-   "market": "spreads",
-   "bet": "North Texas Mean Green -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Drake Bulldogs @ North Texas Mean Green",
-   "commence_time": "2026-11-29T23:30:00Z",
-   "market": "h2h",
-   "bet": "North Texas Mean Green moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-115"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-136"
-   },
-   "extra_profit_per_100": 13.43,
-   "implied_gap_pts": 4.1
-  },
   {
    "sport": "NHL",
    "game": "Ottawa Senators @ Nashville Predators",
@@ -77,42 +41,6 @@
    "implied_gap_pts": 3.9
   },
   {
-   "sport": "College Basketball",
-   "game": "Incarnate Word Cardinals @ Grand Canyon Antelopes",
-   "commence_time": "2026-11-30T01:00:00Z",
-   "market": "spreads",
-   "bet": "Grand Canyon Antelopes -30.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 13.27,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Drake Bulldogs @ North Texas Mean Green",
-   "commence_time": "2026-11-29T23:30:00Z",
-   "market": "h2h",
-   "bet": "Drake Bulldogs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+110"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "extra_profit_per_100": 14.76,
-   "implied_gap_pts": 3.6
-  },
-  {
    "sport": "NHL",
    "game": "Columbus Blue Jackets @ Pittsburgh Penguins",
    "commence_time": "2026-12-01T00:00:00Z",
@@ -129,6 +57,42 @@
    },
    "extra_profit_per_100": 30,
    "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Incarnate Word Cardinals @ Grand Canyon Antelopes",
+   "commence_time": "2026-11-30T01:00:00Z",
+   "market": "totals",
+   "bet": "Under 151.5",
+   "books_compared": 3,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Chicago Blackhawks @ Winnipeg Jets",
+   "commence_time": "2026-12-01T00:30:00Z",
+   "market": "spreads",
+   "bet": "Winnipeg Jets -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
   },
   {
    "sport": "NHL",
@@ -150,39 +114,75 @@
   },
   {
    "sport": "NHL",
-   "game": "Columbus Blue Jackets @ Pittsburgh Penguins",
+   "game": "Carolina Hurricanes @ New York Rangers",
    "commence_time": "2026-12-01T00:00:00Z",
    "market": "spreads",
-   "bet": "Columbus Blue Jackets +1.5",
+   "bet": "Carolina Hurricanes -1.5",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-235"
+    "book": "DraftKings",
+    "price": "+130"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-275"
+    "book": "BetMGM",
+    "price": "+115"
    },
-   "extra_profit_per_100": 6.19,
-   "implied_gap_pts": 3.2
+   "extra_profit_per_100": 15,
+   "implied_gap_pts": 3
   },
   {
    "sport": "NHL",
-   "game": "Chicago Blackhawks @ Winnipeg Jets",
-   "commence_time": "2026-12-01T00:30:00Z",
+   "game": "Carolina Hurricanes @ New York Rangers",
+   "commence_time": "2026-12-01T00:00:00Z",
    "market": "totals",
    "bet": "Over 6.5",
    "books_compared": 5,
    "best": {
-    "book": "DraftKings",
-    "price": "+110"
+    "book": "theScore Bet",
+    "price": "+115"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-103"
+    "price": "+102"
    },
-   "extra_profit_per_100": 12.91,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 13,
+   "implied_gap_pts": 3
+  },
+  {
+   "sport": "NFL",
+   "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+   "commence_time": "2026-12-01T01:15:00Z",
+   "market": "h2h",
+   "bet": "Carolina Panthers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+150"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+133"
+   },
+   "extra_profit_per_100": 17,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Carolina Hurricanes @ New York Rangers",
+   "commence_time": "2026-12-01T00:00:00Z",
+   "market": "spreads",
+   "bet": "New York Rangers +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "-140"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-158"
+   },
+   "extra_profit_per_100": 8.14,
+   "implied_gap_pts": 2.9
   }
  ]
 }
