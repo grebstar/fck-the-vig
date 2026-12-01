@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T10:51:28.090Z",
- "odds_generated_at": "2026-12-01T10:51:18.513Z",
+ "generated_at": "2026-12-01T12:18:14.708Z",
+ "odds_generated_at": "2026-12-01T12:18:04.149Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -64,35 +64,17 @@
    "commence_time": "2026-12-02T00:00:00Z",
    "market": "h2h",
    "bet": "Jacksonville St Gamecocks moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-156"
+    "book": "theScore Bet",
+    "price": "-155"
    },
    "worst": {
     "book": "BetRivers",
     "price": "-195"
    },
-   "extra_profit_per_100": 12.82,
-   "implied_gap_pts": 5.2
-  },
-  {
-   "sport": "NBA",
-   "game": "New York Knicks @ Chicago Bulls",
-   "commence_time": "2026-12-02T01:10:00Z",
-   "market": "spreads",
-   "bet": "New York Knicks -8.5",
-   "books_compared": 4,
-   "best": {
-    "book": "BetMGM",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 18.03,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 13.24,
+   "implied_gap_pts": 5.3
   },
   {
    "sport": "College Basketball",
@@ -114,6 +96,24 @@
   },
   {
    "sport": "College Basketball",
+   "game": "Southern Indiana Screaming Eagles @ West Georgia Wolves",
+   "commence_time": "2026-12-01T16:00:00Z",
+   "market": "totals",
+   "bet": "Over 148.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetMGM",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 15.24,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
    "game": "Belmont Bruins @ Western Kentucky Hilltoppers",
    "commence_time": "2026-12-02T00:30:00Z",
    "market": "spreads",
@@ -132,6 +132,42 @@
   },
   {
    "sport": "College Basketball",
+   "game": "Hawai'i Rainbow Warriors @ San Diego Toreros",
+   "commence_time": "2026-12-02T02:30:00Z",
+   "market": "h2h",
+   "bet": "San Diego Toreros moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-215"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-265"
+   },
+   "extra_profit_per_100": 8.77,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Southern Indiana Screaming Eagles @ West Georgia Wolves",
+   "commence_time": "2026-12-01T16:00:00Z",
+   "market": "totals",
+   "bet": "Under 148.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetRivers",
+    "price": "+102"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 15.04,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
    "game": "Belmont Bruins @ Western Kentucky Hilltoppers",
    "commence_time": "2026-12-02T00:30:00Z",
    "market": "spreads",
@@ -147,42 +183,6 @@
    },
    "extra_profit_per_100": 15.04,
    "implied_gap_pts": 4
-  },
-  {
-   "sport": "NHL",
-   "game": "Dallas Stars @ Seattle Kraken",
-   "commence_time": "2026-12-02T02:50:00Z",
-   "market": "spreads",
-   "bet": "Seattle Kraken +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-160"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-190"
-   },
-   "extra_profit_per_100": 9.87,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Drexel Dragons @ Old Dominion Monarchs",
-   "commence_time": "2026-12-02T00:00:00Z",
-   "market": "h2h",
-   "bet": "Old Dominion Monarchs moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-220"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-265"
-   },
-   "extra_profit_per_100": 7.71,
-   "implied_gap_pts": 3.9
   }
  ]
 }
