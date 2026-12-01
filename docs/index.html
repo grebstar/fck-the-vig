@@ -63,7 +63,7 @@
   </section>
 
   <section id="gate" class="panel panel-gate" aria-labelledby="gateTitle">
-    <p class="eyebrow">Free account · 21+</p>
+    <p class="eyebrow">Free account · 18+/21+</p>
     <h2 id="gateTitle" class="panel-title">Sign up free to see every price</h2>
     <ul class="gate-list">
       <li><b>Every game and player prop</b> across the sportsbooks and prediction markets in your state, side by side.</li>
@@ -173,16 +173,16 @@
   <p><button class="link-btn foot-know" data-know="">Good to know: how fresh the odds are, when props show up, and what we can't show yet</button></p>
   <p><b>How payouts are calculated.</b> Standard parlays pay the product of each leg's price, so that's what we show for every book. Prediction-market prices are after their trading fees. Same-game parlays and boosts aren't reflected. Always confirm the price in the app before you bet.</p>
   <p>Odds via <a href="https://the-odds-api.com" target="_blank" rel="noopener">The Odds API</a> and <a href="https://kalshi.com" target="_blank" rel="noopener">Kalshi</a> · results from ESPN box scores · <button class="link-btn" id="aboutData">Where each platform is legal or blocked, by state (sources)</button> · <button class="link-btn" id="privacyLink">Privacy</button></p>
-  <p class="rg">21+ (18+ on some prediction markets). Gambling problem? Call 1-800-GAMBLER.</p>
+  <p class="rg">18+/21+. Minimum age depends on the platform. Gambling problem? Call 1-800-GAMBLER.</p>
   <p class="rg">© 2026 GrebStar Ventures LLC. Screw the Vig is operated by GrebStar Ventures LLC.</p>
 </footer>
 
 <dialog id="ageDialog" class="modal">
   <form method="dialog" class="modal-card">
-    <h3>Are you 21 or older?</h3>
-    <p class="muted">Screw the Vig compares sports betting odds. It's only for adults 21 and older (18+ on some prediction markets). We don't take bets; you place them with the sportsbook.</p>
-    <div id="ageBtns" class="modal-actions age-btns"><button class="link-btn" data-age="no" type="button">I'm under 21</button><button class="cta" data-age="yes" type="button">I'm 21 or older</button></div>
-    <p id="ageNo" class="note warn" hidden><strong>Sorry, this app is only for adults 21 and older.</strong></p>
+    <h3>Are you 18 or older?</h3>
+    <p class="muted">Screw the Vig compares sports betting odds. 18+/21+: minimum age depends on the platform (sportsbooks are 21+ in most states; some prediction markets allow 18+). We don't take bets; you place them with the sportsbook or market.</p>
+    <div id="ageBtns" class="modal-actions age-btns"><button class="link-btn" data-age="no" type="button">I'm under 18</button><button class="cta" data-age="yes" type="button">I'm 18 or older</button></div>
+    <p id="ageNo" class="note warn" hidden><strong>Sorry, this app is only for adults 18 and older.</strong></p>
     <p class="rg">Gambling problem? Call <a href="tel:18004262537">1-800-GAMBLER</a>.</p>
   </form>
 </dialog>
@@ -243,7 +243,7 @@
     <label class="field" id="acctEmailWrap">Email<input id="acctEmail" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="you@example.com"></label>
     <label class="field" id="acctPassWrap"><span id="acctPassLabel">Password</span><input id="acctPass" name="password" type="password" maxlength="200" autocomplete="current-password"></label>
     <label class="field" id="acctPass2Wrap">Type it again<input id="acctPass2" name="password2" type="password" maxlength="200" autocomplete="new-password"></label>
-    <label class="chk" id="acctAdultWrap"><input id="acctAdult" type="checkbox"> I'm 21 or older (18+ where prediction markets allow it).</label>
+    <label class="chk" id="acctAdultWrap"><input id="acctAdult" type="checkbox"> I'm 18 or older. Minimum age (18+/21+) depends on the platform.</label>
     <p id="acctErr" class="form-err" role="alert"></p>
     <p id="acctMsg" class="form-ok" role="status"></p>
     <p id="acctSwitch" class="muted small"></p>

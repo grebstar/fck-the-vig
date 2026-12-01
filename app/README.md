@@ -6,7 +6,7 @@ so the site and the app always show the same thing.
 
 What's different inside the app (all in `docs/js/main.js`, switched on by `NATIVE`):
 
-- A 21+ gate on first launch (required for App Store review).
+- An 18+ gate on first launch (required for App Store review).
 - Odds data comes from www.fckvig.com instead of files bundled in the app.
 - Push alerts say "coming in the next app update" until native push is added. Email alerts work.
 

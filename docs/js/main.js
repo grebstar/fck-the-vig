@@ -1607,7 +1607,7 @@ import { drawShareCard } from './share-card.js?v=1';
   const REQUIRE_ACCOUNT = true;
   const TEASER_GAPS = 3;
   const gated = () => REQUIRE_ACCOUNT && !S.user;
-  const GATE_MSG = 'Create a free account to see every game and prop, build parlays and open bet slips. It\'s free, 21+.';
+  const GATE_MSG = 'Create a free account to see every game and prop, build parlays and open bet slips. It\'s free. 18+/21+, minimum age depends on the platform.';
   function gateSignup(then, msg) {
     afterAuth = then || null;
     openAcct('signup', msg || GATE_MSG);
@@ -2668,7 +2668,7 @@ import { drawShareCard } from './share-card.js?v=1';
     }
   }
 
-  // ---------- 21+ gate (iPhone app only; the site shows 21+ in the footer) ----------
+  // ---------- 18+ gate (iPhone app only; the site shows 18+ in the footer) ----------
   function ageGate() {
     if (!NATIVE || lsGet(AGE_KEY) === '1') return Promise.resolve();
     const d = $('#ageDialog');
