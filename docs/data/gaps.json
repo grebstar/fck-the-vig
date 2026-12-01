@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-01T04:18:11.293Z",
- "odds_generated_at": "2026-12-01T04:18:03.768Z",
+ "generated_at": "2026-12-01T06:18:12.154Z",
+ "odds_generated_at": "2026-12-01T06:18:03.669Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "College Basketball",
-   "game": "Texas Longhorns @ Louisville Cardinals",
-   "commence_time": "2026-12-02T02:00:00Z",
+   "sport": "NBA",
+   "game": "Toronto Raptors @ Houston Rockets",
+   "commence_time": "2026-12-02T01:40:00Z",
    "market": "h2h",
-   "bet": "Louisville Cardinals moneyline",
+   "bet": "Houston Rockets moneyline",
    "books_compared": 5,
    "best": {
     "book": "FanDuel",
@@ -17,53 +17,35 @@
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-278"
+    "price": "-305"
    },
-   "extra_profit_per_100": 11.65,
-   "implied_gap_pts": 5.8
+   "extra_profit_per_100": 14.83,
+   "implied_gap_pts": 7.6
   },
   {
-   "sport": "College Basketball",
-   "game": "Texas Longhorns @ Louisville Cardinals",
-   "commence_time": "2026-12-02T02:00:00Z",
-   "market": "spreads",
-   "bet": "Louisville Cardinals -4.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-137"
-   },
-   "extra_profit_per_100": 17.92,
-   "implied_gap_pts": 5.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Texas Longhorns @ Louisville Cardinals",
-   "commence_time": "2026-12-02T02:00:00Z",
-   "market": "spreads",
-   "bet": "Texas Longhorns +4.5",
-   "books_compared": 6,
+   "sport": "NBA",
+   "game": "Toronto Raptors @ Houston Rockets",
+   "commence_time": "2026-12-02T01:40:00Z",
+   "market": "h2h",
+   "bet": "Toronto Raptors moneyline",
+   "books_compared": 5,
    "best": {
     "book": "BetRivers",
-    "price": "+112"
+    "price": "+235"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "-110"
+    "book": "FanDuel",
+    "price": "+176"
    },
-   "extra_profit_per_100": 21.09,
-   "implied_gap_pts": 5.2
+   "extra_profit_per_100": 59,
+   "implied_gap_pts": 6.4
   },
   {
    "sport": "College Basketball",
-   "game": "Furman Paladins @ Troy Trojans",
+   "game": "Arkansas-Little Rock Trojans @ Jacksonville St Gamecocks",
    "commence_time": "2026-12-02T00:00:00Z",
    "market": "h2h",
-   "bet": "Furman Paladins moneyline",
+   "bet": "Jacksonville St Gamecocks moneyline",
    "books_compared": 5,
    "best": {
     "book": "FanDuel",
@@ -71,82 +53,10 @@
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-186"
+    "price": "-195"
    },
-   "extra_profit_per_100": 12.91,
-   "implied_gap_pts": 5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Texas Longhorns @ Louisville Cardinals",
-   "commence_time": "2026-12-02T02:00:00Z",
-   "market": "h2h",
-   "bet": "Texas Longhorns moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+210"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+170"
-   },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "North Alabama Lions @ DePaul Blue Demons",
-   "commence_time": "2026-12-02T01:00:00Z",
-   "market": "spreads",
-   "bet": "North Alabama Lions +23.5",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+110"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 19.09,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Hofstra Pride @ Saint Mary's Gaels",
-   "commence_time": "2026-12-02T02:30:00Z",
-   "market": "spreads",
-   "bet": "Saint Mary's Gaels -23.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "North Alabama Lions @ DePaul Blue Demons",
-   "commence_time": "2026-12-02T01:00:00Z",
-   "market": "spreads",
-   "bet": "DePaul Blue Demons -23.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-132"
-   },
-   "extra_profit_per_100": 15.15,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 15.39,
+   "implied_gap_pts": 6.1
   },
   {
    "sport": "College Basketball",
@@ -157,31 +67,121 @@
    "books_compared": 5,
    "best": {
     "book": "FanDuel",
-    "price": "-265"
+    "price": "-245"
    },
    "worst": {
     "book": "BetRivers",
     "price": "-335"
    },
-   "extra_profit_per_100": 7.89,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 10.97,
+   "implied_gap_pts": 6
   },
   {
    "sport": "College Basketball",
-   "game": "Denver Pioneers @ Air Force Falcons",
-   "commence_time": "2026-12-02T02:00:00Z",
+   "game": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+   "commence_time": "2026-12-02T00:00:00Z",
    "market": "h2h",
-   "bet": "Air Force Falcons moneyline",
+   "bet": "Charleston Southern Buccaneers moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-172"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-220"
+   },
+   "extra_profit_per_100": 12.69,
+   "implied_gap_pts": 5.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Wofford Terriers @ La Salle Explorers",
+   "commence_time": "2026-12-02T00:00:00Z",
+   "market": "h2h",
+   "bet": "La Salle Explorers moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "-205"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-265"
+   },
+   "extra_profit_per_100": 11.04,
+   "implied_gap_pts": 5.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Mercer Bears @ Georgia St Panthers",
+   "commence_time": "2026-12-02T00:00:00Z",
+   "market": "h2h",
+   "bet": "Georgia St Panthers moneyline",
    "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-138"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-165"
+    "book": "BetRivers",
+    "price": "-167"
    },
-   "extra_profit_per_100": 11.85,
+   "extra_profit_per_100": 12.58,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Columbia Lions @ St. John's Red Storm",
+   "commence_time": "2026-12-01T23:30:00Z",
+   "market": "spreads",
+   "bet": "St. John's Red Storm -28.5",
+   "books_compared": 4,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Belmont Bruins @ Western Kentucky Hilltoppers",
+   "commence_time": "2026-12-02T00:30:00Z",
+   "market": "spreads",
+   "bet": "Western Kentucky Hilltoppers -7.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 15.24,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "NBA",
+   "game": "Utah Jazz @ Golden State Warriors",
+   "commence_time": "2026-12-02T03:10:00Z",
+   "market": "h2h",
+   "bet": "Golden State Warriors moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-155"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-186"
+   },
+   "extra_profit_per_100": 10.76,
    "implied_gap_pts": 4.3
   }
  ]
