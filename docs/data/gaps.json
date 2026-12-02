@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T06:18:14.116Z",
- "odds_generated_at": "2026-12-02T06:18:04.207Z",
+ "generated_at": "2026-12-02T08:18:15.807Z",
+ "odds_generated_at": "2026-12-02T08:18:05.857Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -96,24 +96,6 @@
   },
   {
    "sport": "College Basketball",
-   "game": "California Golden Bears @ Utah Utes",
-   "commence_time": "2026-12-03T02:00:00Z",
-   "market": "spreads",
-   "bet": "California Golden Bears +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-132"
-   },
-   "extra_profit_per_100": 15.15,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
    "game": "Alabama Crimson Tide @ Miami Hurricanes",
    "commence_time": "2026-12-03T02:15:00Z",
    "market": "h2h",
@@ -132,38 +114,38 @@
   },
   {
    "sport": "College Basketball",
-   "game": "California Golden Bears @ Utah Utes",
-   "commence_time": "2026-12-03T02:00:00Z",
-   "market": "spreads",
-   "bet": "Utah Utes -1.5",
-   "books_compared": 6,
+   "game": "Tenn-Martin Skyhawks @ Eastern Kentucky Colonels",
+   "commence_time": "2026-12-03T00:00:00Z",
+   "market": "totals",
+   "bet": "Under 147.5",
+   "books_compared": 5,
    "best": {
-    "book": "DraftKings",
-    "price": "+108"
+    "book": "FanDuel",
+    "price": "-105"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "-110"
+    "book": "Hard Rock Bet",
+    "price": "-125"
    },
-   "extra_profit_per_100": 17.09,
+   "extra_profit_per_100": 15.24,
    "implied_gap_pts": 4.3
   },
   {
    "sport": "College Basketball",
-   "game": "Florida Atlantic Owls @ Florida Int'l Golden Panthers",
-   "commence_time": "2026-12-03T00:00:00Z",
-   "market": "spreads",
-   "bet": "Florida Atlantic Owls +1.5",
-   "books_compared": 6,
+   "game": "UMBC Retrievers @ Army Knights",
+   "commence_time": "2026-12-02T16:00:00Z",
+   "market": "h2h",
+   "bet": "Army Knights moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "BetMGM",
-    "price": "-105"
+    "book": "FanDuel",
+    "price": "-138"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "-125"
+    "book": "Hard Rock Bet",
+    "price": "-165"
    },
-   "extra_profit_per_100": 15.24,
+   "extra_profit_per_100": 11.85,
    "implied_gap_pts": 4.3
   },
   {
@@ -182,6 +164,24 @@
     "price": "-180"
    },
    "extra_profit_per_100": 11.11,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "NHL",
+   "game": "Pittsburgh Penguins @ St Louis Blues",
+   "commence_time": "2026-12-03T01:10:00Z",
+   "market": "spreads",
+   "bet": "Pittsburgh Penguins +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "-200"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-245"
+   },
+   "extra_profit_per_100": 9.18,
    "implied_gap_pts": 4.3
   }
  ]
