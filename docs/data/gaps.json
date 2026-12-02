@@ -1,117 +1,9 @@
 {
- "generated_at": "2026-12-02T14:18:20.092Z",
- "odds_generated_at": "2026-12-02T14:18:06.312Z",
+ "generated_at": "2026-12-02T16:18:22.202Z",
+ "odds_generated_at": "2026-12-02T16:18:07.401Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "Tulane Green Wave @ Southern Miss Golden Eagles",
-   "commence_time": "2026-12-03T01:30:00Z",
-   "market": "h2h",
-   "bet": "Southern Miss Golden Eagles moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-122"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-152"
-   },
-   "extra_profit_per_100": 16.18,
-   "implied_gap_pts": 5.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Saint Peter's Peacocks @ Manhattan Jaspers",
-   "commence_time": "2026-12-03T00:00:00Z",
-   "market": "h2h",
-   "bet": "Manhattan Jaspers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-188"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-235"
-   },
-   "extra_profit_per_100": 10.64,
-   "implied_gap_pts": 4.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Valparaiso Beacons @ UIC Flames",
-   "commence_time": "2026-12-03T00:00:00Z",
-   "market": "h2h",
-   "bet": "UIC Flames moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-188"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-235"
-   },
-   "extra_profit_per_100": 10.64,
-   "implied_gap_pts": 4.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Robert Morris Colonials @ IUPUI Jaguars",
-   "commence_time": "2026-12-02T23:30:00Z",
-   "market": "h2h",
-   "bet": "IUPUI Jaguars moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-135"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-165"
-   },
-   "extra_profit_per_100": 13.46,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Bucknell Bison @ Delaware Blue Hens",
-   "commence_time": "2026-12-03T00:00:00Z",
-   "market": "h2h",
-   "bet": "Delaware Blue Hens moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-260"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-335"
-   },
-   "extra_profit_per_100": 8.61,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Navy Midshipmen @ NJIT Highlanders",
-   "commence_time": "2026-12-03T00:00:00Z",
-   "market": "h2h",
-   "bet": "Navy Midshipmen moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 18.04,
-   "implied_gap_pts": 4.7
-  },
   {
    "sport": "College Basketball",
    "game": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
@@ -132,57 +24,165 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Samford Bulldogs @ UAB Blazers",
-   "commence_time": "2026-12-03T00:30:00Z",
+   "game": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
+   "commence_time": "2026-12-03T00:00:00Z",
    "market": "h2h",
-   "bet": "UAB Blazers moneyline",
+   "bet": "Georgia Southern Eagles moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-220"
+    "book": "theScore Bet",
+    "price": "-175"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-275"
+    "book": "BetRivers",
+    "price": "-215"
    },
-   "extra_profit_per_100": 9.09,
+   "extra_profit_per_100": 10.63,
    "implied_gap_pts": 4.6
   },
   {
    "sport": "College Basketball",
-   "game": "Bowling Green Falcons @ Kent State Golden Flashes",
+   "game": "Buffalo Bulls @ Western Michigan Broncos",
    "commence_time": "2026-12-03T00:00:00Z",
    "market": "h2h",
-   "bet": "Kent State Golden Flashes moneyline",
+   "bet": "Western Michigan Broncos moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-145"
+    "book": "FanDuel",
+    "price": "-300"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-175"
+    "price": "-385"
    },
-   "extra_profit_per_100": 11.83,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 7.36,
+   "implied_gap_pts": 4.4
   },
   {
    "sport": "College Basketball",
-   "game": "Toledo Rockets @ Ohio Bobcats",
+   "game": "UNC Wilmington Seahawks @ Marshall Thundering Herd",
    "commence_time": "2026-12-03T00:00:00Z",
    "market": "h2h",
-   "bet": "Ohio Bobcats moneyline",
+   "bet": "UNC Wilmington Seahawks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-166"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-200"
+   },
+   "extra_profit_per_100": 10.24,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Navy Midshipmen @ NJIT Highlanders",
+   "commence_time": "2026-12-03T00:00:00Z",
+   "market": "h2h",
+   "bet": "Navy Midshipmen moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+102"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 15.04,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Northern Kentucky Norse @ Oakland Golden Grizzlies",
+   "commence_time": "2026-12-03T00:00:00Z",
+   "market": "h2h",
+   "bet": "Oakland Golden Grizzlies moneyline",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-150"
+    "price": "-250"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-182"
+    "price": "-305"
    },
-   "extra_profit_per_100": 11.72,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 7.21,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Bucknell Bison @ Delaware Blue Hens",
+   "commence_time": "2026-12-03T00:00:00Z",
+   "market": "h2h",
+   "bet": "Delaware Blue Hens moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-230"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-278"
+   },
+   "extra_profit_per_100": 7.51,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Minnesota Golden Gophers @ Michigan St Spartans",
+   "commence_time": "2026-12-02T23:30:00Z",
+   "market": "h2h",
+   "bet": "Michigan St Spartans moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-320"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-400"
+   },
+   "extra_profit_per_100": 6.25,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UNC Asheville Bulldogs @ Lipscomb Bisons",
+   "commence_time": "2026-12-03T01:00:00Z",
+   "market": "h2h",
+   "bet": "Lipscomb Bisons moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-320"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-400"
+   },
+   "extra_profit_per_100": 6.25,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "NBA",
+   "game": "Indiana Pacers @ Atlanta Hawks",
+   "commence_time": "2026-12-03T01:10:00Z",
+   "market": "h2h",
+   "bet": "Atlanta Hawks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-200"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-235"
+   },
+   "extra_profit_per_100": 7.45,
+   "implied_gap_pts": 3.5
   }
  ]
 }
