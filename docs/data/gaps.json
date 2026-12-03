@@ -1,27 +1,9 @@
 {
- "generated_at": "2026-12-03T04:18:14.810Z",
- "odds_generated_at": "2026-12-03T04:18:06.384Z",
+ "generated_at": "2026-12-03T06:18:18.082Z",
+ "odds_generated_at": "2026-12-03T06:18:05.311Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "NHL",
-   "game": "Dallas Stars @ Seattle Kraken",
-   "commence_time": "2026-12-04T03:10:00Z",
-   "market": "spreads",
-   "bet": "Seattle Kraken +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-150"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-186"
-   },
-   "extra_profit_per_100": 12.91,
-   "implied_gap_pts": 5
-  },
   {
    "sport": "NHL",
    "game": "Columbus Blue Jackets @ Carolina Hurricanes",
@@ -41,86 +23,68 @@
    "implied_gap_pts": 4.6
   },
   {
-   "sport": "College Basketball",
-   "game": "Sacramento St Hornets @ CSU Fullerton Titans",
-   "commence_time": "2026-12-04T03:00:00Z",
-   "market": "spreads",
-   "bet": "CSU Fullerton Titans -6.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Eastern Washington Eagles @ Portland St Vikings",
-   "commence_time": "2026-12-04T03:00:00Z",
-   "market": "spreads",
-   "bet": "Portland St Vikings -5.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Utah Valley Wolverines @ Long Beach St 49ers",
-   "commence_time": "2026-12-04T03:00:00Z",
-   "market": "h2h",
-   "bet": "Utah Valley Wolverines moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-240"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-300"
-   },
-   "extra_profit_per_100": 8.34,
-   "implied_gap_pts": 4.4
-  },
-  {
    "sport": "NHL",
    "game": "Dallas Stars @ Seattle Kraken",
    "commence_time": "2026-12-04T03:10:00Z",
    "market": "spreads",
-   "bet": "Dallas Stars -1.5",
+   "bet": "Seattle Kraken +1.5",
    "books_compared": 6,
    "best": {
+    "book": "BetMGM",
+    "price": "-150"
+   },
+   "worst": {
     "book": "BetRivers",
-    "price": "+148"
+    "price": "-182"
+   },
+   "extra_profit_per_100": 11.72,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "NBA",
+   "game": "Cleveland Cavaliers @ Chicago Bulls",
+   "commence_time": "2026-12-04T01:10:00Z",
+   "market": "h2h",
+   "bet": "Cleveland Cavaliers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-150"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-180"
+   },
+   "extra_profit_per_100": 11.11,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "market": "spreads",
+   "bet": "Nicholls St Colonels +1.5",
+   "books_compared": 3,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
     "book": "BetMGM",
-    "price": "+125"
+    "price": "-118"
    },
-   "extra_profit_per_100": 23,
+   "extra_profit_per_100": 15.25,
    "implied_gap_pts": 4.1
   },
   {
    "sport": "College Basketball",
-   "game": "Sacramento St Hornets @ CSU Fullerton Titans",
-   "commence_time": "2026-12-04T03:00:00Z",
+   "game": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
+   "commence_time": "2026-12-04T01:00:00Z",
    "market": "spreads",
-   "bet": "Sacramento St Hornets +6.5",
-   "books_compared": 6,
+   "bet": "UT Rio Grande Valley Vaqueros -1.5",
+   "books_compared": 3,
    "best": {
-    "book": "FanDuel",
+    "book": "BetMGM",
     "price": "-102"
    },
    "worst": {
@@ -132,20 +96,20 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Eastern Washington Eagles @ Portland St Vikings",
-   "commence_time": "2026-12-04T03:00:00Z",
-   "market": "spreads",
-   "bet": "Eastern Washington Eagles +5.5",
-   "books_compared": 6,
+   "game": "Princeton Tigers @ Vermont Catamounts",
+   "commence_time": "2026-12-03T23:00:00Z",
+   "market": "h2h",
+   "bet": "Princeton Tigers moneyline",
+   "books_compared": 3,
    "best": {
-    "book": "FanDuel",
-    "price": "-102"
+    "book": "DraftKings",
+    "price": "-110"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
+    "book": "BetMGM",
+    "price": "-130"
    },
-   "extra_profit_per_100": 14.71,
+   "extra_profit_per_100": 13.99,
    "implied_gap_pts": 4.1
   },
   {
@@ -168,20 +132,56 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Wright St Raiders @ Milwaukee Panthers",
-   "commence_time": "2026-12-04T01:00:00Z",
-   "market": "spreads",
-   "bet": "Milwaukee Panthers +4.5",
-   "books_compared": 6,
+   "game": "Utah Valley Wolverines @ Long Beach St 49ers",
+   "commence_time": "2026-12-04T03:00:00Z",
+   "market": "h2h",
+   "bet": "Utah Valley Wolverines moneyline",
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
-    "price": "-105"
+    "price": "-245"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-122"
+    "book": "Hard Rock Bet",
+    "price": "-300"
    },
-   "extra_profit_per_100": 13.27,
+   "extra_profit_per_100": 7.49,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Princeton Tigers @ Vermont Catamounts",
+   "commence_time": "2026-12-03T23:00:00Z",
+   "market": "h2h",
+   "bet": "Vermont Catamounts moneyline",
+   "books_compared": 3,
+   "best": {
+    "book": "FanDuel",
+    "price": "+106"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-110"
+   },
+   "extra_profit_per_100": 15.09,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Wright St Raiders @ Milwaukee Panthers",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "market": "h2h",
+   "bet": "Wright St Raiders moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-170"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-200"
+   },
+   "extra_profit_per_100": 8.82,
    "implied_gap_pts": 3.7
   }
  ]
