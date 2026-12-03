@@ -1,26 +1,44 @@
 {
- "generated_at": "2026-12-02T22:18:18.178Z",
- "odds_generated_at": "2026-12-02T22:18:06.751Z",
+ "generated_at": "2026-12-03T00:18:18.242Z",
+ "odds_generated_at": "2026-12-03T00:18:06.159Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "George Mason Patriots @ High Point Panthers",
-   "commence_time": "2026-12-03T00:00:00Z",
+   "game": "Montana Grizzlies @ Northern Arizona Lumberjacks",
+   "commence_time": "2026-12-04T01:00:00Z",
    "market": "h2h",
-   "bet": "High Point Panthers moneyline",
-   "books_compared": 6,
+   "bet": "Northern Arizona Lumberjacks moneyline",
+   "books_compared": 3,
    "best": {
-    "book": "theScore Bet",
-    "price": "-175"
+    "book": "FanDuel",
+    "price": "-132"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-220"
+    "book": "BetRivers",
+    "price": "-167"
    },
-   "extra_profit_per_100": 11.69,
-   "implied_gap_pts": 5.1
+   "extra_profit_per_100": 15.88,
+   "implied_gap_pts": 5.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Idaho State Bengals @ Southern Utah Thunderbirds",
+   "commence_time": "2026-12-04T01:30:00Z",
+   "market": "h2h",
+   "bet": "Southern Utah Thunderbirds moneyline",
+   "books_compared": 3,
+   "best": {
+    "book": "FanDuel",
+    "price": "-142"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-175"
+   },
+   "extra_profit_per_100": 13.28,
+   "implied_gap_pts": 5
   },
   {
    "sport": "NHL",
@@ -28,7 +46,7 @@
    "commence_time": "2026-12-04T00:10:00Z",
    "market": "spreads",
    "bet": "Carolina Hurricanes -1.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "DraftKings",
     "price": "-108"
@@ -39,6 +57,42 @@
    },
    "extra_profit_per_100": 15.67,
    "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Sacramento St Hornets @ CSU Fullerton Titans",
+   "commence_time": "2026-12-04T03:00:00Z",
+   "market": "spreads",
+   "bet": "CSU Fullerton Titans -6.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Montana Grizzlies @ Northern Arizona Lumberjacks",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "market": "totals",
+   "bet": "Under 140.5",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 15.24,
+   "implied_gap_pts": 4.3
   },
   {
    "sport": "NHL",
@@ -66,7 +120,7 @@
    "bet": "Los Angeles Kings +1.5",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
+    "book": "theScore Bet",
     "price": "-200"
    },
    "worst": {
@@ -74,24 +128,6 @@
     "price": "-245"
    },
    "extra_profit_per_100": 9.18,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Harvard Crimson @ New Hampshire Wildcats",
-   "commence_time": "2026-12-02T23:00:00Z",
-   "market": "h2h",
-   "bet": "Harvard Crimson moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-225"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-278"
-   },
-   "extra_profit_per_100": 8.47,
    "implied_gap_pts": 4.3
   },
   {
@@ -114,20 +150,20 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Navy Midshipmen @ NJIT Highlanders",
-   "commence_time": "2026-12-03T00:00:00Z",
-   "market": "h2h",
-   "bet": "NJIT Highlanders moneyline",
-   "books_compared": 6,
+   "game": "Sacramento St Hornets @ CSU Fullerton Titans",
+   "commence_time": "2026-12-04T03:00:00Z",
+   "market": "spreads",
+   "bet": "Sacramento St Hornets +6.5",
+   "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
-    "price": "-115"
+    "book": "FanDuel",
+    "price": "-102"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-136"
+    "book": "theScore Bet",
+    "price": "-120"
    },
-   "extra_profit_per_100": 13.43,
+   "extra_profit_per_100": 14.71,
    "implied_gap_pts": 4.1
   },
   {
@@ -146,42 +182,6 @@
     "price": "+160"
    },
    "extra_profit_per_100": 30,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "NHL",
-   "game": "Utah Mammoth @ Vegas Golden Knights",
-   "commence_time": "2026-12-04T03:10:00Z",
-   "market": "spreads",
-   "bet": "Vegas Golden Knights -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+135"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+115"
-   },
-   "extra_profit_per_100": 20,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Florida Atlantic Owls @ Florida Int'l Golden Panthers",
-   "commence_time": "2026-12-03T00:00:00Z",
-   "market": "h2h",
-   "bet": "Florida Atlantic Owls moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-112"
-   },
-   "extra_profit_per_100": 15.71,
    "implied_gap_pts": 4
   }
  ]
