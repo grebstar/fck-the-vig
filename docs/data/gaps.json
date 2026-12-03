@@ -1,9 +1,99 @@
 {
- "generated_at": "2026-12-03T10:18:19.198Z",
- "odds_generated_at": "2026-12-03T10:18:05.877Z",
+ "generated_at": "2026-12-03T12:18:12.045Z",
+ "odds_generated_at": "2026-12-03T12:18:04.373Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "NHL",
+   "game": "Columbus Blue Jackets @ Carolina Hurricanes",
+   "commence_time": "2026-12-04T00:10:00Z",
+   "market": "spreads",
+   "bet": "Columbus Blue Jackets +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+110"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-112"
+   },
+   "extra_profit_per_100": 20.71,
+   "implied_gap_pts": 5.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Idaho Vandals @ N Colorado Bears",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "market": "h2h",
+   "bet": "N Colorado Bears moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-122"
+   },
+   "extra_profit_per_100": 18.03,
+   "implied_gap_pts": 5
+  },
+  {
+   "sport": "NHL",
+   "game": "Columbus Blue Jackets @ Carolina Hurricanes",
+   "commence_time": "2026-12-04T00:10:00Z",
+   "market": "spreads",
+   "bet": "Carolina Hurricanes -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-108"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 15.67,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Princeton Tigers @ Vermont Catamounts",
+   "commence_time": "2026-12-03T23:00:00Z",
+   "market": "spreads",
+   "bet": "Vermont Catamounts +1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Idaho Vandals @ N Colorado Bears",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "market": "h2h",
+   "bet": "Idaho Vandals moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
   {
    "sport": "NHL",
    "game": "Dallas Stars @ Seattle Kraken",
@@ -17,28 +107,28 @@
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-182"
+    "price": "-175"
    },
-   "extra_profit_per_100": 14.02,
-   "implied_gap_pts": 5.4
+   "extra_profit_per_100": 11.83,
+   "implied_gap_pts": 4.5
   },
   {
-   "sport": "NHL",
-   "game": "Dallas Stars @ Seattle Kraken",
-   "commence_time": "2026-12-04T03:10:00Z",
-   "market": "spreads",
-   "bet": "Dallas Stars -1.5",
+   "sport": "College Basketball",
+   "game": "Princeton Tigers @ Vermont Catamounts",
+   "commence_time": "2026-12-03T23:00:00Z",
+   "market": "h2h",
+   "bet": "Vermont Catamounts moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+145"
+    "book": "theScore Bet",
+    "price": "+115"
    },
    "worst": {
-    "book": "BetMGM",
-    "price": "+120"
+    "book": "BetRivers",
+    "price": "-103"
    },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 4.6
+   "extra_profit_per_100": 17.91,
+   "implied_gap_pts": 4.2
   },
   {
    "sport": "College Basketball",
@@ -93,96 +183,6 @@
    },
    "extra_profit_per_100": 7.49,
    "implied_gap_pts": 4
-  },
-  {
-   "sport": "NHL",
-   "game": "Buffalo Sabres @ Calgary Flames",
-   "commence_time": "2026-12-04T01:10:00Z",
-   "market": "spreads",
-   "bet": "Buffalo Sabres -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+165"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+140"
-   },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Princeton Tigers @ Vermont Catamounts",
-   "commence_time": "2026-12-03T23:00:00Z",
-   "market": "spreads",
-   "bet": "Vermont Catamounts +1.5",
-   "books_compared": 4,
-   "best": {
-    "book": "DraftKings",
-    "price": "-103"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 13.76,
-   "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Idaho Vandals @ N Colorado Bears",
-   "commence_time": "2026-12-04T01:00:00Z",
-   "market": "h2h",
-   "bet": "N Colorado Bears moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetMGM",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 13.27,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
-   "commence_time": "2026-12-04T01:00:00Z",
-   "market": "h2h",
-   "bet": "UT Rio Grande Valley Vaqueros moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "-118"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-137"
-   },
-   "extra_profit_per_100": 11.76,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Wright St Raiders @ Milwaukee Panthers",
-   "commence_time": "2026-12-04T01:00:00Z",
-   "market": "h2h",
-   "bet": "Wright St Raiders moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-170"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-200"
-   },
-   "extra_profit_per_100": 8.82,
-   "implied_gap_pts": 3.7
   }
  ]
 }
