@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T14:18:10.267Z",
- "odds_generated_at": "2026-12-04T14:18:01.664Z",
+ "generated_at": "2026-12-04T16:18:29.496Z",
+ "odds_generated_at": "2026-12-04T16:18:14.493Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -24,78 +24,6 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Tennessee St Tigers @ Grambling St Tigers",
-   "commence_time": "2026-12-04T23:00:00Z",
-   "market": "h2h",
-   "bet": "Tennessee St Tigers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-275"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-375"
-   },
-   "extra_profit_per_100": 9.69,
-   "implied_gap_pts": 5.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Arizona Wildcats @ St. John's Red Storm",
-   "commence_time": "2026-12-05T17:00:00Z",
-   "market": "h2h",
-   "bet": "Arizona Wildcats moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "DraftKings",
-    "price": "+145"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+116"
-   },
-   "extra_profit_per_100": 29,
-   "implied_gap_pts": 5.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
-   "commence_time": "2026-12-05T03:00:00Z",
-   "market": "h2h",
-   "bet": "Loyola Marymount Lions moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-150"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-190"
-   },
-   "extra_profit_per_100": 14.04,
-   "implied_gap_pts": 5.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Lafayette Leopards @ Fairleigh Dickinson Knights",
-   "commence_time": "2026-12-05T00:00:00Z",
-   "market": "h2h",
-   "bet": "Fairleigh Dickinson Knights moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+120"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "extra_profit_per_100": 21.96,
-   "implied_gap_pts": 5
-  },
-  {
-   "sport": "College Basketball",
    "game": "Sacred Heart Pioneers @ Marist Red Foxes",
    "commence_time": "2026-12-05T00:00:00Z",
    "market": "h2h",
@@ -114,75 +42,147 @@
   },
   {
    "sport": "College Basketball",
-   "game": "UConn Huskies @ Illinois Fighting Illini",
-   "commence_time": "2026-12-05T00:00:00Z",
+   "game": "Arizona Wildcats @ St. John's Red Storm",
+   "commence_time": "2026-12-05T17:00:00Z",
    "market": "h2h",
-   "bet": "Illinois Fighting Illini moneyline",
-   "books_compared": 6,
+   "bet": "Arizona Wildcats moneyline",
+   "books_compared": 4,
    "best": {
-    "book": "FanDuel",
-    "price": "-194"
+    "book": "Hard Rock Bet",
+    "price": "+140"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-240"
+    "book": "FanDuel",
+    "price": "+116"
    },
-   "extra_profit_per_100": 9.88,
+   "extra_profit_per_100": 24,
    "implied_gap_pts": 4.6
   },
   {
    "sport": "College Basketball",
-   "game": "Louisville Cardinals @ Michigan Wolverines",
-   "commence_time": "2026-12-05T17:00:00Z",
-   "market": "h2h",
-   "bet": "Michigan Wolverines moneyline",
-   "books_compared": 4,
+   "game": "Nebraska Cornhuskers @ Creighton Bluejays",
+   "commence_time": "2026-12-05T18:00:00Z",
+   "market": "spreads",
+   "bet": "Nebraska Cornhuskers -1.5",
+   "books_compared": 3,
    "best": {
     "book": "DraftKings",
-    "price": "+170"
+    "price": "+106"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+142"
+    "book": "Hard Rock Bet",
+    "price": "-110"
    },
-   "extra_profit_per_100": 28,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 15.09,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Football",
+   "game": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+   "commence_time": "2026-12-05T00:00:00Z",
+   "market": "spreads",
+   "bet": "Louisiana Tech Bulldogs +3.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetMGM",
+    "price": "-112"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 12.37,
+   "implied_gap_pts": 3.7
   },
   {
    "sport": "College Basketball",
-   "game": "Quinnipiac Bobcats @ Iona Gaels",
-   "commence_time": "2026-12-05T00:00:00Z",
+   "game": "Nebraska Cornhuskers @ Creighton Bluejays",
+   "commence_time": "2026-12-05T18:00:00Z",
    "market": "h2h",
-   "bet": "Iona Gaels moneyline",
-   "books_compared": 6,
+   "bet": "Nebraska Cornhuskers moneyline",
+   "books_compared": 3,
    "best": {
-    "book": "theScore Bet",
-    "price": "-155"
+    "book": "DraftKings",
+    "price": "-112"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-186"
+    "book": "Hard Rock Bet",
+    "price": "-130"
    },
-   "extra_profit_per_100": 10.76,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 12.37,
+   "implied_gap_pts": 3.7
   },
   {
    "sport": "College Basketball",
    "game": "Lafayette Leopards @ Fairleigh Dickinson Knights",
    "commence_time": "2026-12-05T00:00:00Z",
    "market": "h2h",
-   "bet": "Lafayette Leopards moneyline",
+   "bet": "Fairleigh Dickinson Knights moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-118"
+    "book": "DraftKings",
+    "price": "+100"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "-140"
+    "book": "Hard Rock Bet",
+    "price": "-115"
    },
-   "extra_profit_per_100": 13.32,
-   "implied_gap_pts": 4.2
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Quinnipiac Bobcats @ Iona Gaels",
+   "commence_time": "2026-12-05T00:00:00Z",
+   "market": "spreads",
+   "bet": "Iona Gaels -3.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Sam Houston St Bearkats @ Rice Owls",
+   "commence_time": "2026-12-05T01:00:00Z",
+   "market": "h2h",
+   "bet": "Rice Owls moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Mt. St. Mary's Mountaineers @ Niagara Purple Eagles",
+   "commence_time": "2026-12-04T23:30:00Z",
+   "market": "h2h",
+   "bet": "Niagara Purple Eagles moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-130"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-150"
+   },
+   "extra_profit_per_100": 10.25,
+   "implied_gap_pts": 3.5
   }
  ]
 }
