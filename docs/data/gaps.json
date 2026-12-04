@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T08:18:24.991Z",
- "odds_generated_at": "2026-12-04T08:18:11.679Z",
+ "generated_at": "2026-12-04T08:56:06.849Z",
+ "odds_generated_at": "2026-12-04T08:55:58.313Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -168,21 +168,21 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Tennessee St Tigers @ Grambling St Tigers",
-   "commence_time": "2026-12-04T23:00:00Z",
+   "game": "Mt. St. Mary's Mountaineers @ Niagara Purple Eagles",
+   "commence_time": "2026-12-04T23:30:00Z",
    "market": "h2h",
-   "bet": "Tennessee St Tigers moneyline",
-   "books_compared": 6,
+   "bet": "Niagara Purple Eagles moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-275"
+    "book": "DraftKings",
+    "price": "-135"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-325"
+    "price": "-155"
    },
-   "extra_profit_per_100": 5.59,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 9.55,
+   "implied_gap_pts": 3.3
   }
  ]
 }
