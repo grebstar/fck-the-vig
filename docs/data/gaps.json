@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T06:18:11.422Z",
- "odds_generated_at": "2026-12-04T06:18:02.933Z",
+ "generated_at": "2026-12-04T08:18:24.991Z",
+ "odds_generated_at": "2026-12-04T08:18:11.679Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -10,7 +10,7 @@
    "commence_time": "2026-12-05T00:00:00Z",
    "market": "h2h",
    "bet": "Lafayette Leopards moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-111"
@@ -57,24 +57,6 @@
    },
    "extra_profit_per_100": 7.96,
    "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "NBA",
-   "game": "San Antonio Spurs @ Dallas Mavericks",
-   "commence_time": "2026-12-05T02:40:00Z",
-   "market": "h2h",
-   "bet": "Dallas Mavericks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+280"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+235"
-   },
-   "extra_profit_per_100": 45,
-   "implied_gap_pts": 3.5
   },
   {
    "sport": "College Basketball",
@@ -154,7 +136,7 @@
    "commence_time": "2026-12-05T00:10:00Z",
    "market": "totals",
    "bet": "Under 6.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
     "price": "+100"
@@ -167,22 +149,40 @@
    "implied_gap_pts": 3.3
   },
   {
-   "sport": "NBA",
-   "game": "Philadelphia 76ers @ Atlanta Hawks",
-   "commence_time": "2026-12-05T00:10:00Z",
+   "sport": "College Basketball",
+   "game": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
+   "commence_time": "2026-12-05T03:00:00Z",
    "market": "spreads",
-   "bet": "Atlanta Hawks +1.5",
-   "books_compared": 6,
+   "bet": "Hawai'i Rainbow Warriors +4.5",
+   "books_compared": 4,
    "best": {
-    "book": "theScore Bet",
-    "price": "-105"
+    "book": "DraftKings",
+    "price": "-114"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "-120"
+    "book": "Hard Rock Bet",
+    "price": "-130"
    },
-   "extra_profit_per_100": 11.91,
+   "extra_profit_per_100": 10.8,
    "implied_gap_pts": 3.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Tennessee St Tigers @ Grambling St Tigers",
+   "commence_time": "2026-12-04T23:00:00Z",
+   "market": "h2h",
+   "bet": "Tennessee St Tigers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-275"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-325"
+   },
+   "extra_profit_per_100": 5.59,
+   "implied_gap_pts": 3.1
   }
  ]
 }
