@@ -1,43 +1,43 @@
 {
- "generated_at": "2026-12-05T20:18:22.726Z",
- "odds_generated_at": "2026-12-05T20:18:05.204Z",
+ "generated_at": "2026-12-05T21:52:53.179Z",
+ "odds_generated_at": "2026-12-05T21:52:41.260Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Wofford Terriers @ Mercer Bears",
-   "commence_time": "2026-12-05T21:00:00Z",
-   "market": "h2h",
-   "bet": "Mercer Bears moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-178"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-225"
-   },
-   "extra_profit_per_100": 11.74,
-   "implied_gap_pts": 5.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Tennessee St Tigers @ Florida A&M Rattlers",
+   "game": "Kent State Golden Flashes @ Toledo Rockets",
    "commence_time": "2026-12-05T23:00:00Z",
    "market": "spreads",
-   "bet": "Florida A&M Rattlers +18.5",
-   "books_compared": 3,
+   "bet": "Toledo Rockets -1.5",
+   "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
+    "book": "Hard Rock Bet",
     "price": "+100"
    },
    "worst": {
-    "book": "BetRivers",
+    "book": "FanDuel",
     "price": "-120"
    },
    "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Kent State Golden Flashes @ Toledo Rockets",
+   "commence_time": "2026-12-05T23:00:00Z",
+   "market": "spreads",
+   "bet": "Kent State Golden Flashes +1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-122"
+   },
+   "extra_profit_per_100": 16.07,
    "implied_gap_pts": 4.5
   },
   {
@@ -78,13 +78,13 @@
   },
   {
    "sport": "College Basketball",
-   "game": "East Texas A&M Lions @ Stephen F. Austin Lumberjacks",
-   "commence_time": "2026-12-06T01:00:00Z",
+   "game": "Houston Christian Huskies @ McNeese Cowboys",
+   "commence_time": "2026-12-05T22:00:00Z",
    "market": "spreads",
-   "bet": "Stephen F. Austin Lumberjacks -12.5",
-   "books_compared": 6,
+   "bet": "Houston Christian Huskies +8.5",
+   "books_compared": 4,
    "best": {
-    "book": "DraftKings",
+    "book": "BetMGM",
     "price": "-102"
    },
    "worst": {
@@ -95,57 +95,39 @@
    "implied_gap_pts": 4.1
   },
   {
-   "sport": "NFL",
-   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
-   "commence_time": "2026-12-06T18:00:00Z",
+   "sport": "College Basketball",
+   "game": "Houston Christian Huskies @ McNeese Cowboys",
+   "commence_time": "2026-12-05T22:00:00Z",
    "market": "h2h",
-   "bet": "Tampa Bay Buccaneers moneyline",
+   "bet": "Houston Christian Huskies moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-270"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-335"
-   },
-   "extra_profit_per_100": 7.19,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "NHL",
-   "game": "Nashville Predators @ St Louis Blues",
-   "commence_time": "2026-12-06T22:10:00Z",
-   "market": "spreads",
-   "bet": "St Louis Blues -1.5",
-   "books_compared": 4,
-   "best": {
     "book": "DraftKings",
-    "price": "+170"
+    "price": "+340"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+144"
+    "book": "Hard Rock Bet",
+    "price": "+275"
    },
-   "extra_profit_per_100": 26,
+   "extra_profit_per_100": 65,
    "implied_gap_pts": 3.9
   },
   {
    "sport": "College Basketball",
-   "game": "Wofford Terriers @ Mercer Bears",
-   "commence_time": "2026-12-05T21:00:00Z",
-   "market": "spreads",
-   "bet": "Mercer Bears -4.5",
+   "game": "Idaho Vandals @ Portland St Vikings",
+   "commence_time": "2026-12-05T22:00:00Z",
+   "market": "h2h",
+   "bet": "Portland St Vikings moneyline",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "+100"
+    "price": "-300"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-117"
+    "book": "Hard Rock Bet",
+    "price": "-375"
    },
-   "extra_profit_per_100": 14.53,
+   "extra_profit_per_100": 6.66,
    "implied_gap_pts": 3.9
   },
   {
@@ -168,20 +150,38 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Montana St Bobcats @ Northern Arizona Lumberjacks",
-   "commence_time": "2026-12-06T01:00:00Z",
-   "market": "totals",
-   "bet": "Over 139.5",
-   "books_compared": 3,
+   "game": "Miami (OH) RedHawks @ Buffalo Bulls",
+   "commence_time": "2026-12-05T22:00:00Z",
+   "market": "h2h",
+   "bet": "Miami (OH) RedHawks moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
-    "price": "+100"
+    "book": "FanDuel",
+    "price": "-245"
    },
    "worst": {
-    "book": "DraftKings",
-    "price": "-116"
+    "book": "BetRivers",
+    "price": "-295"
    },
-   "extra_profit_per_100": 13.79,
+   "extra_profit_per_100": 6.92,
+   "implied_gap_pts": 3.7
+  },
+  {
+   "sport": "NFL",
+   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "market": "h2h",
+   "bet": "Tampa Bay Buccaneers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-275"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-335"
+   },
+   "extra_profit_per_100": 6.51,
    "implied_gap_pts": 3.7
   }
  ]
