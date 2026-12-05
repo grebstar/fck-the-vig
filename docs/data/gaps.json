@@ -1,45 +1,9 @@
 {
- "generated_at": "2026-12-05T13:17:38.957Z",
- "odds_generated_at": "2026-12-05T13:17:28.548Z",
+ "generated_at": "2026-12-05T14:18:11.694Z",
+ "odds_generated_at": "2026-12-05T14:18:02.236Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "UTSA Roadrunners @ South Alabama Jaguars",
-   "commence_time": "2026-12-05T20:00:00Z",
-   "market": "h2h",
-   "bet": "South Alabama Jaguars moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-205"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-275"
-   },
-   "extra_profit_per_100": 12.42,
-   "implied_gap_pts": 6.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Hampton Pirates @ Howard Bison",
-   "commence_time": "2026-12-06T01:30:00Z",
-   "market": "h2h",
-   "bet": "Howard Bison moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-275"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-385"
-   },
-   "extra_profit_per_100": 10.39,
-   "implied_gap_pts": 6
-  },
   {
    "sport": "College Basketball",
    "game": "Wisconsin Badgers @ Marquette Golden Eagles",
@@ -59,22 +23,40 @@
    "implied_gap_pts": 5.6
   },
   {
-   "sport": "College Basketball",
-   "game": "Cleveland St Vikings @ Fort Wayne Mastodons",
-   "commence_time": "2026-12-05T19:00:00Z",
+   "sport": "NFL",
+   "game": "Philadelphia Eagles @ Arizona Cardinals",
+   "commence_time": "2026-12-06T21:05:00Z",
    "market": "h2h",
-   "bet": "Fort Wayne Mastodons moneyline",
+   "bet": "Philadelphia Eagles moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-205"
+    "book": "DraftKings",
+    "price": "-183"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-265"
+    "price": "-235"
    },
-   "extra_profit_per_100": 11.04,
-   "implied_gap_pts": 5.4
+   "extra_profit_per_100": 12.09,
+   "implied_gap_pts": 5.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Incarnate Word Cardinals @ SE Louisiana Lions",
+   "commence_time": "2026-12-05T19:00:00Z",
+   "market": "h2h",
+   "bet": "SE Louisiana Lions moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-245"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-325"
+   },
+   "extra_profit_per_100": 10.05,
+   "implied_gap_pts": 5.5
   },
   {
    "sport": "College Basketball",
@@ -85,13 +67,13 @@
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-195"
+    "price": "-155"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-250"
+    "book": "BetRivers",
+    "price": "-195"
    },
-   "extra_profit_per_100": 11.28,
+   "extra_profit_per_100": 13.24,
    "implied_gap_pts": 5.3
   },
   {
@@ -114,75 +96,93 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Texas A&M-CC Islanders @ Nicholls St Colonels",
-   "commence_time": "2026-12-05T21:00:00Z",
+   "game": "Boise State Broncos @ Wichita St Shockers",
+   "commence_time": "2026-12-06T00:00:00Z",
    "market": "h2h",
-   "bet": "Nicholls St Colonels moneyline",
+   "bet": "Wichita St Shockers moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+112"
+    "price": "-182"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
+    "book": "BetRivers",
+    "price": "-230"
    },
-   "extra_profit_per_100": 21.09,
+   "extra_profit_per_100": 11.47,
    "implied_gap_pts": 5.2
   },
   {
    "sport": "College Basketball",
-   "game": "Army Knights @ Albany Great Danes",
-   "commence_time": "2026-12-06T00:00:00Z",
+   "game": "Arizona Wildcats @ St. John's Red Storm",
+   "commence_time": "2026-12-05T17:00:00Z",
    "market": "h2h",
-   "bet": "Albany Great Danes moneyline",
+   "bet": "St. John's Red Storm moneyline",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-145"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-180"
-   },
-   "extra_profit_per_100": 13.41,
-   "implied_gap_pts": 5.1
-  },
-  {
-   "sport": "NFL",
-   "game": "Philadelphia Eagles @ Arizona Cardinals",
-   "commence_time": "2026-12-06T21:05:00Z",
-   "market": "h2h",
-   "bet": "Philadelphia Eagles moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-186"
+    "price": "-135"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-235"
+    "price": "-167"
    },
-   "extra_profit_per_100": 11.21,
+   "extra_profit_per_100": 14.19,
    "implied_gap_pts": 5.1
   },
   {
    "sport": "College Basketball",
-   "game": "Mercyhurst Lakers @ Morgan St Bears",
-   "commence_time": "2026-12-05T19:00:00Z",
+   "game": "Hampton Pirates @ Howard Bison",
+   "commence_time": "2026-12-06T01:30:00Z",
    "market": "h2h",
-   "bet": "Mercyhurst Lakers moneyline",
+   "bet": "Howard Bison moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-150"
+    "book": "DraftKings",
+    "price": "-290"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-186"
+    "price": "-385"
    },
-   "extra_profit_per_100": 12.91,
+   "extra_profit_per_100": 8.51,
    "implied_gap_pts": 5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Florida Atlantic Owls @ St. Bonaventure Bonnies",
+   "commence_time": "2026-12-05T17:30:00Z",
+   "market": "h2h",
+   "bet": "St. Bonaventure Bonnies moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-260"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-335"
+   },
+   "extra_profit_per_100": 8.61,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Richmond Spiders @ Old Dominion Monarchs",
+   "commence_time": "2026-12-05T19:00:00Z",
+   "market": "h2h",
+   "bet": "Old Dominion Monarchs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-108"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 15.67,
+   "implied_gap_pts": 4.6
   }
  ]
 }
