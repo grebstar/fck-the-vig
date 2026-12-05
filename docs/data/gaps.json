@@ -1,26 +1,116 @@
 {
- "generated_at": "2026-12-05T00:18:20.410Z",
- "odds_generated_at": "2026-12-05T00:18:04.941Z",
+ "generated_at": "2026-12-05T02:18:15.078Z",
+ "odds_generated_at": "2026-12-05T02:18:06.684Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Arizona Wildcats @ St. John's Red Storm",
-   "commence_time": "2026-12-05T17:00:00Z",
-   "market": "h2h",
-   "bet": "St. John's Red Storm moneyline",
-   "books_compared": 5,
+   "game": "Florida Atlantic Owls @ St. Bonaventure Bonnies",
+   "commence_time": "2026-12-05T17:30:00Z",
+   "market": "spreads",
+   "bet": "St. Bonaventure Bonnies -6.5",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-138"
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
     "book": "Hard Rock Bet",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 23.08,
+   "implied_gap_pts": 6.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Florida Atlantic Owls @ St. Bonaventure Bonnies",
+   "commence_time": "2026-12-05T17:30:00Z",
+   "market": "spreads",
+   "bet": "Florida Atlantic Owls +6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+106"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 22.67,
+   "implied_gap_pts": 6
+  },
+  {
+   "sport": "NHL",
+   "game": "Dallas Stars @ Vancouver Canucks",
+   "commence_time": "2026-12-06T03:10:00Z",
+   "market": "spreads",
+   "bet": "Vancouver Canucks +1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "+136"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+107"
+   },
+   "extra_profit_per_100": 29,
+   "implied_gap_pts": 5.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Army Knights @ Albany Great Danes",
+   "commence_time": "2026-12-06T00:00:00Z",
+   "market": "h2h",
+   "bet": "Albany Great Danes moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "-142"
+   },
+   "worst": {
+    "book": "BetRivers",
     "price": "-180"
    },
-   "extra_profit_per_100": 16.9,
-   "implied_gap_pts": 6.3
+   "extra_profit_per_100": 14.86,
+   "implied_gap_pts": 5.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Florida Atlantic Owls @ St. Bonaventure Bonnies",
+   "commence_time": "2026-12-05T17:30:00Z",
+   "market": "h2h",
+   "bet": "St. Bonaventure Bonnies moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-275"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-375"
+   },
+   "extra_profit_per_100": 9.69,
+   "implied_gap_pts": 5.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
+   "commence_time": "2026-12-05T03:00:00Z",
+   "market": "h2h",
+   "bet": "Loyola Marymount Lions moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-150"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-190"
+   },
+   "extra_profit_per_100": 14.04,
+   "implied_gap_pts": 5.5
   },
   {
    "sport": "College Basketball",
@@ -42,147 +132,57 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Eastern Michigan Eagles @ Ball State Cardinals",
-   "commence_time": "2026-12-05T18:00:00Z",
-   "market": "h2h",
-   "bet": "Eastern Michigan Eagles moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "-142"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-175"
-   },
-   "extra_profit_per_100": 13.28,
-   "implied_gap_pts": 5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Arizona Wildcats @ St. John's Red Storm",
-   "commence_time": "2026-12-05T17:00:00Z",
-   "market": "h2h",
-   "bet": "Arizona Wildcats moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+140"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+116"
-   },
-   "extra_profit_per_100": 24,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Nebraska Cornhuskers @ Creighton Bluejays",
-   "commence_time": "2026-12-05T18:00:00Z",
-   "market": "spreads",
-   "bet": "Nebraska Cornhuskers +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-103"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-124"
-   },
-   "extra_profit_per_100": 16.44,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Oakland Golden Grizzlies @ IUPUI Jaguars",
+   "game": "Wisconsin Badgers @ Marquette Golden Eagles",
    "commence_time": "2026-12-05T19:00:00Z",
    "market": "h2h",
-   "bet": "Oakland Golden Grizzlies moneyline",
+   "bet": "Marquette Golden Eagles moneyline",
    "books_compared": 4,
    "best": {
-    "book": "BetMGM",
-    "price": "+110"
+    "book": "FanDuel",
+    "price": "-255"
    },
    "worst": {
     "book": "BetRivers",
+    "price": "-335"
+   },
+   "extra_profit_per_100": 9.37,
+   "implied_gap_pts": 5.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UTSA Roadrunners @ South Alabama Jaguars",
+   "commence_time": "2026-12-05T20:00:00Z",
+   "market": "spreads",
+   "bet": "UTSA Roadrunners +5.5",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
     "price": "-109"
    },
-   "extra_profit_per_100": 18.26,
-   "implied_gap_pts": 4.5
+   "worst": {
+    "book": "BetRivers",
+    "price": "-132"
+   },
+   "extra_profit_per_100": 15.98,
+   "implied_gap_pts": 4.7
   },
   {
-   "sport": "College Basketball",
-   "game": "Milwaukee Panthers @ Northern Illinois Huskies",
-   "commence_time": "2026-12-05T20:00:00Z",
-   "market": "h2h",
-   "bet": "Northern Illinois Huskies moneyline",
+   "sport": "NHL",
+   "game": "Dallas Stars @ Vancouver Canucks",
+   "commence_time": "2026-12-06T03:10:00Z",
+   "market": "spreads",
+   "bet": "Dallas Stars -1.5",
    "books_compared": 4,
    "best": {
-    "book": "DraftKings",
-    "price": "-185"
-   },
-   "worst": {
     "book": "BetRivers",
-    "price": "-225"
-   },
-   "extra_profit_per_100": 9.61,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "SMU Mustangs @ DePaul Blue Demons",
-   "commence_time": "2026-12-05T22:30:00Z",
-   "market": "h2h",
-   "bet": "DePaul Blue Demons moneyline",
-   "books_compared": 3,
-   "best": {
-    "book": "FanDuel",
-    "price": "-295"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-375"
-   },
-   "extra_profit_per_100": 7.23,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Nebraska Cornhuskers @ Creighton Bluejays",
-   "commence_time": "2026-12-05T18:00:00Z",
-   "market": "spreads",
-   "bet": "Creighton Bluejays -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+100"
+    "price": "-134"
    },
    "worst": {
     "book": "DraftKings",
-    "price": "-118"
+    "price": "-162"
    },
-   "extra_profit_per_100": 15.25,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Stony Brook Seawolves @ Maine Black Bears",
-   "commence_time": "2026-12-05T18:00:00Z",
-   "market": "spreads",
-   "bet": "Maine Black Bears +5.5",
-   "books_compared": 3,
-   "best": {
-    "book": "DraftKings",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 14.71,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 12.9,
+   "implied_gap_pts": 4.6
   }
  ]
 }
