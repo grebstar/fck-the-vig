@@ -1,25 +1,133 @@
 {
- "generated_at": "2026-12-06T04:18:18.775Z",
- "odds_generated_at": "2026-12-06T04:18:02.495Z",
+ "generated_at": "2026-12-06T06:18:17.342Z",
+ "odds_generated_at": "2026-12-06T06:18:05.807Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "NC State Wolfpack @ Tennessee Volunteers",
-   "commence_time": "2026-12-07T00:00:00Z",
+   "game": "Brown Bears @ Central Connecticut St Blue Devils",
+   "commence_time": "2026-12-06T20:30:00Z",
+   "market": "h2h",
+   "bet": "Brown Bears moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-205"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-278"
+   },
+   "extra_profit_per_100": 12.81,
+   "implied_gap_pts": 6.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Louisiana Tech Bulldogs @ Jacksonville St Gamecocks",
+   "commence_time": "2026-12-06T21:00:00Z",
+   "market": "h2h",
+   "bet": "Jacksonville St Gamecocks moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-128"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-162"
+   },
+   "extra_profit_per_100": 16.4,
+   "implied_gap_pts": 5.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Fairfield Stags @ Merrimack Warriors",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "market": "h2h",
+   "bet": "Merrimack Warriors moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "-290"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-400"
+   },
+   "extra_profit_per_100": 9.48,
+   "implied_gap_pts": 5.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Mt. St. Mary's Mountaineers @ Canisius Golden Griffins",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "market": "h2h",
+   "bet": "Canisius Golden Griffins moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+172"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+138"
+   },
+   "extra_profit_per_100": 34,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Brown Bears @ Central Connecticut St Blue Devils",
+   "commence_time": "2026-12-06T20:30:00Z",
+   "market": "h2h",
+   "bet": "Central Connecticut St Blue Devils moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+205"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+168"
+   },
+   "extra_profit_per_100": 37,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Siena Saints @ Quinnipiac Bobcats",
+   "commence_time": "2026-12-06T19:00:00Z",
    "market": "spreads",
-   "bet": "Tennessee Volunteers -5.5",
+   "bet": "Quinnipiac Bobcats +3.5",
    "books_compared": 4,
    "best": {
     "book": "theScore Bet",
     "price": "+100"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "-118"
+    "book": "BetRivers",
+    "price": "-120"
    },
-   "extra_profit_per_100": 15.25,
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Louisiana Tech Bulldogs @ Jacksonville St Gamecocks",
+   "commence_time": "2026-12-06T21:00:00Z",
+   "market": "h2h",
+   "bet": "Louisiana Tech Bulldogs moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+125"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+106"
+   },
+   "extra_profit_per_100": 19,
    "implied_gap_pts": 4.1
   },
   {
@@ -28,7 +136,7 @@
    "commence_time": "2026-12-06T19:00:00Z",
    "market": "h2h",
    "bet": "Niagara Purple Eagles moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
     "price": "-225"
@@ -42,147 +150,39 @@
   },
   {
    "sport": "College Basketball",
-   "game": "NC State Wolfpack @ Tennessee Volunteers",
-   "commence_time": "2026-12-07T00:00:00Z",
+   "game": "Louisiana Ragin' Cajuns @ Tulane Green Wave",
+   "commence_time": "2026-12-06T19:00:00Z",
    "market": "h2h",
-   "bet": "NC State Wolfpack moneyline",
-   "books_compared": 4,
+   "bet": "Tulane Green Wave moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "+202"
+    "book": "theScore Bet",
+    "price": "-200"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+170"
+    "book": "BetRivers",
+    "price": "-240"
    },
-   "extra_profit_per_100": 32,
+   "extra_profit_per_100": 8.33,
    "implied_gap_pts": 3.9
   },
   {
    "sport": "NFL",
-   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+   "game": "Detroit Lions @ Atlanta Falcons",
    "commence_time": "2026-12-06T18:00:00Z",
    "market": "h2h",
-   "bet": "Tampa Bay Buccaneers moneyline",
+   "bet": "Detroit Lions moneyline",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-275"
+    "price": "-300"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-335"
+    "price": "-375"
    },
-   "extra_profit_per_100": 6.51,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Davidson Wildcats @ Charleston Cougars",
-   "commence_time": "2026-12-06T19:00:00Z",
-   "market": "h2h",
-   "bet": "Charleston Cougars moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 14.09,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "NC State Wolfpack @ Tennessee Volunteers",
-   "commence_time": "2026-12-07T00:00:00Z",
-   "market": "spreads",
-   "bet": "NC State Wolfpack +5.5",
-   "books_compared": 4,
-   "best": {
-    "book": "FanDuel",
-    "price": "-104"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 12.82,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Mt. St. Mary's Mountaineers @ Canisius Golden Griffins",
-   "commence_time": "2026-12-06T18:00:00Z",
-   "market": "spreads",
-   "bet": "Mt. St. Mary's Mountaineers -3.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "-108"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-125"
-   },
-   "extra_profit_per_100": 12.59,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Mt. St. Mary's Mountaineers @ Canisius Golden Griffins",
-   "commence_time": "2026-12-06T18:00:00Z",
-   "market": "spreads",
-   "bet": "Canisius Golden Griffins +3.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 13.04,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ New Orleans Saints",
-   "commence_time": "2026-12-06T18:00:00Z",
-   "market": "totals",
-   "bet": "Under 43.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-121"
-   },
-   "extra_profit_per_100": 12.6,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NHL",
-   "game": "Nashville Predators @ St Louis Blues",
-   "commence_time": "2026-12-06T22:10:00Z",
-   "market": "spreads",
-   "bet": "Nashville Predators +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-180"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-210"
-   },
-   "extra_profit_per_100": 7.94,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 6.66,
+   "implied_gap_pts": 3.9
   }
  ]
 }
