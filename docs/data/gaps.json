@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T21:50:09.048Z",
- "odds_generated_at": "2026-12-06T21:50:01.272Z",
+ "generated_at": "2026-12-06T22:18:17.689Z",
+ "odds_generated_at": "2026-12-06T22:18:03.537Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -46,7 +46,7 @@
    "commence_time": "2026-12-08T02:10:00Z",
    "market": "spreads",
    "bet": "Vancouver Canucks +1.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "Hard Rock Bet",
     "price": "+100"
@@ -56,6 +56,24 @@
     "price": "-115"
    },
    "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Columbus Blue Jackets @ Tampa Bay Lightning",
+   "commence_time": "2026-12-08T00:10:00Z",
+   "market": "spreads",
+   "bet": "Columbus Blue Jackets +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "-180"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-210"
+   },
+   "extra_profit_per_100": 7.94,
    "implied_gap_pts": 3.5
   },
   {
@@ -82,13 +100,13 @@
    "commence_time": "2026-12-08T02:10:00Z",
    "market": "spreads",
    "bet": "Washington Capitals -1.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "DraftKings",
     "price": "-105"
    },
    "worst": {
-    "book": "Hard Rock Bet",
+    "book": "theScore Bet",
     "price": "-120"
    },
    "extra_profit_per_100": 11.91,
@@ -149,39 +167,21 @@
    "implied_gap_pts": 3.2
   },
   {
-   "sport": "NBA",
-   "game": "Washington Wizards @ New York Knicks",
-   "commence_time": "2026-12-06T23:10:00Z",
-   "market": "h2h",
-   "bet": "New York Knicks moneyline",
+   "sport": "NHL",
+   "game": "Winnipeg Jets @ Anaheim Ducks",
+   "commence_time": "2026-12-07T01:10:00Z",
+   "market": "spreads",
+   "bet": "Winnipeg Jets +1.5",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-335"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-400"
-   },
-   "extra_profit_per_100": 4.85,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Kansas Jayhawks @ Missouri Tigers",
-   "commence_time": "2026-12-06T22:00:00Z",
-   "market": "spreads",
-   "bet": "Missouri Tigers +5.5",
-   "books_compared": 5,
-   "best": {
     "book": "theScore Bet",
-    "price": "-105"
+    "price": "-180"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-118"
+    "book": "FanDuel",
+    "price": "-205"
    },
-   "extra_profit_per_100": 10.49,
+   "extra_profit_per_100": 6.78,
    "implied_gap_pts": 2.9
   }
  ]
