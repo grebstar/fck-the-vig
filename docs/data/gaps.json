@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-06T22:18:17.689Z",
- "odds_generated_at": "2026-12-06T22:18:03.537Z",
+ "generated_at": "2026-12-07T00:18:14.919Z",
+ "odds_generated_at": "2026-12-07T00:18:03.068Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "College Basketball",
+   "game": "Indiana Hoosiers @ Iowa Hawkeyes",
+   "commence_time": "2026-12-08T00:00:00Z",
+   "market": "h2h",
+   "bet": "Iowa Hawkeyes moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-150"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-177"
+   },
+   "extra_profit_per_100": 10.17,
+   "implied_gap_pts": 3.9
+  },
   {
    "sport": "NHL",
    "game": "Winnipeg Jets @ Anaheim Ducks",
@@ -24,21 +42,21 @@
   },
   {
    "sport": "NHL",
-   "game": "Ottawa Senators @ Montréal Canadiens",
-   "commence_time": "2026-12-07T00:10:00Z",
+   "game": "Buffalo Sabres @ Seattle Kraken",
+   "commence_time": "2026-12-07T01:10:00Z",
    "market": "spreads",
-   "bet": "Montréal Canadiens -1.5",
+   "bet": "Seattle Kraken +1.5",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+210"
+    "book": "theScore Bet",
+    "price": "-160"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+180"
+    "book": "FanDuel",
+    "price": "-188"
    },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 9.31,
+   "implied_gap_pts": 3.7
   },
   {
    "sport": "NHL",
@@ -77,24 +95,6 @@
    "implied_gap_pts": 3.5
   },
   {
-   "sport": "NBA",
-   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
-   "commence_time": "2026-12-07T00:10:00Z",
-   "market": "h2h",
-   "bet": "Los Angeles Lakers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-109"
-   },
-   "extra_profit_per_100": 13.26,
-   "implied_gap_pts": 3.4
-  },
-  {
    "sport": "NHL",
    "game": "Washington Capitals @ Vancouver Canucks",
    "commence_time": "2026-12-08T02:10:00Z",
@@ -106,7 +106,7 @@
     "price": "-105"
    },
    "worst": {
-    "book": "theScore Bet",
+    "book": "Hard Rock Bet",
     "price": "-120"
    },
    "extra_profit_per_100": 11.91,
@@ -116,19 +116,19 @@
    "sport": "NHL",
    "game": "Buffalo Sabres @ Seattle Kraken",
    "commence_time": "2026-12-07T01:10:00Z",
-   "market": "spreads",
-   "bet": "Seattle Kraken +1.5",
+   "market": "totals",
+   "bet": "Under 6.5",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-160"
+    "book": "DraftKings",
+    "price": "-102"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "-184"
+    "price": "-115"
    },
-   "extra_profit_per_100": 8.15,
-   "implied_gap_pts": 3.3
+   "extra_profit_per_100": 11.08,
+   "implied_gap_pts": 3
   },
   {
    "sport": "NHL",
@@ -139,50 +139,50 @@
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+148"
+    "price": "+152"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+130"
+    "book": "theScore Bet",
+    "price": "+135"
    },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 3.2
+   "extra_profit_per_100": 17,
+   "implied_gap_pts": 2.9
   },
   {
    "sport": "NHL",
-   "game": "Ottawa Senators @ Montréal Canadiens",
-   "commence_time": "2026-12-07T00:10:00Z",
-   "market": "spreads",
-   "bet": "Ottawa Senators +1.5",
+   "game": "Buffalo Sabres @ Seattle Kraken",
+   "commence_time": "2026-12-07T01:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-235"
+    "book": "FanDuel",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-118"
+   },
+   "extra_profit_per_100": 10.49,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Colorado Avalanche @ New York Islanders",
+   "commence_time": "2026-12-07T18:10:00Z",
+   "market": "spreads",
+   "bet": "New York Islanders +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "-190"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-275"
+    "price": "-215"
    },
-   "extra_profit_per_100": 6.19,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "NHL",
-   "game": "Winnipeg Jets @ Anaheim Ducks",
-   "commence_time": "2026-12-07T01:10:00Z",
-   "market": "spreads",
-   "bet": "Winnipeg Jets +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-180"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-205"
-   },
-   "extra_profit_per_100": 6.78,
-   "implied_gap_pts": 2.9
+   "extra_profit_per_100": 6.12,
+   "implied_gap_pts": 2.7
   }
  ]
 }
