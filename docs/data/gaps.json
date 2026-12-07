@@ -1,27 +1,9 @@
 {
- "generated_at": "2026-12-07T10:18:14.536Z",
- "odds_generated_at": "2026-12-07T10:18:06.140Z",
+ "generated_at": "2026-12-07T12:18:10.037Z",
+ "odds_generated_at": "2026-12-07T12:18:01.867Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "Mercyhurst Lakers @ Coppin St Eagles",
-   "commence_time": "2026-12-08T00:00:00Z",
-   "market": "h2h",
-   "bet": "Mercyhurst Lakers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-118"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-157"
-   },
-   "extra_profit_per_100": 21.06,
-   "implied_gap_pts": 7
-  },
   {
    "sport": "NHL",
    "game": "Washington Capitals @ Vancouver Canucks",
@@ -42,29 +24,11 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Mercyhurst Lakers @ Coppin St Eagles",
-   "commence_time": "2026-12-08T00:00:00Z",
-   "market": "h2h",
-   "bet": "Coppin St Eagles moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+120"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-102"
-   },
-   "extra_profit_per_100": 21.96,
-   "implied_gap_pts": 5
-  },
-  {
-   "sport": "College Basketball",
    "game": "Indiana Hoosiers @ Iowa Hawkeyes",
    "commence_time": "2026-12-08T00:00:00Z",
    "market": "h2h",
    "bet": "Iowa Hawkeyes moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
     "price": "-134"
@@ -95,18 +59,54 @@
    "implied_gap_pts": 4.9
   },
   {
+   "sport": "NHL",
+   "game": "Colorado Avalanche @ New York Islanders",
+   "commence_time": "2026-12-07T18:10:00Z",
+   "market": "spreads",
+   "bet": "Colorado Avalanche -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+170"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 4.6
+  },
+  {
    "sport": "College Basketball",
-   "game": "East Texas A&M Lions @ Lamar Cardinals",
+   "game": "Houston Christian Huskies @ SE Louisiana Lions",
+   "commence_time": "2026-12-08T00:00:00Z",
+   "market": "h2h",
+   "bet": "SE Louisiana Lions moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+120"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+100"
+   },
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Mercyhurst Lakers @ Coppin St Eagles",
    "commence_time": "2026-12-08T00:00:00Z",
    "market": "spreads",
-   "bet": "Lamar Cardinals -11.5",
-   "books_compared": 4,
+   "bet": "Mercyhurst Lakers -1.5",
+   "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
+    "book": "DraftKings",
     "price": "+100"
    },
    "worst": {
-    "book": "FanDuel",
+    "book": "Hard Rock Bet",
     "price": "-120"
    },
    "extra_profit_per_100": 16.67,
@@ -114,39 +114,39 @@
   },
   {
    "sport": "College Basketball",
-   "game": "East Texas A&M Lions @ Lamar Cardinals",
+   "game": "Mercyhurst Lakers @ Coppin St Eagles",
    "commence_time": "2026-12-08T00:00:00Z",
-   "market": "spreads",
-   "bet": "East Texas A&M Lions +11.5",
-   "books_compared": 4,
-   "best": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 14.71,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "NHL",
-   "game": "New Jersey Devils @ New York Rangers",
-   "commence_time": "2026-12-08T00:10:00Z",
-   "market": "spreads",
-   "bet": "New York Rangers +1.5",
+   "market": "h2h",
+   "bet": "Mercyhurst Lakers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-180"
+    "book": "BetMGM",
+    "price": "-118"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "-215"
+    "book": "BetRivers",
+    "price": "-141"
    },
-   "extra_profit_per_100": 9.05,
-   "implied_gap_pts": 4
+   "extra_profit_per_100": 13.83,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Mercyhurst Lakers @ Coppin St Eagles",
+   "commence_time": "2026-12-08T00:00:00Z",
+   "market": "spreads",
+   "bet": "Coppin St Eagles +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 15.24,
+   "implied_gap_pts": 4.3
   },
   {
    "sport": "College Basketball",
@@ -154,35 +154,35 @@
    "commence_time": "2026-12-08T00:00:00Z",
    "market": "h2h",
    "bet": "Indiana Hoosiers moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "Hard Rock Bet",
-    "price": "+130"
+    "price": "+135"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "+112"
+    "price": "+114"
    },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 3.7
+   "extra_profit_per_100": 21,
+   "implied_gap_pts": 4.2
   },
   {
-   "sport": "NFL",
-   "game": "Dallas Cowboys @ Seattle Seahawks",
-   "commence_time": "2026-12-08T01:15:00Z",
-   "market": "h2h",
-   "bet": "Seattle Seahawks moneyline",
-   "books_compared": 6,
+   "sport": "NHL",
+   "game": "Colorado Avalanche @ New York Islanders",
+   "commence_time": "2026-12-07T18:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 5,
    "best": {
     "book": "theScore Bet",
-    "price": "-275"
+    "price": "+110"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-335"
+    "price": "-107"
    },
-   "extra_profit_per_100": 6.51,
-   "implied_gap_pts": 3.7
+   "extra_profit_per_100": 16.54,
+   "implied_gap_pts": 4.1
   }
  ]
 }
