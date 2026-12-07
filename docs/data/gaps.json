@@ -1,26 +1,170 @@
 {
- "generated_at": "2026-12-07T06:18:16.604Z",
- "odds_generated_at": "2026-12-07T06:18:04.586Z",
+ "generated_at": "2026-12-07T08:18:11.401Z",
+ "odds_generated_at": "2026-12-07T08:18:03.181Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "College Basketball",
-   "game": "Houston Christian Huskies @ SE Louisiana Lions",
-   "commence_time": "2026-12-08T00:00:00Z",
+   "sport": "NHL",
+   "game": "Washington Capitals @ Vancouver Canucks",
+   "commence_time": "2026-12-08T02:10:00Z",
    "market": "h2h",
-   "bet": "Houston Christian Huskies moneyline",
+   "bet": "Vancouver Canucks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "+275"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+200"
+   },
+   "extra_profit_per_100": 75,
+   "implied_gap_pts": 6.7
+  },
+  {
+   "sport": "NHL",
+   "game": "New Jersey Devils @ New York Rangers",
+   "commence_time": "2026-12-08T00:10:00Z",
+   "market": "spreads",
+   "bet": "New Jersey Devils -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+172"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 32,
+   "implied_gap_pts": 4.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Washington Capitals @ Vancouver Canucks",
+   "commence_time": "2026-12-08T02:10:00Z",
+   "market": "spreads",
+   "bet": "Vancouver Canucks +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-114"
+   },
+   "extra_profit_per_100": 17.28,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "East Texas A&M Lions @ Lamar Cardinals",
+   "commence_time": "2026-12-08T00:00:00Z",
+   "market": "spreads",
+   "bet": "Lamar Cardinals -11.5",
    "books_compared": 4,
    "best": {
-    "book": "DraftKings",
-    "price": "-115"
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Washington Capitals @ Vancouver Canucks",
+   "commence_time": "2026-12-08T02:10:00Z",
+   "market": "h2h",
+   "bet": "Washington Capitals moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "-275"
    },
    "worst": {
     "book": "BetMGM",
-    "price": "-135"
+    "price": "-350"
    },
-   "extra_profit_per_100": 12.89,
-   "implied_gap_pts": 4
+   "extra_profit_per_100": 7.79,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "NBA",
+   "game": "Brooklyn Nets @ Chicago Bulls",
+   "commence_time": "2026-12-08T01:10:00Z",
+   "market": "h2h",
+   "bet": "Chicago Bulls moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-146"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-175"
+   },
+   "extra_profit_per_100": 11.35,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Mercyhurst Lakers @ Coppin St Eagles",
+   "commence_time": "2026-12-08T00:00:00Z",
+   "market": "h2h",
+   "bet": "Coppin St Eagles moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "+136"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+115"
+   },
+   "extra_profit_per_100": 21,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "East Texas A&M Lions @ Lamar Cardinals",
+   "commence_time": "2026-12-08T00:00:00Z",
+   "market": "spreads",
+   "bet": "East Texas A&M Lions +11.5",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 14.71,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "NHL",
+   "game": "Washington Capitals @ Vancouver Canucks",
+   "commence_time": "2026-12-08T02:10:00Z",
+   "market": "spreads",
+   "bet": "Washington Capitals -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-106"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 14.34,
+   "implied_gap_pts": 4.1
   },
   {
    "sport": "College Basketball",
@@ -39,150 +183,6 @@
    },
    "extra_profit_per_100": 10.17,
    "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Houston Christian Huskies @ SE Louisiana Lions",
-   "commence_time": "2026-12-08T00:00:00Z",
-   "market": "h2h",
-   "bet": "SE Louisiana Lions moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "BetMGM",
-    "price": "+110"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "-105"
-   },
-   "extra_profit_per_100": 14.76,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "NHL",
-   "game": "Washington Capitals @ Vancouver Canucks",
-   "commence_time": "2026-12-08T02:10:00Z",
-   "market": "spreads",
-   "bet": "Vancouver Canucks +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 13.04,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NBA",
-   "game": "Charlotte Hornets @ Toronto Raptors",
-   "commence_time": "2026-12-08T00:40:00Z",
-   "market": "h2h",
-   "bet": "Charlotte Hornets moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "+196"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+170"
-   },
-   "extra_profit_per_100": 26,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Florida Gulf Coast Eagles @ Loyola Marymount Lions",
-   "commence_time": "2026-12-08T00:30:00Z",
-   "market": "spreads",
-   "bet": "Loyola Marymount Lions -7.5",
-   "books_compared": 3,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NHL",
-   "game": "Washington Capitals @ Vancouver Canucks",
-   "commence_time": "2026-12-08T02:10:00Z",
-   "market": "spreads",
-   "bet": "Washington Capitals -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NHL",
-   "game": "Washington Capitals @ Vancouver Canucks",
-   "commence_time": "2026-12-08T02:10:00Z",
-   "market": "h2h",
-   "bet": "Washington Capitals moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-250"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-295"
-   },
-   "extra_profit_per_100": 6.1,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Texas A&M-CC Islanders @ New Orleans Privateers",
-   "commence_time": "2026-12-08T00:30:00Z",
-   "market": "h2h",
-   "bet": "New Orleans Privateers moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "BetMGM",
-    "price": "+140"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+123"
-   },
-   "extra_profit_per_100": 17,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "NHL",
-   "game": "Washington Capitals @ Vancouver Canucks",
-   "commence_time": "2026-12-08T02:10:00Z",
-   "market": "h2h",
-   "bet": "Vancouver Canucks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "+230"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+200"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3
   }
  ]
 }
