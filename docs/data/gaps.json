@@ -1,67 +1,31 @@
 {
- "generated_at": "2026-12-08T08:18:14.210Z",
- "odds_generated_at": "2026-12-08T08:18:04.378Z",
+ "generated_at": "2026-12-08T10:18:10.381Z",
+ "odds_generated_at": "2026-12-08T10:18:02.197Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "South Dakota Coyotes @ Montana Grizzlies",
-   "commence_time": "2026-12-09T02:00:00Z",
-   "market": "spreads",
-   "bet": "South Dakota Coyotes +4.5",
-   "books_compared": 3,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-137"
-   },
-   "extra_profit_per_100": 17.92,
-   "implied_gap_pts": 5.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "South Dakota Coyotes @ Montana Grizzlies",
-   "commence_time": "2026-12-09T02:00:00Z",
-   "market": "spreads",
-   "bet": "Montana Grizzlies -4.5",
-   "books_compared": 3,
-   "best": {
-    "book": "BetRivers",
-    "price": "+112"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 21.09,
-   "implied_gap_pts": 5.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Hofstra Pride @ Columbia Lions",
-   "commence_time": "2026-12-09T00:00:00Z",
+   "game": "Bucknell Bison @ UMBC Retrievers",
+   "commence_time": "2026-12-08T23:00:00Z",
    "market": "h2h",
-   "bet": "Columbia Lions moneyline",
+   "bet": "UMBC Retrievers moneyline",
    "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-215"
+    "book": "theScore Bet",
+    "price": "-170"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-275"
+    "price": "-215"
    },
-   "extra_profit_per_100": 10.15,
-   "implied_gap_pts": 5.1
+   "extra_profit_per_100": 12.31,
+   "implied_gap_pts": 5.3
   },
   {
    "sport": "NHL",
    "game": "Colorado Avalanche @ St Louis Blues",
-   "commence_time": "2026-12-09T01:00:00Z",
+   "commence_time": "2026-12-09T01:09:00Z",
    "market": "spreads",
    "bet": "Colorado Avalanche -1.5",
    "books_compared": 4,
@@ -79,7 +43,7 @@
   {
    "sport": "NHL",
    "game": "Nashville Predators @ Calgary Flames",
-   "commence_time": "2026-12-09T01:00:00Z",
+   "commence_time": "2026-12-09T01:10:00Z",
    "market": "spreads",
    "bet": "Calgary Flames +1.5",
    "books_compared": 6,
@@ -113,27 +77,9 @@
    "implied_gap_pts": 4.6
   },
   {
-   "sport": "College Basketball",
-   "game": "Bucknell Bison @ UMBC Retrievers",
-   "commence_time": "2026-12-08T23:00:00Z",
-   "market": "h2h",
-   "bet": "UMBC Retrievers moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "FanDuel",
-    "price": "-176"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-215"
-   },
-   "extra_profit_per_100": 10.31,
-   "implied_gap_pts": 4.5
-  },
-  {
    "sport": "NHL",
    "game": "Nashville Predators @ Calgary Flames",
-   "commence_time": "2026-12-09T01:00:00Z",
+   "commence_time": "2026-12-09T01:10:00Z",
    "market": "spreads",
    "bet": "Nashville Predators -1.5",
    "books_compared": 6,
@@ -154,7 +100,7 @@
    "commence_time": "2026-12-08T23:00:00Z",
    "market": "h2h",
    "bet": "Bucknell Bison moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "BetRivers",
     "price": "+170"
@@ -167,22 +113,76 @@
    "implied_gap_pts": 4.3
   },
   {
-   "sport": "College Basketball",
-   "game": "Hofstra Pride @ Columbia Lions",
-   "commence_time": "2026-12-09T00:00:00Z",
-   "market": "h2h",
-   "bet": "Hofstra Pride moneyline",
-   "books_compared": 5,
+   "sport": "NHL",
+   "game": "Edmonton Oilers @ Minnesota Wild",
+   "commence_time": "2026-12-09T01:08:00Z",
+   "market": "spreads",
+   "bet": "Edmonton Oilers +1.5",
+   "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+210"
+    "book": "BetMGM",
+    "price": "-170"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "+176"
+    "price": "-205"
    },
-   "extra_profit_per_100": 34,
+   "extra_profit_per_100": 10.04,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "NHL",
+   "game": "Seattle Kraken @ San Jose Sharks",
+   "commence_time": "2026-12-09T03:10:00Z",
+   "market": "spreads",
+   "bet": "San Jose Sharks -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+190"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+160"
+   },
+   "extra_profit_per_100": 30,
    "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "La Salle Explorers @ Monmouth Hawks",
+   "commence_time": "2026-12-09T00:00:00Z",
+   "market": "spreads",
+   "bet": "Monmouth Hawks +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-110"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-129"
+   },
+   "extra_profit_per_100": 13.39,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "South Dakota Coyotes @ Montana Grizzlies",
+   "commence_time": "2026-12-09T02:00:00Z",
+   "market": "totals",
+   "bet": "Over 144.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-117"
+   },
+   "extra_profit_per_100": 14.53,
+   "implied_gap_pts": 3.9
   }
  ]
 }
