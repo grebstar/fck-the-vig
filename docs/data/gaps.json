@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-08T10:18:10.381Z",
- "odds_generated_at": "2026-12-08T10:18:02.197Z",
+ "generated_at": "2026-12-08T12:18:11.844Z",
+ "odds_generated_at": "2026-12-08T12:18:03.192Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Bucknell Bison @ UMBC Retrievers",
-   "commence_time": "2026-12-08T23:00:00Z",
+   "game": "Loyola (MD) Greyhounds @ Manhattan Jaspers",
+   "commence_time": "2026-12-09T00:00:00Z",
    "market": "h2h",
-   "bet": "UMBC Retrievers moneyline",
-   "books_compared": 5,
+   "bet": "Manhattan Jaspers moneyline",
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-170"
+    "price": "-215"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-215"
+    "price": "-275"
    },
-   "extra_profit_per_100": 12.31,
-   "implied_gap_pts": 5.3
+   "extra_profit_per_100": 10.15,
+   "implied_gap_pts": 5.1
   },
   {
    "sport": "NHL",
@@ -41,6 +41,42 @@
    "implied_gap_pts": 4.9
   },
   {
+   "sport": "College Basketball",
+   "game": "Bucknell Bison @ UMBC Retrievers",
+   "commence_time": "2026-12-08T23:00:00Z",
+   "market": "h2h",
+   "bet": "UMBC Retrievers moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-170"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-210"
+   },
+   "extra_profit_per_100": 11.2,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Denver Pioneers @ UMKC Kangaroos",
+   "commence_time": "2026-12-08T23:30:00Z",
+   "market": "h2h",
+   "bet": "UMKC Kangaroos moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-134"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-162"
+   },
+   "extra_profit_per_100": 12.9,
+   "implied_gap_pts": 4.6
+  },
+  {
    "sport": "NHL",
    "game": "Nashville Predators @ Calgary Flames",
    "commence_time": "2026-12-09T01:10:00Z",
@@ -56,24 +92,6 @@
     "price": "-235"
    },
    "extra_profit_per_100": 10.08,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Loyola (MD) Greyhounds @ Manhattan Jaspers",
-   "commence_time": "2026-12-09T00:00:00Z",
-   "market": "h2h",
-   "bet": "Manhattan Jaspers moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-220"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-275"
-   },
-   "extra_profit_per_100": 9.09,
    "implied_gap_pts": 4.6
   },
   {
@@ -95,40 +113,58 @@
    "implied_gap_pts": 4.3
   },
   {
-   "sport": "College Basketball",
-   "game": "Bucknell Bison @ UMBC Retrievers",
-   "commence_time": "2026-12-08T23:00:00Z",
-   "market": "h2h",
-   "bet": "Bucknell Bison moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+170"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+142"
-   },
-   "extra_profit_per_100": 28,
-   "implied_gap_pts": 4.3
-  },
-  {
    "sport": "NHL",
-   "game": "Edmonton Oilers @ Minnesota Wild",
-   "commence_time": "2026-12-09T01:08:00Z",
+   "game": "New York Rangers @ Carolina Hurricanes",
+   "commence_time": "2026-12-09T00:07:00Z",
    "market": "spreads",
-   "bet": "Edmonton Oilers +1.5",
+   "bet": "New York Rangers +1.5",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-170"
+    "book": "theScore Bet",
+    "price": "+120"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "-205"
+    "price": "+102"
    },
-   "extra_profit_per_100": 10.04,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 18,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Albany Great Danes @ Cornell Big Red",
+   "commence_time": "2026-12-09T00:00:00Z",
+   "market": "spreads",
+   "bet": "Cornell Big Red -11.5",
+   "books_compared": 4,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-118"
+   },
+   "extra_profit_per_100": 15.25,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Albany Great Danes @ Cornell Big Red",
+   "commence_time": "2026-12-09T00:00:00Z",
+   "market": "spreads",
+   "bet": "Albany Great Danes +11.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetMGM",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 14.71,
+   "implied_gap_pts": 4.1
   },
   {
    "sport": "NHL",
@@ -147,42 +183,6 @@
    },
    "extra_profit_per_100": 30,
    "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "La Salle Explorers @ Monmouth Hawks",
-   "commence_time": "2026-12-09T00:00:00Z",
-   "market": "spreads",
-   "bet": "Monmouth Hawks +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-129"
-   },
-   "extra_profit_per_100": 13.39,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "South Dakota Coyotes @ Montana Grizzlies",
-   "commence_time": "2026-12-09T02:00:00Z",
-   "market": "totals",
-   "bet": "Over 144.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-117"
-   },
-   "extra_profit_per_100": 14.53,
-   "implied_gap_pts": 3.9
   }
  ]
 }
