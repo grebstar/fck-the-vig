@@ -1,44 +1,62 @@
 {
- "generated_at": "2026-12-09T20:18:13.874Z",
- "odds_generated_at": "2026-12-09T20:18:04.357Z",
+ "generated_at": "2026-12-09T22:19:36.168Z",
+ "odds_generated_at": "2026-12-09T22:19:26.651Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NHL",
-   "game": "Pittsburgh Penguins @ Florida Panthers",
-   "commence_time": "2026-12-11T00:10:00Z",
+   "sport": "College Basketball",
+   "game": "NJIT Highlanders @ New Haven Chargers",
+   "commence_time": "2026-12-10T00:00:17Z",
    "market": "spreads",
-   "bet": "Florida Panthers -1.5",
+   "bet": "NJIT Highlanders -1.5",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+138"
+    "book": "Hard Rock Bet",
+    "price": "+105"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+115"
+    "book": "theScore Bet",
+    "price": "-115"
    },
-   "extra_profit_per_100": 23,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 18.04,
+   "implied_gap_pts": 4.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "NJIT Highlanders @ New Haven Chargers",
+   "commence_time": "2026-12-10T00:00:17Z",
+   "market": "spreads",
+   "bet": "New Haven Chargers +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-127"
+   },
+   "extra_profit_per_100": 16.5,
+   "implied_gap_pts": 4.7
   },
   {
    "sport": "NHL",
-   "game": "Pittsburgh Penguins @ Florida Panthers",
+   "game": "Minnesota Wild @ Columbus Blue Jackets",
    "commence_time": "2026-12-11T00:10:00Z",
    "market": "spreads",
-   "bet": "Pittsburgh Penguins +1.5",
+   "bet": "Columbus Blue Jackets +1.5",
    "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "-145"
+    "book": "DraftKings",
+    "price": "-175"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-175"
+    "price": "-215"
    },
-   "extra_profit_per_100": 11.83,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 10.63,
+   "implied_gap_pts": 4.6
   },
   {
    "sport": "NHL",
@@ -57,78 +75,6 @@
    },
    "extra_profit_per_100": 8.47,
    "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "UT-Arlington Mavericks @ Stephen F. Austin Lumberjacks",
-   "commence_time": "2026-12-10T00:30:00Z",
-   "market": "h2h",
-   "bet": "Stephen F. Austin Lumberjacks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-275"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-345"
-   },
-   "extra_profit_per_100": 7.37,
-   "implied_gap_pts": 4.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Kennesaw St Owls @ Georgia St Panthers",
-   "commence_time": "2026-12-10T00:00:00Z",
-   "market": "h2h",
-   "bet": "Georgia St Panthers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-118"
-   },
-   "extra_profit_per_100": 15.25,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "NHL",
-   "game": "Minnesota Wild @ Columbus Blue Jackets",
-   "commence_time": "2026-12-11T00:10:00Z",
-   "market": "spreads",
-   "bet": "Columbus Blue Jackets +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-175"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-210"
-   },
-   "extra_profit_per_100": 9.52,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Denver Pioneers @ Sam Houston St Bearkats",
-   "commence_time": "2026-12-09T21:00:00Z",
-   "market": "h2h",
-   "bet": "Sam Houston St Bearkats moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-315"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-400"
-   },
-   "extra_profit_per_100": 6.75,
-   "implied_gap_pts": 4.1
   },
   {
    "sport": "NHL",
@@ -183,6 +129,60 @@
    },
    "extra_profit_per_100": 7.71,
    "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Minnesota Wild @ Columbus Blue Jackets",
+   "commence_time": "2026-12-11T00:10:00Z",
+   "market": "spreads",
+   "bet": "Minnesota Wild -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+170"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+145"
+   },
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "North Dakota Fighting Hawks @ SIU-Edwardsville Cougars",
+   "commence_time": "2026-12-10T00:00:00Z",
+   "market": "h2h",
+   "bet": "SIU-Edwardsville Cougars moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-142"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-165"
+   },
+   "extra_profit_per_100": 9.81,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Michigan Wolverines @ Rutgers Scarlet Knights",
+   "commence_time": "2026-12-09T23:30:00Z",
+   "market": "h2h",
+   "bet": "Michigan Wolverines moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-250"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-300"
+   },
+   "extra_profit_per_100": 6.67,
+   "implied_gap_pts": 3.6
   }
  ]
 }
