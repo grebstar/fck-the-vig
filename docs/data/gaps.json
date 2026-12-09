@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T12:18:11.426Z",
- "odds_generated_at": "2026-12-09T12:18:03.402Z",
+ "generated_at": "2026-12-09T14:18:13.411Z",
+ "odds_generated_at": "2026-12-09T14:18:04.200Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -10,7 +10,7 @@
    "commence_time": "2026-12-11T00:10:00Z",
    "market": "h2h",
    "bet": "Indiana Pacers moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "Hard Rock Bet",
     "price": "-175"
@@ -24,39 +24,21 @@
   },
   {
    "sport": "College Basketball",
-   "game": "UMass Lowell River Hawks @ Sacred Heart Pioneers",
-   "commence_time": "2026-12-09T16:00:00Z",
-   "market": "h2h",
-   "bet": "UMass Lowell River Hawks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-130"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-159"
-   },
-   "extra_profit_per_100": 14.03,
-   "implied_gap_pts": 4.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "James Madison Dukes @ North Carolina A&T Aggies",
+   "game": "Coastal Carolina Chanticleers @ East Carolina Pirates",
    "commence_time": "2026-12-10T00:00:00Z",
    "market": "h2h",
-   "bet": "James Madison Dukes moneyline",
-   "books_compared": 5,
+   "bet": "East Carolina Pirates moneyline",
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-220"
+    "price": "-250"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-278"
+    "book": "Hard Rock Bet",
+    "price": "-325"
    },
-   "extra_profit_per_100": 9.48,
-   "implied_gap_pts": 4.8
+   "extra_profit_per_100": 9.23,
+   "implied_gap_pts": 5
   },
   {
    "sport": "College Basketball",
@@ -64,17 +46,17 @@
    "commence_time": "2026-12-10T00:30:00Z",
    "market": "h2h",
    "bet": "Tenn-Martin Skyhawks moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-176"
+    "price": "-210"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-215"
+    "price": "-265"
    },
-   "extra_profit_per_100": 10.31,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 9.88,
+   "implied_gap_pts": 4.9
   },
   {
    "sport": "College Basketball",
@@ -88,46 +70,82 @@
     "price": "-135"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-162"
+    "book": "Hard Rock Bet",
+    "price": "-165"
    },
-   "extra_profit_per_100": 12.34,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 13.46,
+   "implied_gap_pts": 4.8
   },
   {
    "sport": "College Basketball",
-   "game": "UMass Lowell River Hawks @ Sacred Heart Pioneers",
-   "commence_time": "2026-12-09T16:00:00Z",
+   "game": "Tenn-Martin Skyhawks @ North Alabama Lions",
+   "commence_time": "2026-12-10T00:30:00Z",
    "market": "h2h",
-   "bet": "Sacred Heart Pioneers moneyline",
+   "bet": "North Alabama Lions moneyline",
    "books_compared": 6,
    "best": {
     "book": "Hard Rock Bet",
-    "price": "+130"
+    "price": "+210"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "+110"
+    "book": "FanDuel",
+    "price": "+172"
    },
-   "extra_profit_per_100": 20,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 38,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Coastal Carolina Chanticleers @ East Carolina Pirates",
+   "commence_time": "2026-12-10T00:00:00Z",
+   "market": "h2h",
+   "bet": "Coastal Carolina Chanticleers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+250"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+205"
+   },
+   "extra_profit_per_100": 45,
+   "implied_gap_pts": 4.2
   },
   {
    "sport": "College Basketball",
    "game": "James Madison Dukes @ North Carolina A&T Aggies",
    "commence_time": "2026-12-10T00:00:00Z",
    "market": "h2h",
-   "bet": "North Carolina A&T Aggies moneyline",
-   "books_compared": 5,
+   "bet": "James Madison Dukes moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+220"
+    "book": "FanDuel",
+    "price": "-225"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+184"
+    "book": "BetRivers",
+    "price": "-275"
    },
-   "extra_profit_per_100": 36,
+   "extra_profit_per_100": 8.08,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "NJIT Highlanders @ New Haven Chargers",
+   "commence_time": "2026-12-10T00:00:17Z",
+   "market": "h2h",
+   "bet": "NJIT Highlanders moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+135"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "+115"
+   },
+   "extra_profit_per_100": 20,
    "implied_gap_pts": 4
   },
   {
@@ -149,30 +167,12 @@
    "implied_gap_pts": 3.9
   },
   {
-   "sport": "College Basketball",
-   "game": "UT-Arlington Mavericks @ Stephen F. Austin Lumberjacks",
-   "commence_time": "2026-12-10T00:30:00Z",
-   "market": "h2h",
-   "bet": "UT-Arlington Mavericks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+310"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+255"
-   },
-   "extra_profit_per_100": 55,
-   "implied_gap_pts": 3.8
-  },
-  {
    "sport": "NBA",
    "game": "Indiana Pacers @ Washington Wizards",
    "commence_time": "2026-12-11T00:10:00Z",
    "market": "h2h",
    "bet": "Washington Wizards moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "BetRivers",
     "price": "+170"
