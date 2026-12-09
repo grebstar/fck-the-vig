@@ -1,44 +1,170 @@
 {
- "generated_at": "2026-12-09T02:18:14.530Z",
- "odds_generated_at": "2026-12-09T02:18:03.482Z",
+ "generated_at": "2026-12-09T03:47:21.639Z",
+ "odds_generated_at": "2026-12-09T03:47:09.959Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Michigan Wolverines @ Rutgers Scarlet Knights",
-   "commence_time": "2026-12-09T23:30:00Z",
+   "game": "West Virginia Mountaineers @ Pittsburgh Panthers",
+   "commence_time": "2026-12-09T23:00:00Z",
    "market": "h2h",
-   "bet": "Michigan Wolverines moneyline",
+   "bet": "West Virginia Mountaineers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-185"
+    "book": "FanDuel",
+    "price": "-118"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-245"
+    "price": "-148"
    },
-   "extra_profit_per_100": 13.23,
-   "implied_gap_pts": 6.1
+   "extra_profit_per_100": 17.18,
+   "implied_gap_pts": 5.5
   },
   {
    "sport": "College Basketball",
-   "game": "Michigan Wolverines @ Rutgers Scarlet Knights",
-   "commence_time": "2026-12-09T23:30:00Z",
+   "game": "West Virginia Mountaineers @ Pittsburgh Panthers",
+   "commence_time": "2026-12-09T23:00:00Z",
    "market": "h2h",
-   "bet": "Rutgers Scarlet Knights moneyline",
+   "bet": "Pittsburgh Panthers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+190"
+    "book": "Hard Rock Bet",
+    "price": "+120"
    },
    "worst": {
-    "book": "DraftKings",
-    "price": "+154"
+    "book": "FanDuel",
+    "price": "-102"
    },
-   "extra_profit_per_100": 36,
-   "implied_gap_pts": 4.9
+   "extra_profit_per_100": 21.96,
+   "implied_gap_pts": 5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "James Madison Dukes @ North Carolina A&T Aggies",
+   "commence_time": "2026-12-10T00:00:00Z",
+   "market": "h2h",
+   "bet": "James Madison Dukes moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-220"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-278"
+   },
+   "extra_profit_per_100": 9.48,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "NJIT Highlanders @ New Haven Chargers",
+   "commence_time": "2026-12-10T00:00:17Z",
+   "market": "h2h",
+   "bet": "New Haven Chargers moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-160"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-195"
+   },
+   "extra_profit_per_100": 11.22,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UMass Lowell River Hawks @ Sacred Heart Pioneers",
+   "commence_time": "2026-12-09T16:00:00Z",
+   "market": "h2h",
+   "bet": "Sacred Heart Pioneers moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+125"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+105"
+   },
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Michigan St Spartans @ Maryland Terrapins",
+   "commence_time": "2026-12-10T01:30:00Z",
+   "market": "h2h",
+   "bet": "Michigan St Spartans moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-178"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-215"
+   },
+   "extra_profit_per_100": 9.67,
+   "implied_gap_pts": 4.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Eastern Michigan Eagles @ Toledo Rockets",
+   "commence_time": "2026-12-10T00:00:00Z",
+   "market": "h2h",
+   "bet": "Toledo Rockets moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "-148"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-175"
+   },
+   "extra_profit_per_100": 10.43,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "NJIT Highlanders @ New Haven Chargers",
+   "commence_time": "2026-12-10T00:00:17Z",
+   "market": "h2h",
+   "bet": "NJIT Highlanders moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "BetRivers",
+    "price": "+155"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+132"
+   },
+   "extra_profit_per_100": 23,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "CSU Northridge Matadors @ Fresno St Bulldogs",
+   "commence_time": "2026-12-10T02:00:00Z",
+   "market": "h2h",
+   "bet": "Fresno St Bulldogs moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "-135"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-159"
+   },
+   "extra_profit_per_100": 11.18,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "College Basketball",
@@ -46,7 +172,7 @@
    "commence_time": "2026-12-10T00:00:00Z",
    "market": "h2h",
    "bet": "Kent State Golden Flashes moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-182"
@@ -57,132 +183,6 @@
    },
    "extra_profit_per_100": 8.44,
    "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Eastern Michigan Eagles @ Toledo Rockets",
-   "commence_time": "2026-12-10T00:00:00Z",
-   "market": "h2h",
-   "bet": "Toledo Rockets moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "FanDuel",
-    "price": "-150"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-175"
-   },
-   "extra_profit_per_100": 9.53,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Campbell Fighting Camels @ Davidson Wildcats",
-   "commence_time": "2026-12-10T00:30:00Z",
-   "market": "spreads",
-   "bet": "Davidson Wildcats -11.5",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 13.04,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Campbell Fighting Camels @ Davidson Wildcats",
-   "commence_time": "2026-12-10T00:30:00Z",
-   "market": "spreads",
-   "bet": "Campbell Fighting Camels +11.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-121"
-   },
-   "extra_profit_per_100": 12.6,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NHL",
-   "game": "San Jose Sharks @ Los Angeles Kings",
-   "commence_time": "2026-12-10T02:40:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "+114"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+100"
-   },
-   "extra_profit_per_100": 14,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Tenn-Martin Skyhawks @ North Alabama Lions",
-   "commence_time": "2026-12-10T00:30:00Z",
-   "market": "spreads",
-   "bet": "North Alabama Lions +4.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Tenn-Martin Skyhawks @ North Alabama Lions",
-   "commence_time": "2026-12-10T00:30:00Z",
-   "market": "spreads",
-   "bet": "Tenn-Martin Skyhawks -4.5",
-   "books_compared": 4,
-   "best": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 11.08,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "NHL",
-   "game": "San Jose Sharks @ Los Angeles Kings",
-   "commence_time": "2026-12-10T02:40:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-122"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-137"
-   },
-   "extra_profit_per_100": 8.98,
-   "implied_gap_pts": 2.9
   }
  ]
 }
