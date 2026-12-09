@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T03:47:21.639Z",
- "odds_generated_at": "2026-12-09T03:47:09.959Z",
+ "generated_at": "2026-12-09T04:18:19.540Z",
+ "odds_generated_at": "2026-12-09T04:18:08.331Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -46,7 +46,7 @@
    "commence_time": "2026-12-10T00:00:00Z",
    "market": "h2h",
    "bet": "James Madison Dukes moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-220"
@@ -64,7 +64,7 @@
    "commence_time": "2026-12-10T00:00:17Z",
    "market": "h2h",
    "bet": "New Haven Chargers moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-160"
@@ -82,9 +82,9 @@
    "commence_time": "2026-12-09T16:00:00Z",
    "market": "h2h",
    "bet": "Sacred Heart Pioneers moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
+    "book": "FanDuel",
     "price": "+125"
    },
    "worst": {
@@ -114,20 +114,20 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Eastern Michigan Eagles @ Toledo Rockets",
+   "game": "James Madison Dukes @ North Carolina A&T Aggies",
    "commence_time": "2026-12-10T00:00:00Z",
    "market": "h2h",
-   "bet": "Toledo Rockets moneyline",
+   "bet": "North Carolina A&T Aggies moneyline",
    "books_compared": 5,
    "best": {
-    "book": "DraftKings",
-    "price": "-148"
+    "book": "Hard Rock Bet",
+    "price": "+220"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-175"
+    "book": "FanDuel",
+    "price": "+184"
    },
-   "extra_profit_per_100": 10.43,
+   "extra_profit_per_100": 36,
    "implied_gap_pts": 4
   },
   {
@@ -136,7 +136,7 @@
    "commence_time": "2026-12-10T00:00:17Z",
    "market": "h2h",
    "bet": "NJIT Highlanders moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "BetRivers",
     "price": "+155"
@@ -168,20 +168,20 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Kent State Golden Flashes @ Central Michigan Chippewas",
-   "commence_time": "2026-12-10T00:00:00Z",
+   "game": "UMass Lowell River Hawks @ Sacred Heart Pioneers",
+   "commence_time": "2026-12-09T16:00:00Z",
    "market": "h2h",
-   "bet": "Kent State Golden Flashes moneyline",
+   "bet": "UMass Lowell River Hawks moneyline",
    "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-182"
+    "book": "BetRivers",
+    "price": "-129"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-215"
+    "book": "FanDuel",
+    "price": "-150"
    },
-   "extra_profit_per_100": 8.44,
+   "extra_profit_per_100": 10.85,
    "implied_gap_pts": 3.7
   }
  ]
