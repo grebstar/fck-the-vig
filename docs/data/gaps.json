@@ -1,63 +1,9 @@
 {
- "generated_at": "2026-12-09T22:19:36.168Z",
- "odds_generated_at": "2026-12-09T22:19:26.651Z",
+ "generated_at": "2026-12-10T00:18:11.147Z",
+ "odds_generated_at": "2026-12-10T00:18:02.619Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "NJIT Highlanders @ New Haven Chargers",
-   "commence_time": "2026-12-10T00:00:17Z",
-   "market": "spreads",
-   "bet": "NJIT Highlanders -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 18.04,
-   "implied_gap_pts": 4.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "NJIT Highlanders @ New Haven Chargers",
-   "commence_time": "2026-12-10T00:00:17Z",
-   "market": "spreads",
-   "bet": "New Haven Chargers +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-127"
-   },
-   "extra_profit_per_100": 16.5,
-   "implied_gap_pts": 4.7
-  },
-  {
-   "sport": "NHL",
-   "game": "Minnesota Wild @ Columbus Blue Jackets",
-   "commence_time": "2026-12-11T00:10:00Z",
-   "market": "spreads",
-   "bet": "Columbus Blue Jackets +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-175"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-215"
-   },
-   "extra_profit_per_100": 10.63,
-   "implied_gap_pts": 4.6
-  },
   {
    "sport": "NHL",
    "game": "Edmonton Oilers @ Buffalo Sabres",
@@ -75,6 +21,24 @@
    },
    "extra_profit_per_100": 8.47,
    "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "NHL",
+   "game": "San Jose Sharks @ Los Angeles Kings",
+   "commence_time": "2026-12-10T02:40:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-118"
+   },
+   "extra_profit_per_100": 15.25,
+   "implied_gap_pts": 4.1
   },
   {
    "sport": "NHL",
@@ -96,24 +60,6 @@
   },
   {
    "sport": "NHL",
-   "game": "St Louis Blues @ Utah Mammoth",
-   "commence_time": "2026-12-11T02:10:00Z",
-   "market": "spreads",
-   "bet": "St Louis Blues +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-200"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-240"
-   },
-   "extra_profit_per_100": 8.33,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "NHL",
    "game": "Vegas Golden Knights @ Ottawa Senators",
    "commence_time": "2026-12-11T00:10:00Z",
    "market": "spreads",
@@ -132,57 +78,111 @@
   },
   {
    "sport": "NHL",
-   "game": "Minnesota Wild @ Columbus Blue Jackets",
+   "game": "Anaheim Ducks @ Montréal Canadiens",
    "commence_time": "2026-12-11T00:10:00Z",
-   "market": "spreads",
-   "bet": "Minnesota Wild -1.5",
+   "market": "totals",
+   "bet": "Over 6.5",
    "books_compared": 6,
    "best": {
     "book": "BetRivers",
-    "price": "+170"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+145"
-   },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "North Dakota Fighting Hawks @ SIU-Edwardsville Cougars",
-   "commence_time": "2026-12-10T00:00:00Z",
-   "market": "h2h",
-   "bet": "SIU-Edwardsville Cougars moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-142"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-165"
-   },
-   "extra_profit_per_100": 9.81,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Michigan Wolverines @ Rutgers Scarlet Knights",
-   "commence_time": "2026-12-09T23:30:00Z",
-   "market": "h2h",
-   "bet": "Michigan Wolverines moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-250"
+    "price": "-124"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-300"
+    "price": "-145"
    },
-   "extra_profit_per_100": 6.67,
-   "implied_gap_pts": 3.6
+   "extra_profit_per_100": 11.68,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "NHL",
+   "game": "Anaheim Ducks @ Montréal Canadiens",
+   "commence_time": "2026-12-11T00:10:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "+115"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+100"
+   },
+   "extra_profit_per_100": 15,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Washington Capitals @ Seattle Kraken",
+   "commence_time": "2026-12-11T02:40:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-109"
+   },
+   "extra_profit_per_100": 13.26,
+   "implied_gap_pts": 3.4
+  },
+  {
+   "sport": "NHL",
+   "game": "Anaheim Ducks @ Montréal Canadiens",
+   "commence_time": "2026-12-11T00:10:00Z",
+   "market": "spreads",
+   "bet": "Anaheim Ducks +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "-160"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-185"
+   },
+   "extra_profit_per_100": 8.45,
+   "implied_gap_pts": 3.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Michigan St Spartans @ Maryland Terrapins",
+   "commence_time": "2026-12-10T01:30:00Z",
+   "market": "h2h",
+   "bet": "Michigan St Spartans moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-172"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-200"
+   },
+   "extra_profit_per_100": 8.14,
+   "implied_gap_pts": 3.4
+  },
+  {
+   "sport": "NHL",
+   "game": "Chicago Blackhawks @ Winnipeg Jets",
+   "commence_time": "2026-12-11T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 3,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+120"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+105"
+   },
+   "extra_profit_per_100": 15,
+   "implied_gap_pts": 3.3
   }
  ]
 }
