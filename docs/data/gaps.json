@@ -1,26 +1,80 @@
 {
- "generated_at": "2026-12-10T20:18:13.976Z",
- "odds_generated_at": "2026-12-10T20:18:04.214Z",
+ "generated_at": "2026-12-10T22:18:23.009Z",
+ "odds_generated_at": "2026-12-10T22:18:10.137Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "NHL",
-   "game": "New York Islanders @ Carolina Hurricanes",
+   "game": "New York Rangers @ Detroit Red Wings",
    "commence_time": "2026-12-12T00:10:00Z",
    "market": "spreads",
-   "bet": "New York Islanders +1.5",
+   "bet": "New York Rangers +1.5",
    "books_compared": 4,
    "best": {
     "book": "DraftKings",
-    "price": "+150"
+    "price": "-238"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+124"
+    "book": "Hard Rock Bet",
+    "price": "-300"
    },
-   "extra_profit_per_100": 26,
+   "extra_profit_per_100": 8.69,
    "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "NHL",
+   "game": "Nashville Predators @ Vancouver Canucks",
+   "commence_time": "2026-12-11T02:10:00Z",
+   "market": "h2h",
+   "bet": "Vancouver Canucks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "+240"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+200"
+   },
+   "extra_profit_per_100": 40,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Islanders @ Carolina Hurricanes",
+   "commence_time": "2026-12-12T00:10:00Z",
+   "market": "h2h",
+   "bet": "New York Islanders moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+335"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+275"
+   },
+   "extra_profit_per_100": 60,
+   "implied_gap_pts": 3.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Vermont Catamounts @ Merrimack Warriors",
+   "commence_time": "2026-12-11T00:00:00Z",
+   "market": "h2h",
+   "bet": "Merrimack Warriors moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-190"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-225"
+   },
+   "extra_profit_per_100": 8.19,
+   "implied_gap_pts": 3.7
   },
   {
    "sport": "NHL",
@@ -30,122 +84,68 @@
    "bet": "Carolina Hurricanes -1.5",
    "books_compared": 4,
    "best": {
-    "book": "BetMGM",
-    "price": "-150"
-   },
-   "worst": {
     "book": "DraftKings",
-    "price": "-180"
-   },
-   "extra_profit_per_100": 11.11,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "NHL",
-   "game": "New York Rangers @ Detroit Red Wings",
-   "commence_time": "2026-12-12T00:10:00Z",
-   "market": "spreads",
-   "bet": "New York Rangers +1.5",
-   "books_compared": 3,
-   "best": {
-    "book": "DraftKings",
-    "price": "-238"
+    "price": "-142"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-295"
+    "price": "-165"
    },
-   "extra_profit_per_100": 8.12,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "NHL",
-   "game": "Vegas Golden Knights @ Ottawa Senators",
-   "commence_time": "2026-12-11T00:10:00Z",
-   "market": "spreads",
-   "bet": "Ottawa Senators -1.5",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+205"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+175"
-   },
-   "extra_profit_per_100": 30,
+   "extra_profit_per_100": 9.81,
    "implied_gap_pts": 3.6
   },
   {
-   "sport": "NHL",
-   "game": "St Louis Blues @ Utah Mammoth",
-   "commence_time": "2026-12-11T02:10:00Z",
+   "sport": "College Basketball",
+   "game": "Air Force Falcons @ Austin Peay Governors",
+   "commence_time": "2026-12-11T01:00:00Z",
    "market": "spreads",
-   "bet": "Utah Mammoth -1.5",
-   "books_compared": 5,
+   "bet": "Austin Peay Governors -7.5",
+   "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "+185"
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "+160"
+    "price": "-115"
    },
-   "extra_profit_per_100": 25,
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Islanders @ Carolina Hurricanes",
+   "commence_time": "2026-12-12T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "+110"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-104"
+   },
+   "extra_profit_per_100": 13.85,
    "implied_gap_pts": 3.4
   },
   {
-   "sport": "College Basketball",
-   "game": "Lamar Cardinals @ Portland Pilots",
-   "commence_time": "2026-12-10T21:00:00Z",
-   "market": "totals",
-   "bet": "Over 163.5",
-   "books_compared": 3,
-   "best": {
-    "book": "BetMGM",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NHL",
-   "game": "Edmonton Oilers @ Buffalo Sabres",
-   "commence_time": "2026-12-11T00:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
+   "sport": "NBA",
+   "game": "New Orleans Pelicans @ Brooklyn Nets",
+   "commence_time": "2026-12-11T00:40:00Z",
+   "market": "spreads",
+   "bet": "Brooklyn Nets +1.5",
    "books_compared": 5,
    "best": {
+    "book": "FanDuel",
+    "price": "-114"
+   },
+   "worst": {
     "book": "BetMGM",
-    "price": "-105"
+    "price": "-130"
    },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NHL",
-   "game": "Washington Capitals @ Seattle Kraken",
-   "commence_time": "2026-12-11T02:40:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "-125"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-143"
-   },
-   "extra_profit_per_100": 10.07,
+   "extra_profit_per_100": 10.8,
    "implied_gap_pts": 3.3
   },
   {
@@ -154,7 +154,7 @@
    "commence_time": "2026-12-11T00:10:00Z",
    "market": "spreads",
    "bet": "Tampa Bay Lightning -1.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "BetRivers",
     "price": "+160"
@@ -168,21 +168,21 @@
   },
   {
    "sport": "NHL",
-   "game": "New York Rangers @ Detroit Red Wings",
-   "commence_time": "2026-12-12T00:10:00Z",
+   "game": "St Louis Blues @ Utah Mammoth",
+   "commence_time": "2026-12-11T02:10:00Z",
    "market": "spreads",
-   "bet": "Detroit Red Wings -1.5",
-   "books_compared": 3,
+   "bet": "St Louis Blues +1.5",
+   "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+225"
+    "book": "theScore Bet",
+    "price": "-190"
    },
    "worst": {
-    "book": "DraftKings",
-    "price": "+195"
+    "book": "FanDuel",
+    "price": "-220"
    },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 7.18,
+   "implied_gap_pts": 3.2
   }
  ]
 }
