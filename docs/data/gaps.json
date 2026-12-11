@@ -1,16 +1,34 @@
 {
- "generated_at": "2026-12-11T12:18:12.305Z",
- "odds_generated_at": "2026-12-11T12:18:04.594Z",
+ "generated_at": "2026-12-11T14:18:12.697Z",
+ "odds_generated_at": "2026-12-11T14:18:03.231Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "NHL",
+   "game": "New York Rangers @ Detroit Red Wings",
+   "commence_time": "2026-12-12T00:10:00Z",
+   "market": "spreads",
+   "bet": "Detroit Red Wings -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+220"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 40,
+   "implied_gap_pts": 4.5
+  },
   {
    "sport": "College Basketball",
    "game": "Louisville Cardinals @ Kentucky Wildcats",
    "commence_time": "2026-12-12T21:00:00Z",
    "market": "h2h",
    "bet": "Louisville Cardinals moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-111"
@@ -28,7 +46,7 @@
    "commence_time": "2026-12-12T21:00:00Z",
    "market": "h2h",
    "bet": "Kentucky Wildcats moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "DraftKings",
     "price": "+107"
@@ -42,128 +60,110 @@
   },
   {
    "sport": "NHL",
-   "game": "New York Rangers @ Detroit Red Wings",
-   "commence_time": "2026-12-12T00:10:00Z",
-   "market": "spreads",
-   "bet": "New York Rangers +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-250"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-300"
-   },
-   "extra_profit_per_100": 6.67,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Denver Pioneers @ UTSA Roadrunners",
-   "commence_time": "2026-12-11T17:00:00Z",
-   "market": "h2h",
-   "bet": "UTSA Roadrunners moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-118"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-136"
-   },
-   "extra_profit_per_100": 11.22,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NHL",
    "game": "Los Angeles Kings @ San Jose Sharks",
    "commence_time": "2026-12-12T03:10:00Z",
    "market": "spreads",
    "bet": "Los Angeles Kings -1.5",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "+185"
+    "book": "FanDuel",
+    "price": "+186"
    },
    "worst": {
     "book": "Hard Rock Bet",
     "price": "+160"
    },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 3.4
+   "extra_profit_per_100": 26,
+   "implied_gap_pts": 3.5
   },
   {
    "sport": "College Basketball",
-   "game": "Tennessee Volunteers @ Purdue Boilermakers",
-   "commence_time": "2026-12-12T01:00:00Z",
-   "market": "h2h",
-   "bet": "Purdue Boilermakers moneyline",
+   "game": "Tennessee St Tigers @ Western Illinois Leathernecks",
+   "commence_time": "2026-12-12T00:00:00Z",
+   "market": "spreads",
+   "bet": "Western Illinois Leathernecks +11.5",
    "books_compared": 5,
    "best": {
     "book": "theScore Bet",
-    "price": "+125"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+110"
-   },
-   "extra_profit_per_100": 15,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Tennessee Volunteers @ Purdue Boilermakers",
-   "commence_time": "2026-12-12T01:00:00Z",
-   "market": "h2h",
-   "bet": "Tennessee Volunteers moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-132"
+    "price": "+100"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-150"
+    "price": "-115"
    },
-   "extra_profit_per_100": 9.09,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
   },
   {
    "sport": "College Basketball",
-   "game": "Denver Pioneers @ UTSA Roadrunners",
-   "commence_time": "2026-12-11T17:00:00Z",
-   "market": "h2h",
-   "bet": "Denver Pioneers moneyline",
+   "game": "Lamar Cardinals @ Oregon St Beavers",
+   "commence_time": "2026-12-12T02:30:00Z",
+   "market": "spreads",
+   "bet": "Oregon St Beavers -13.5",
    "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+110"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "extra_profit_per_100": 11.96,
-   "implied_gap_pts": 2.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Wyoming Cowboys @ Colorado St Rams",
-   "commence_time": "2026-12-12T01:00:00Z",
-   "market": "h2h",
-   "bet": "Colorado St Rams moneyline",
-   "books_compared": 5,
    "best": {
     "book": "theScore Bet",
     "price": "-105"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-118"
+    "book": "Hard Rock Bet",
+    "price": "-120"
    },
-   "extra_profit_per_100": 10.49,
+   "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Islanders @ Carolina Hurricanes",
+   "commence_time": "2026-12-12T00:10:00Z",
+   "market": "spreads",
+   "bet": "New York Islanders +1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "+136"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+120"
+   },
+   "extra_profit_per_100": 16,
+   "implied_gap_pts": 3.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Northern Iowa Panthers @ UC Irvine Anteaters",
+   "commence_time": "2026-12-12T03:00:00Z",
+   "market": "totals",
+   "bet": "Over 146.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-113"
+   },
+   "extra_profit_per_100": 11.5,
+   "implied_gap_pts": 3.1
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Islanders @ Carolina Hurricanes",
+   "commence_time": "2026-12-12T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-107"
+   },
+   "extra_profit_per_100": 11.54,
    "implied_gap_pts": 2.9
   },
   {
@@ -178,7 +178,7 @@
     "price": "+350"
    },
    "worst": {
-    "book": "Hard Rock Bet",
+    "book": "theScore Bet",
     "price": "+300"
    },
    "extra_profit_per_100": 50,
