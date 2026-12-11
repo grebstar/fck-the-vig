@@ -1,27 +1,9 @@
 {
- "generated_at": "2026-12-11T10:18:11.355Z",
- "odds_generated_at": "2026-12-11T10:18:03.092Z",
+ "generated_at": "2026-12-11T12:18:12.305Z",
+ "odds_generated_at": "2026-12-11T12:18:04.594Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "Tennessee Volunteers @ Purdue Boilermakers",
-   "commence_time": "2026-12-12T01:00:00Z",
-   "market": "h2h",
-   "bet": "Purdue Boilermakers moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+130"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+112"
-   },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 3.7
-  },
   {
    "sport": "College Basketball",
    "game": "Louisville Cardinals @ Kentucky Wildcats",
@@ -78,20 +60,20 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Tennessee Volunteers @ Purdue Boilermakers",
-   "commence_time": "2026-12-12T01:00:00Z",
+   "game": "Denver Pioneers @ UTSA Roadrunners",
+   "commence_time": "2026-12-11T17:00:00Z",
    "market": "h2h",
-   "bet": "Tennessee Volunteers moneyline",
-   "books_compared": 4,
+   "bet": "UTSA Roadrunners moneyline",
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-134"
+    "price": "-118"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-155"
+    "book": "BetRivers",
+    "price": "-136"
    },
-   "extra_profit_per_100": 10.11,
+   "extra_profit_per_100": 11.22,
    "implied_gap_pts": 3.5
   },
   {
@@ -114,20 +96,38 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Lamar Cardinals @ Oregon St Beavers",
-   "commence_time": "2026-12-12T02:30:00Z",
-   "market": "spreads",
-   "bet": "Lamar Cardinals +12.5",
-   "books_compared": 6,
+   "game": "Tennessee Volunteers @ Purdue Boilermakers",
+   "commence_time": "2026-12-12T01:00:00Z",
+   "market": "h2h",
+   "bet": "Purdue Boilermakers moneyline",
+   "books_compared": 5,
    "best": {
     "book": "theScore Bet",
-    "price": "+100"
+    "price": "+125"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-113"
+    "book": "FanDuel",
+    "price": "+110"
    },
-   "extra_profit_per_100": 11.5,
+   "extra_profit_per_100": 15,
+   "implied_gap_pts": 3.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Tennessee Volunteers @ Purdue Boilermakers",
+   "commence_time": "2026-12-12T01:00:00Z",
+   "market": "h2h",
+   "bet": "Tennessee Volunteers moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-132"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-150"
+   },
+   "extra_profit_per_100": 9.09,
    "implied_gap_pts": 3.1
   },
   {
@@ -135,18 +135,36 @@
    "game": "Denver Pioneers @ UTSA Roadrunners",
    "commence_time": "2026-12-11T17:00:00Z",
    "market": "h2h",
-   "bet": "UTSA Roadrunners moneyline",
+   "bet": "Denver Pioneers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+110"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-102"
+   },
+   "extra_profit_per_100": 11.96,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Wyoming Cowboys @ Colorado St Rams",
+   "commence_time": "2026-12-12T01:00:00Z",
+   "market": "h2h",
+   "bet": "Colorado St Rams moneyline",
    "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-120"
+    "book": "theScore Bet",
+    "price": "-105"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-136"
+    "price": "-118"
    },
-   "extra_profit_per_100": 9.8,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 10.49,
+   "implied_gap_pts": 2.9
   },
   {
    "sport": "NHL",
@@ -165,24 +183,6 @@
    },
    "extra_profit_per_100": 50,
    "implied_gap_pts": 2.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "UNC Greensboro Spartans @ NC State Wolfpack",
-   "commence_time": "2026-12-12T00:00:00Z",
-   "market": "totals",
-   "bet": "Over 150.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-117"
-   },
-   "extra_profit_per_100": 9.77,
-   "implied_gap_pts": 2.7
   }
  ]
 }
