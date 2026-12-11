@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T18:06:44.439Z",
- "odds_generated_at": "2026-12-11T18:06:31.885Z",
+ "generated_at": "2026-12-11T18:18:25.428Z",
+ "odds_generated_at": "2026-12-11T18:18:12.168Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -39,24 +39,6 @@
    },
    "extra_profit_per_100": 13.27,
    "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Wichita St Shockers @ Kansas St Wildcats",
-   "commence_time": "2026-12-12T01:30:00Z",
-   "market": "h2h",
-   "bet": "Wichita St Shockers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-250"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-300"
-   },
-   "extra_profit_per_100": 6.67,
-   "implied_gap_pts": 3.6
   },
   {
    "sport": "NHL",
@@ -114,6 +96,24 @@
   },
   {
    "sport": "College Basketball",
+   "game": "Wichita St Shockers @ Kansas St Wildcats",
+   "commence_time": "2026-12-12T01:30:00Z",
+   "market": "h2h",
+   "bet": "Wichita St Shockers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-255"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-300"
+   },
+   "extra_profit_per_100": 5.89,
+   "implied_gap_pts": 3.2
+  },
+  {
+   "sport": "College Basketball",
    "game": "Miami Hurricanes @ Texas Longhorns",
    "commence_time": "2026-12-12T22:30:00Z",
    "market": "spreads",
@@ -129,24 +129,6 @@
    },
    "extra_profit_per_100": 12.09,
    "implied_gap_pts": 3.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Wichita St Shockers @ Kansas St Wildcats",
-   "commence_time": "2026-12-12T01:30:00Z",
-   "market": "h2h",
-   "bet": "Kansas St Wildcats moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+230"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+200"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3
   },
   {
    "sport": "NHL",
@@ -183,6 +165,24 @@
    },
    "extra_profit_per_100": 10.26,
    "implied_gap_pts": 3
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Rangers @ Detroit Red Wings",
+   "commence_time": "2026-12-12T00:10:00Z",
+   "market": "spreads",
+   "bet": "Detroit Red Wings -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+205"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 2.9
   }
  ]
 }
