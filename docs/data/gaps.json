@@ -1,25 +1,43 @@
 {
- "generated_at": "2026-12-12T12:18:10.720Z",
- "odds_generated_at": "2026-12-12T12:18:02.203Z",
+ "generated_at": "2026-12-12T14:18:10.120Z",
+ "odds_generated_at": "2026-12-12T14:18:01.455Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Samford Bulldogs @ Presbyterian Blue Hose",
-   "commence_time": "2026-12-13T00:00:00Z",
-   "market": "h2h",
-   "bet": "Samford Bulldogs moneyline",
-   "books_compared": 5,
+   "game": "Gonzaga Bulldogs @ Creighton Bluejays",
+   "commence_time": "2026-12-13T03:00:00Z",
+   "market": "spreads",
+   "bet": "Creighton Bluejays -1.5",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-122"
+    "book": "Hard Rock Bet",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 18.04,
+   "implied_gap_pts": 4.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Gonzaga Bulldogs @ Creighton Bluejays",
+   "commence_time": "2026-12-13T03:00:00Z",
+   "market": "spreads",
+   "bet": "Gonzaga Bulldogs +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-105"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-148"
+    "price": "-127"
    },
-   "extra_profit_per_100": 14.4,
+   "extra_profit_per_100": 16.5,
    "implied_gap_pts": 4.7
   },
   {
@@ -28,7 +46,7 @@
    "commence_time": "2026-12-13T00:00:00Z",
    "market": "h2h",
    "bet": "Western Kentucky Hilltoppers moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
     "price": "-295"
@@ -42,56 +60,92 @@
   },
   {
    "sport": "College Basketball",
-   "game": "North Florida Ospreys @ South Dakota Coyotes",
-   "commence_time": "2026-12-12T19:00:00Z",
-   "market": "h2h",
-   "bet": "North Florida Ospreys moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "+324"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+255"
-   },
-   "extra_profit_per_100": 69,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
    "game": "Longwood Lancers @ Delaware St Hornets",
    "commence_time": "2026-12-12T19:00:00Z",
    "market": "h2h",
    "bet": "Longwood Lancers moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
     "price": "-220"
    },
    "worst": {
-    "book": "BetRivers",
+    "book": "Hard Rock Bet",
     "price": "-275"
    },
    "extra_profit_per_100": 9.09,
    "implied_gap_pts": 4.6
   },
   {
-   "sport": "College Basketball",
-   "game": "La Salle Explorers @ Stony Brook Seawolves",
-   "commence_time": "2026-12-12T19:00:00Z",
+   "sport": "NHL",
+   "game": "Vancouver Canucks @ Los Angeles Kings",
+   "commence_time": "2026-12-13T03:10:00Z",
    "market": "h2h",
-   "bet": "Stony Brook Seawolves moneyline",
+   "bet": "Vancouver Canucks moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-150"
+    "book": "BetMGM",
+    "price": "+240"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+195"
+   },
+   "extra_profit_per_100": 45,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Washington St Cougars @ UNLV Rebels",
+   "commence_time": "2026-12-12T20:45:00Z",
+   "market": "spreads",
+   "bet": "UNLV Rebels -4.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Washington St Cougars @ UNLV Rebels",
+   "commence_time": "2026-12-12T20:45:00Z",
+   "market": "spreads",
+   "bet": "Washington St Cougars +4.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-102"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-180"
+    "price": "-122"
    },
-   "extra_profit_per_100": 11.11,
+   "extra_profit_per_100": 16.07,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Gonzaga Bulldogs @ Creighton Bluejays",
+   "commence_time": "2026-12-13T03:00:00Z",
+   "market": "h2h",
+   "bet": "Gonzaga Bulldogs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+110"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-108"
+   },
+   "extra_profit_per_100": 17.41,
    "implied_gap_pts": 4.3
   },
   {
@@ -113,76 +167,22 @@
    "implied_gap_pts": 4.3
   },
   {
-   "sport": "College Basketball",
-   "game": "Florida St Seminoles @ Texas A&M Aggies",
-   "commence_time": "2026-12-12T20:00:00Z",
-   "market": "h2h",
-   "bet": "Texas A&M Aggies moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-200"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-245"
-   },
-   "extra_profit_per_100": 9.18,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Louisiana Ragin' Cajuns @ Oral Roberts Golden Eagles",
-   "commence_time": "2026-12-12T20:00:00Z",
-   "market": "h2h",
-   "bet": "Oral Roberts Golden Eagles moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-215"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-265"
-   },
-   "extra_profit_per_100": 8.77,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Samford Bulldogs @ Presbyterian Blue Hose",
-   "commence_time": "2026-12-13T00:00:00Z",
-   "market": "h2h",
-   "bet": "Presbyterian Blue Hose moneyline",
+   "sport": "NHL",
+   "game": "Vegas Golden Knights @ Toronto Maple Leafs",
+   "commence_time": "2026-12-13T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
    "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
-    "price": "+120"
+    "book": "DraftKings",
+    "price": "+114"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+102"
+    "book": "BetRivers",
+    "price": "-103"
    },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Gonzaga Bulldogs @ Creighton Bluejays",
-   "commence_time": "2026-12-13T03:00:00Z",
-   "market": "h2h",
-   "bet": "Gonzaga Bulldogs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-130"
-   },
-   "extra_profit_per_100": 13.99,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 16.91,
+   "implied_gap_pts": 4
   }
  ]
 }
