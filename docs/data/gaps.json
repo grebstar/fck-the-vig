@@ -1,43 +1,25 @@
 {
- "generated_at": "2026-12-13T20:18:15.562Z",
- "odds_generated_at": "2026-12-13T20:18:04.293Z",
+ "generated_at": "2026-12-13T22:18:15.671Z",
+ "odds_generated_at": "2026-12-13T22:18:03.866Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "College Basketball",
-   "game": "Drexel Dragons @ NJIT Highlanders",
-   "commence_time": "2026-12-13T21:00:00Z",
+   "sport": "NHL",
+   "game": "Florida Panthers @ Philadelphia Flyers",
+   "commence_time": "2026-12-15T00:10:00Z",
    "market": "spreads",
-   "bet": "NJIT Highlanders +3.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 13.04,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Northeastern Huskies @ Vermont Catamounts",
-   "commence_time": "2026-12-13T21:00:00Z",
-   "market": "h2h",
-   "bet": "Vermont Catamounts moneyline",
+   "bet": "Philadelphia Flyers +1.5",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-160"
+    "book": "BetMGM",
+    "price": "-200"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-186"
+    "book": "theScore Bet",
+    "price": "-235"
    },
-   "extra_profit_per_100": 8.74,
+   "extra_profit_per_100": 7.45,
    "implied_gap_pts": 3.5
   },
   {
@@ -95,21 +77,21 @@
    "implied_gap_pts": 3.4
   },
   {
-   "sport": "College Basketball",
-   "game": "Drexel Dragons @ NJIT Highlanders",
-   "commence_time": "2026-12-13T21:00:00Z",
-   "market": "spreads",
-   "bet": "Drexel Dragons -3.5",
-   "books_compared": 5,
+   "sport": "NHL",
+   "game": "Buffalo Sabres @ Ottawa Senators",
+   "commence_time": "2026-12-14T19:10:00Z",
+   "market": "h2h",
+   "bet": "Ottawa Senators moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
+    "book": "BetMGM",
+    "price": "-160"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "-120"
+    "price": "-184"
    },
-   "extra_profit_per_100": 11.91,
+   "extra_profit_per_100": 8.15,
    "implied_gap_pts": 3.3
   },
   {
@@ -131,58 +113,76 @@
    "implied_gap_pts": 3.2
   },
   {
-   "sport": "College Basketball",
-   "game": "North Carolina Central Eagles @ Iowa State Cyclones",
-   "commence_time": "2026-12-13T23:00:00Z",
+   "sport": "NBA",
+   "game": "Houston Rockets @ Chicago Bulls",
+   "commence_time": "2026-12-13T23:10:00Z",
+   "market": "h2h",
+   "bet": "Chicago Bulls moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+350"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+295"
+   },
+   "extra_profit_per_100": 55,
+   "implied_gap_pts": 3.1
+  },
+  {
+   "sport": "NHL",
+   "game": "Edmonton Oilers @ Montréal Canadiens",
+   "commence_time": "2026-12-15T00:40:00Z",
    "market": "spreads",
-   "bet": "Iowa State Cyclones -39.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-113"
-   },
-   "extra_profit_per_100": 11.5,
-   "implied_gap_pts": 3.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Le Moyne Dolphins @ Fairfield Stags",
-   "commence_time": "2026-12-13T22:00:00Z",
-   "market": "h2h",
-   "bet": "Fairfield Stags moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-260"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-305"
-   },
-   "extra_profit_per_100": 5.67,
-   "implied_gap_pts": 3.1
-  },
-  {
-   "sport": "NFL",
-   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "commence_time": "2026-12-15T01:15:00Z",
-   "market": "h2h",
-   "bet": "Jacksonville Jaguars moneyline",
+   "bet": "Montréal Canadiens -1.5",
    "books_compared": 6,
    "best": {
     "book": "BetRivers",
-    "price": "-275"
+    "price": "+205"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-325"
+    "price": "+180"
    },
-   "extra_profit_per_100": 5.59,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Buffalo Sabres @ Ottawa Senators",
+   "commence_time": "2026-12-14T19:10:00Z",
+   "market": "h2h",
+   "bet": "Buffalo Sabres moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+152"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+135"
+   },
+   "extra_profit_per_100": 17,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "NFL",
+   "game": "Buffalo Bills @ Green Bay Packers",
+   "commence_time": "2026-12-14T01:20:00Z",
+   "market": "h2h",
+   "bet": "Green Bay Packers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+135"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+120"
+   },
+   "extra_profit_per_100": 15,
+   "implied_gap_pts": 2.9
   }
  ]
 }
