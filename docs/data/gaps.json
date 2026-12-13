@@ -1,62 +1,44 @@
 {
- "generated_at": "2026-12-13T16:18:14.767Z",
- "odds_generated_at": "2026-12-13T16:18:03.064Z",
+ "generated_at": "2026-12-13T18:18:18.574Z",
+ "odds_generated_at": "2026-12-13T18:18:06.587Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NHL",
-   "game": "Boston Bruins @ Carolina Hurricanes",
-   "commence_time": "2026-12-13T18:10:00Z",
-   "market": "spreads",
-   "bet": "Carolina Hurricanes -2.5",
-   "books_compared": 3,
+   "sport": "College Basketball",
+   "game": "USC Trojans @ Texas Tech Red Raiders",
+   "commence_time": "2026-12-13T19:00:00Z",
+   "market": "h2h",
+   "bet": "Texas Tech Red Raiders moneyline",
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "+115"
+    "price": "-260"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
+    "book": "BetRivers",
+    "price": "-335"
    },
-   "extra_profit_per_100": 19.76,
-   "implied_gap_pts": 4.7
+   "extra_profit_per_100": 8.61,
+   "implied_gap_pts": 4.8
   },
   {
    "sport": "College Basketball",
-   "game": "McNeese Cowboys @ Loyola Marymount Lions",
-   "commence_time": "2026-12-14T00:00:06Z",
+   "game": "Monmouth Hawks @ Robert Morris Colonials",
+   "commence_time": "2026-12-13T19:00:00Z",
    "market": "h2h",
-   "bet": "McNeese Cowboys moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-152"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-186"
-   },
-   "extra_profit_per_100": 12.03,
-   "implied_gap_pts": 4.7
-  },
-  {
-   "sport": "NHL",
-   "game": "Tampa Bay Lightning @ St Louis Blues",
-   "commence_time": "2026-12-14T01:10:00Z",
-   "market": "spreads",
-   "bet": "St Louis Blues +1.5",
+   "bet": "Monmouth Hawks moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-225"
+    "book": "FanDuel",
+    "price": "-113"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-278"
+    "book": "Hard Rock Bet",
+    "price": "-135"
    },
-   "extra_profit_per_100": 8.47,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 14.43,
+   "implied_gap_pts": 4.4
   },
   {
    "sport": "College Basketball",
@@ -66,123 +48,141 @@
    "bet": "Grambling St Tigers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-190"
+    "book": "FanDuel",
+    "price": "-188"
    },
    "worst": {
     "book": "BetRivers",
     "price": "-230"
    },
-   "extra_profit_per_100": 9.15,
-   "implied_gap_pts": 4.2
+   "extra_profit_per_100": 9.71,
+   "implied_gap_pts": 4.4
   },
   {
-   "sport": "NFL",
-   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "commence_time": "2026-12-15T01:15:00Z",
+   "sport": "College Basketball",
+   "game": "Monmouth Hawks @ Robert Morris Colonials",
+   "commence_time": "2026-12-13T19:00:00Z",
    "market": "h2h",
-   "bet": "Pittsburgh Steelers moneyline",
+   "bet": "Robert Morris Colonials moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "+260"
+    "book": "Hard Rock Bet",
+    "price": "+110"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "+215"
+    "book": "FanDuel",
+    "price": "-106"
    },
-   "extra_profit_per_100": 45,
-   "implied_gap_pts": 4
+   "extra_profit_per_100": 15.66,
+   "implied_gap_pts": 3.8
   },
   {
-   "sport": "NHL",
-   "game": "Tampa Bay Lightning @ St Louis Blues",
-   "commence_time": "2026-12-14T01:10:00Z",
-   "market": "spreads",
-   "bet": "Tampa Bay Lightning -1.5",
+   "sport": "College Basketball",
+   "game": "New Orleans Privateers @ Grambling St Tigers",
+   "commence_time": "2026-12-13T20:00:00Z",
+   "market": "h2h",
+   "bet": "New Orleans Privateers moneyline",
    "books_compared": 6,
    "best": {
     "book": "BetRivers",
-    "price": "+215"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
     "price": "+180"
    },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 4
+   "worst": {
+    "book": "FanDuel",
+    "price": "+155"
+   },
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 3.5
   },
   {
-   "sport": "NHL",
-   "game": "Boston Bruins @ Carolina Hurricanes",
-   "commence_time": "2026-12-13T18:10:00Z",
+   "sport": "College Basketball",
+   "game": "Drexel Dragons @ NJIT Highlanders",
+   "commence_time": "2026-12-13T21:00:00Z",
    "market": "spreads",
-   "bet": "Boston Bruins +2.5",
-   "books_compared": 3,
+   "bet": "NJIT Highlanders +3.5",
+   "books_compared": 6,
    "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
     "book": "Hard Rock Bet",
     "price": "-115"
    },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-135"
-   },
-   "extra_profit_per_100": 12.89,
-   "implied_gap_pts": 4
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
   },
   {
    "sport": "College Basketball",
-   "game": "McNeese Cowboys @ Loyola Marymount Lions",
-   "commence_time": "2026-12-14T00:00:06Z",
+   "game": "Northeastern Huskies @ Vermont Catamounts",
+   "commence_time": "2026-12-13T21:00:00Z",
    "market": "h2h",
-   "bet": "Loyola Marymount Lions moneyline",
-   "books_compared": 5,
+   "bet": "Vermont Catamounts moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+150"
+    "book": "FanDuel",
+    "price": "-160"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+128"
+    "book": "BetRivers",
+    "price": "-186"
    },
-   "extra_profit_per_100": 22,
-   "implied_gap_pts": 3.9
+   "extra_profit_per_100": 8.74,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Anaheim Ducks @ Toronto Maple Leafs",
+   "commence_time": "2026-12-14T00:10:00Z",
+   "market": "spreads",
+   "bet": "Toronto Maple Leafs -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+185"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+160"
+   },
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 3.4
   },
   {
    "sport": "NFL",
-   "game": "Indianapolis Colts @ Philadelphia Eagles",
-   "commence_time": "2026-12-13T18:00:00Z",
+   "game": "Los Angeles Chargers @ Las Vegas Raiders",
+   "commence_time": "2026-12-13T21:05:00Z",
    "market": "spreads",
-   "bet": "Philadelphia Eagles -3",
-   "books_compared": 5,
+   "bet": "Las Vegas Raiders -3",
+   "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "+100"
+    "book": "BetMGM",
+    "price": "-102"
    },
    "worst": {
     "book": "BetRivers",
     "price": "-117"
    },
-   "extra_profit_per_100": 14.53,
-   "implied_gap_pts": 3.9
+   "extra_profit_per_100": 12.57,
+   "implied_gap_pts": 3.4
   },
   {
    "sport": "College Basketball",
-   "game": "Pepperdine Waves @ Sacramento St Hornets",
-   "commence_time": "2026-12-13T22:00:00Z",
+   "game": "Alabama A&M Bulldogs @ Georgia Bulldogs",
+   "commence_time": "2026-12-13T19:00:00Z",
    "market": "spreads",
-   "bet": "Sacramento St Hornets +3.5",
-   "books_compared": 6,
+   "bet": "Georgia Bulldogs -29.5",
+   "books_compared": 5,
    "best": {
     "book": "theScore Bet",
-    "price": "+100"
+    "price": "-105"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-117"
+    "price": "-120"
    },
-   "extra_profit_per_100": 14.53,
-   "implied_gap_pts": 3.9
+   "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
   }
  ]
 }
