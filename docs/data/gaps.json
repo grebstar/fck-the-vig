@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T01:59:30.415Z",
- "odds_generated_at": "2026-12-13T01:59:18.052Z",
+ "generated_at": "2026-12-13T02:18:16.482Z",
+ "odds_generated_at": "2026-12-13T02:18:02.716Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -12,15 +12,15 @@
    "bet": "Over 6.5",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-130"
+    "book": "BetRivers",
+    "price": "-132"
    },
    "worst": {
     "book": "Hard Rock Bet",
     "price": "-165"
    },
-   "extra_profit_per_100": 16.31,
-   "implied_gap_pts": 5.7
+   "extra_profit_per_100": 15.15,
+   "implied_gap_pts": 5.4
   },
   {
    "sport": "NHL",
@@ -30,7 +30,7 @@
    "bet": "Under 6.5",
    "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
+    "book": "theScore Bet",
     "price": "+130"
    },
    "worst": {
@@ -39,6 +39,24 @@
    },
    "extra_profit_per_100": 24,
    "implied_gap_pts": 5.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Monmouth Hawks @ Robert Morris Colonials",
+   "commence_time": "2026-12-13T19:00:00Z",
+   "market": "spreads",
+   "bet": "Robert Morris Colonials +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-106"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-129"
+   },
+   "extra_profit_per_100": 16.82,
+   "implied_gap_pts": 4.9
   },
   {
    "sport": "College Basketball",
@@ -57,6 +75,24 @@
    },
    "extra_profit_per_100": 8.88,
    "implied_gap_pts": 4.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Monmouth Hawks @ Robert Morris Colonials",
+   "commence_time": "2026-12-13T19:00:00Z",
+   "market": "spreads",
+   "bet": "Monmouth Hawks -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-114"
+   },
+   "extra_profit_per_100": 17.28,
+   "implied_gap_pts": 4.5
   },
   {
    "sport": "College Basketball",
@@ -82,9 +118,9 @@
    "commence_time": "2026-12-13T18:10:00Z",
    "market": "spreads",
    "bet": "Boston Bruins +1.5",
-   "books_compared": 6,
+   "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
+    "book": "BetMGM",
     "price": "+125"
    },
    "worst": {
@@ -117,53 +153,17 @@
    "game": "Tampa Bay Lightning @ St Louis Blues",
    "commence_time": "2026-12-14T01:10:00Z",
    "market": "spreads",
-   "bet": "St Louis Blues +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-218"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-260"
-   },
-   "extra_profit_per_100": 7.41,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "NHL",
-   "game": "Tampa Bay Lightning @ St Louis Blues",
-   "commence_time": "2026-12-14T01:10:00Z",
-   "market": "spreads",
    "bet": "Tampa Bay Lightning -1.5",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+205"
+    "price": "+210"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "+175"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "NHL",
-   "game": "Columbus Blue Jackets @ New York Rangers",
-   "commence_time": "2026-12-13T23:10:00Z",
-   "market": "spreads",
-   "bet": "New York Rangers -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
     "price": "+180"
    },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+155"
-   },
-   "extra_profit_per_100": 25,
+   "extra_profit_per_100": 30,
    "implied_gap_pts": 3.5
   },
   {
