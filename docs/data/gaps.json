@@ -1,25 +1,43 @@
 {
- "generated_at": "2026-12-14T20:18:12.741Z",
- "odds_generated_at": "2026-12-14T20:18:03.898Z",
+ "generated_at": "2026-12-14T22:18:16.366Z",
+ "odds_generated_at": "2026-12-14T22:18:08.099Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "NHL",
-   "game": "Seattle Kraken @ Nashville Predators",
-   "commence_time": "2026-12-16T01:10:00Z",
-   "market": "spreads",
-   "bet": "Seattle Kraken +1.5",
-   "books_compared": 6,
+   "game": "Florida Panthers @ Boston Bruins",
+   "commence_time": "2026-12-16T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
-    "price": "-142"
+    "price": "+108"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-175"
+    "price": "-115"
    },
-   "extra_profit_per_100": 13.28,
+   "extra_profit_per_100": 21.04,
+   "implied_gap_pts": 5.4
+  },
+  {
+   "sport": "NHL",
+   "game": "Florida Panthers @ Boston Bruins",
+   "commence_time": "2026-12-16T00:10:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "-108"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-132"
+   },
+   "extra_profit_per_100": 16.83,
    "implied_gap_pts": 5
   },
   {
@@ -42,42 +60,6 @@
   },
   {
    "sport": "NHL",
-   "game": "Florida Panthers @ Philadelphia Flyers",
-   "commence_time": "2026-12-15T00:10:00Z",
-   "market": "spreads",
-   "bet": "Florida Panthers -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+220"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+180"
-   },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "NHL",
-   "game": "Seattle Kraken @ Nashville Predators",
-   "commence_time": "2026-12-16T01:10:00Z",
-   "market": "spreads",
-   "bet": "Nashville Predators -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+138"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+115"
-   },
-   "extra_profit_per_100": 23,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "NHL",
    "game": "Washington Capitals @ Dallas Stars",
    "commence_time": "2026-12-16T02:40:00Z",
    "market": "totals",
@@ -95,22 +77,22 @@
    "implied_gap_pts": 4.5
   },
   {
-   "sport": "NHL",
-   "game": "Florida Panthers @ Boston Bruins",
-   "commence_time": "2026-12-16T00:10:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
+   "sport": "College Basketball",
+   "game": "North Carolina Tar Heels @ NC State Wolfpack",
+   "commence_time": "2026-12-16T00:00:00Z",
+   "market": "h2h",
+   "bet": "North Carolina Tar Heels moneyline",
+   "books_compared": 4,
    "best": {
-    "book": "FanDuel",
-    "price": "+104"
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-114"
+    "price": "-120"
    },
-   "extra_profit_per_100": 16.28,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
   },
   {
    "sport": "NHL",
@@ -128,24 +110,6 @@
     "price": "+115"
    },
    "extra_profit_per_100": 20,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "NHL",
-   "game": "Florida Panthers @ Boston Bruins",
-   "commence_time": "2026-12-16T00:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "-109"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-128"
-   },
-   "extra_profit_per_100": 13.61,
    "implied_gap_pts": 4
   },
   {
@@ -168,21 +132,57 @@
   },
   {
    "sport": "NHL",
-   "game": "Seattle Kraken @ Nashville Predators",
-   "commence_time": "2026-12-16T01:10:00Z",
-   "market": "h2h",
-   "bet": "Nashville Predators moneyline",
+   "game": "Utah Mammoth @ Colorado Avalanche",
+   "commence_time": "2026-12-15T02:10:00Z",
+   "market": "spreads",
+   "bet": "Colorado Avalanche -1.5",
    "books_compared": 6,
    "best": {
+    "book": "BetMGM",
+    "price": "+165"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Calgary Flames @ Buffalo Sabres",
+   "commence_time": "2026-12-16T00:10:00Z",
+   "market": "spreads",
+   "bet": "Buffalo Sabres -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+164"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 24,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "NHL",
+   "game": "Los Angeles Kings @ Detroit Red Wings",
+   "commence_time": "2026-12-16T00:40:00Z",
+   "market": "totals",
+   "bet": "Over 5.5",
+   "books_compared": 5,
+   "best": {
     "book": "BetRivers",
-    "price": "-180"
+    "price": "-120"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "-215"
+    "price": "-140"
    },
-   "extra_profit_per_100": 9.05,
-   "implied_gap_pts": 4
+   "extra_profit_per_100": 11.9,
+   "implied_gap_pts": 3.8
   }
  ]
 }
