@@ -1,62 +1,134 @@
 {
- "generated_at": "2026-12-14T04:18:11.211Z",
- "odds_generated_at": "2026-12-14T04:18:02.329Z",
+ "generated_at": "2026-12-14T06:18:16.207Z",
+ "odds_generated_at": "2026-12-14T06:18:04.851Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NBA",
-   "game": "Golden State Warriors @ Memphis Grizzlies",
-   "commence_time": "2026-12-15T01:10:00Z",
+   "sport": "College Basketball",
+   "game": "Charleston Cougars @ Belmont Bruins",
+   "commence_time": "2026-12-15T00:30:00Z",
    "market": "h2h",
-   "bet": "Golden State Warriors moneyline",
-   "books_compared": 6,
+   "bet": "Belmont Bruins moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "DraftKings",
-    "price": "-113"
+    "book": "BetMGM",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 18.04,
+   "implied_gap_pts": 4.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Charleston Cougars @ Belmont Bruins",
+   "commence_time": "2026-12-15T00:30:00Z",
+   "market": "h2h",
+   "bet": "Charleston Cougars moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-126"
+   },
+   "extra_profit_per_100": 15.87,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Cal Baptist Lancers @ UC Davis Aggies",
+   "commence_time": "2026-12-15T02:00:00Z",
+   "market": "h2h",
+   "bet": "UC Davis Aggies moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-152"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-132"
+    "price": "-182"
    },
-   "extra_profit_per_100": 12.74,
+   "extra_profit_per_100": 10.84,
+   "implied_gap_pts": 4.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Arizona St Sun Devils @ Oregon St Beavers",
+   "commence_time": "2026-12-15T03:00:00Z",
+   "market": "spreads",
+   "bet": "Arizona St Sun Devils +1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-115"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-134"
+   },
+   "extra_profit_per_100": 12.33,
    "implied_gap_pts": 3.8
   },
   {
-   "sport": "NBA",
-   "game": "Golden State Warriors @ Memphis Grizzlies",
-   "commence_time": "2026-12-15T01:10:00Z",
+   "sport": "College Basketball",
+   "game": "Cal Baptist Lancers @ UC Davis Aggies",
+   "commence_time": "2026-12-15T02:00:00Z",
    "market": "h2h",
-   "bet": "Memphis Grizzlies moneyline",
-   "books_compared": 6,
+   "bet": "Cal Baptist Lancers moneyline",
+   "books_compared": 5,
    "best": {
     "book": "BetRivers",
+    "price": "+145"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+125"
+   },
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Arizona St Sun Devils @ Oregon St Beavers",
+   "commence_time": "2026-12-15T03:00:00Z",
+   "market": "spreads",
+   "bet": "Oregon St Beavers -1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
     "price": "+110"
    },
    "worst": {
-    "book": "DraftKings",
+    "book": "theScore Bet",
     "price": "-105"
    },
    "extra_profit_per_100": 14.76,
    "implied_gap_pts": 3.6
   },
   {
-   "sport": "NBA",
-   "game": "Atlanta Hawks @ Phoenix Suns",
-   "commence_time": "2026-12-15T02:10:00Z",
-   "market": "h2h",
-   "bet": "Phoenix Suns moneyline",
+   "sport": "NHL",
+   "game": "Edmonton Oilers @ Montréal Canadiens",
+   "commence_time": "2026-12-15T00:40:00Z",
+   "market": "spreads",
+   "bet": "Edmonton Oilers +1.5",
    "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
-    "price": "-130"
+    "book": "DraftKings",
+    "price": "-250"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-150"
+    "book": "Hard Rock Bet",
+    "price": "-300"
    },
-   "extra_profit_per_100": 10.25,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 6.67,
+   "implied_gap_pts": 3.6
   },
   {
    "sport": "NHL",
@@ -78,24 +150,6 @@
   },
   {
    "sport": "College Basketball",
-   "game": "N Colorado Bears @ Stanford Cardinal",
-   "commence_time": "2026-12-15T03:00:00Z",
-   "market": "totals",
-   "bet": "Under 139.5",
-   "books_compared": 3,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-113"
-   },
-   "extra_profit_per_100": 11.5,
-   "implied_gap_pts": 3.1
-  },
-  {
-   "sport": "College Basketball",
    "game": "Denver Pioneers @ Utah Tech Trailblazers",
    "commence_time": "2026-12-15T02:00:00Z",
    "market": "h2h",
@@ -114,75 +168,21 @@
   },
   {
    "sport": "NBA",
-   "game": "Atlanta Hawks @ Phoenix Suns",
-   "commence_time": "2026-12-15T02:10:00Z",
-   "market": "h2h",
-   "bet": "Atlanta Hawks moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "+124"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "+110"
-   },
-   "extra_profit_per_100": 14,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "NHL",
-   "game": "Edmonton Oilers @ Montréal Canadiens",
+   "game": "Washington Wizards @ Boston Celtics",
    "commence_time": "2026-12-15T00:40:00Z",
-   "market": "spreads",
-   "bet": "Montréal Canadiens -1.5",
+   "market": "h2h",
+   "bet": "Washington Wizards moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "+205"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+180"
-   },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 2.9
-  },
-  {
-   "sport": "NBA",
-   "game": "Golden State Warriors @ Memphis Grizzlies",
-   "commence_time": "2026-12-15T01:10:00Z",
-   "market": "spreads",
-   "bet": "Golden State Warriors -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-104"
-   },
-   "worst": {
     "book": "BetRivers",
-    "price": "-117"
-   },
-   "extra_profit_per_100": 10.68,
-   "implied_gap_pts": 2.9
-  },
-  {
-   "sport": "NBA",
-   "game": "Toronto Raptors @ Charlotte Hornets",
-   "commence_time": "2026-12-15T00:10:00Z",
-   "market": "spreads",
-   "bet": "Charlotte Hornets +1.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
+    "price": "+390"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "-118"
+    "price": "+330"
    },
-   "extra_profit_per_100": 10.49,
-   "implied_gap_pts": 2.9
+   "extra_profit_per_100": 60,
+   "implied_gap_pts": 2.8
   }
  ]
 }
