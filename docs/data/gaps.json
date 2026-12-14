@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-14T14:18:15.212Z",
- "odds_generated_at": "2026-12-14T14:18:04.631Z",
+ "generated_at": "2026-12-14T16:18:13.643Z",
+ "odds_generated_at": "2026-12-14T16:18:04.371Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NBA",
-   "game": "Miami Heat @ Chicago Bulls",
-   "commence_time": "2026-12-15T01:10:00Z",
-   "market": "spreads",
-   "bet": "Chicago Bulls +7.5",
-   "books_compared": 4,
+   "sport": "College Basketball",
+   "game": "McNeese Cowboys @ Santa Clara Broncos",
+   "commence_time": "2026-12-15T02:00:00Z",
+   "market": "h2h",
+   "bet": "Santa Clara Broncos moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+100"
+    "book": "theScore Bet",
+    "price": "-170"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-118"
+    "price": "-205"
    },
-   "extra_profit_per_100": 15.25,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 10.04,
+   "implied_gap_pts": 4.3
   },
   {
    "sport": "NHL",
@@ -41,6 +41,24 @@
    "implied_gap_pts": 3.9
   },
   {
+   "sport": "College Basketball",
+   "game": "Northwestern St Demons @ Tenn-Martin Skyhawks",
+   "commence_time": "2026-12-15T00:00:00Z",
+   "market": "h2h",
+   "bet": "Northwestern St Demons moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+400"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+320"
+   },
+   "extra_profit_per_100": 80,
+   "implied_gap_pts": 3.8
+  },
+  {
    "sport": "NHL",
    "game": "Edmonton Oilers @ Montréal Canadiens",
    "commence_time": "2026-12-15T00:40:00Z",
@@ -59,58 +77,22 @@
    "implied_gap_pts": 3.6
   },
   {
-   "sport": "College Basketball",
-   "game": "Queens University Royals @ Sacred Heart Pioneers",
-   "commence_time": "2026-12-14T16:00:00Z",
+   "sport": "NBA",
+   "game": "New York Knicks @ Houston Rockets",
+   "commence_time": "2026-12-15T01:40:00Z",
    "market": "h2h",
-   "bet": "Queens University Royals moneyline",
+   "bet": "Houston Rockets moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-247"
+    "book": "FanDuel",
+    "price": "-172"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-295"
+    "price": "-200"
    },
-   "extra_profit_per_100": 6.59,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NBA",
-   "game": "Miami Heat @ Chicago Bulls",
-   "commence_time": "2026-12-15T01:10:00Z",
-   "market": "spreads",
-   "bet": "Miami Heat -7.5",
-   "books_compared": 4,
-   "best": {
-    "book": "BetRivers",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NBA",
-   "game": "Philadelphia 76ers @ Orlando Magic",
-   "commence_time": "2026-12-15T00:10:00Z",
-   "market": "h2h",
-   "bet": "Philadelphia 76ers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-125"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-141"
-   },
-   "extra_profit_per_100": 9.08,
-   "implied_gap_pts": 3
+   "extra_profit_per_100": 8.14,
+   "implied_gap_pts": 3.4
   },
   {
    "sport": "NBA",
@@ -121,68 +103,86 @@
    "books_compared": 6,
    "best": {
     "book": "BetRivers",
-    "price": "+340"
+    "price": "+335"
    },
    "worst": {
     "book": "theScore Bet",
-    "price": "+290"
+    "price": "+280"
    },
-   "extra_profit_per_100": 50,
+   "extra_profit_per_100": 55,
+   "implied_gap_pts": 3.3
+  },
+  {
+   "sport": "College Football",
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "commence_time": "2026-12-15T22:30:00Z",
+   "market": "h2h",
+   "bet": "Tulsa Golden Hurricane moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-215"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-250"
+   },
+   "extra_profit_per_100": 6.51,
+   "implied_gap_pts": 3.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "McNeese Cowboys @ Santa Clara Broncos",
+   "commence_time": "2026-12-15T02:00:00Z",
+   "market": "h2h",
+   "bet": "McNeese Cowboys moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+165"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "+145"
+   },
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 3.1
+  },
+  {
+   "sport": "College Football",
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "commence_time": "2026-12-15T22:30:00Z",
+   "market": "h2h",
+   "bet": "Kennesaw State Owls moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+200"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+176"
+   },
+   "extra_profit_per_100": 24,
    "implied_gap_pts": 2.9
   },
   {
    "sport": "College Basketball",
-   "game": "Queens University Royals @ Sacred Heart Pioneers",
-   "commence_time": "2026-12-14T16:00:00Z",
-   "market": "h2h",
-   "bet": "Sacred Heart Pioneers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+230"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "+201"
-   },
-   "extra_profit_per_100": 29,
-   "implied_gap_pts": 2.9
-  },
-  {
-   "sport": "NBA",
-   "game": "Philadelphia 76ers @ Orlando Magic",
-   "commence_time": "2026-12-15T00:10:00Z",
-   "market": "h2h",
-   "bet": "Orlando Magic moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+118"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+105"
-   },
-   "extra_profit_per_100": 13,
-   "implied_gap_pts": 2.9
-  },
-  {
-   "sport": "NBA",
-   "game": "Toronto Raptors @ Charlotte Hornets",
-   "commence_time": "2026-12-15T00:10:00Z",
-   "market": "h2h",
-   "bet": "Charlotte Hornets moneyline",
+   "game": "Charleston Cougars @ Belmont Bruins",
+   "commence_time": "2026-12-15T00:30:00Z",
+   "market": "spreads",
+   "bet": "Belmont Bruins +1.5",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+102"
+    "price": "-115"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "-110"
+    "book": "DraftKings",
+    "price": "-129"
    },
-   "extra_profit_per_100": 11.09,
-   "implied_gap_pts": 2.9
+   "extra_profit_per_100": 9.44,
+   "implied_gap_pts": 2.8
   }
  ]
 }
