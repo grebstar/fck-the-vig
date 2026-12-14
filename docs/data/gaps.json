@@ -1,62 +1,98 @@
 {
- "generated_at": "2026-12-14T00:18:17.947Z",
- "odds_generated_at": "2026-12-14T00:18:06.486Z",
+ "generated_at": "2026-12-14T02:18:18.422Z",
+ "odds_generated_at": "2026-12-14T02:18:07.930Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NHL",
-   "game": "Tampa Bay Lightning @ St Louis Blues",
-   "commence_time": "2026-12-14T01:10:00Z",
-   "market": "spreads",
-   "bet": "Tampa Bay Lightning -1.5",
-   "books_compared": 6,
+   "sport": "College Basketball",
+   "game": "Arizona St Sun Devils @ Oregon St Beavers",
+   "commence_time": "2026-12-15T03:00:00Z",
+   "market": "h2h",
+   "bet": "Arizona St Sun Devils moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "BetRivers",
-    "price": "+210"
+    "book": "FanDuel",
+    "price": "+126"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+180"
+    "book": "BetRivers",
+    "price": "-114"
    },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 38.28,
+   "implied_gap_pts": 9
   },
   {
    "sport": "College Basketball",
-   "game": "Cal Baptist Lancers @ UC Davis Aggies",
-   "commence_time": "2026-12-15T02:00:00Z",
+   "game": "Arizona St Sun Devils @ Oregon St Beavers",
+   "commence_time": "2026-12-15T03:00:00Z",
    "market": "h2h",
-   "bet": "UC Davis Aggies moneyline",
-   "books_compared": 4,
+   "bet": "Oregon St Beavers moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "DraftKings",
-    "price": "-132"
+    "book": "BetRivers",
+    "price": "-109"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-152"
+    "book": "FanDuel",
+    "price": "-150"
    },
-   "extra_profit_per_100": 9.97,
-   "implied_gap_pts": 3.4
+   "extra_profit_per_100": 25.07,
+   "implied_gap_pts": 7.8
   },
   {
-   "sport": "NHL",
-   "game": "Edmonton Oilers @ Montréal Canadiens",
-   "commence_time": "2026-12-15T00:40:00Z",
-   "market": "spreads",
-   "bet": "Edmonton Oilers +1.5",
+   "sport": "NBA",
+   "game": "Golden State Warriors @ Memphis Grizzlies",
+   "commence_time": "2026-12-15T01:10:00Z",
+   "market": "h2h",
+   "bet": "Golden State Warriors moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-225"
+    "book": "DraftKings",
+    "price": "-113"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-265"
+    "price": "-134"
    },
-   "extra_profit_per_100": 6.7,
-   "implied_gap_pts": 3.4
+   "extra_profit_per_100": 13.87,
+   "implied_gap_pts": 4.2
+  },
+  {
+   "sport": "NBA",
+   "game": "Golden State Warriors @ Memphis Grizzlies",
+   "commence_time": "2026-12-15T01:10:00Z",
+   "market": "spreads",
+   "bet": "Golden State Warriors -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-118"
+   },
+   "extra_profit_per_100": 15.25,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "NBA",
+   "game": "Golden State Warriors @ Memphis Grizzlies",
+   "commence_time": "2026-12-15T01:10:00Z",
+   "market": "spreads",
+   "bet": "Memphis Grizzlies +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-104"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 12.82,
+   "implied_gap_pts": 3.6
   },
   {
    "sport": "NHL",
@@ -77,58 +113,40 @@
    "implied_gap_pts": 3.2
   },
   {
-   "sport": "NHL",
-   "game": "Tampa Bay Lightning @ St Louis Blues",
-   "commence_time": "2026-12-14T01:10:00Z",
-   "market": "spreads",
-   "bet": "St Louis Blues +1.5",
+   "sport": "NBA",
+   "game": "Golden State Warriors @ Memphis Grizzlies",
+   "commence_time": "2026-12-15T01:10:00Z",
+   "market": "h2h",
+   "bet": "Memphis Grizzlies moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-235"
+    "book": "FanDuel",
+    "price": "+108"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-275"
+    "book": "theScore Bet",
+    "price": "-105"
    },
-   "extra_profit_per_100": 6.19,
-   "implied_gap_pts": 3.2
+   "extra_profit_per_100": 12.76,
+   "implied_gap_pts": 3.1
   },
   {
    "sport": "College Basketball",
-   "game": "Cal Baptist Lancers @ UC Davis Aggies",
+   "game": "Denver Pioneers @ Utah Tech Trailblazers",
    "commence_time": "2026-12-15T02:00:00Z",
    "market": "h2h",
-   "bet": "Cal Baptist Lancers moneyline",
-   "books_compared": 4,
+   "bet": "Utah Tech Trailblazers moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "BetRivers",
-    "price": "+123"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "+109"
-   },
-   "extra_profit_per_100": 14,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Charleston Cougars @ Belmont Bruins",
-   "commence_time": "2026-12-15T00:30:00Z",
-   "market": "h2h",
-   "bet": "Belmont Bruins moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "BetMGM",
-    "price": "-102"
+    "book": "FanDuel",
+    "price": "-134"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-115"
+    "price": "-152"
    },
-   "extra_profit_per_100": 11.08,
-   "implied_gap_pts": 3
+   "extra_profit_per_100": 8.84,
+   "implied_gap_pts": 3.1
   },
   {
    "sport": "NHL",
@@ -164,24 +182,6 @@
     "price": "+180"
    },
    "extra_profit_per_100": 25,
-   "implied_gap_pts": 2.9
-  },
-  {
-   "sport": "NFL",
-   "game": "Buffalo Bills @ Green Bay Packers",
-   "commence_time": "2026-12-14T01:20:00Z",
-   "market": "h2h",
-   "bet": "Green Bay Packers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+135"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+120"
-   },
-   "extra_profit_per_100": 15,
    "implied_gap_pts": 2.9
   }
  ]
