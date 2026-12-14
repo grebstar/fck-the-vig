@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-14T06:24:54.453Z",
- "odds_generated_at": "2026-12-14T06:24:44.696Z",
+ "generated_at": "2026-12-14T08:18:11.121Z",
+ "odds_generated_at": "2026-12-14T08:18:02.862Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "College Basketball",
+   "game": "Charleston Cougars @ Belmont Bruins",
+   "commence_time": "2026-12-15T00:30:00Z",
+   "market": "h2h",
+   "bet": "Charleston Cougars moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 18.32,
+   "implied_gap_pts": 5.3
+  },
   {
    "sport": "College Basketball",
    "game": "Charleston Cougars @ Belmont Bruins",
@@ -23,40 +41,76 @@
    "implied_gap_pts": 4.7
   },
   {
-   "sport": "College Basketball",
-   "game": "Charleston Cougars @ Belmont Bruins",
-   "commence_time": "2026-12-15T00:30:00Z",
+   "sport": "NBA",
+   "game": "Minnesota Timberwolves @ Utah Jazz",
+   "commence_time": "2026-12-15T02:10:00Z",
    "market": "h2h",
-   "bet": "Charleston Cougars moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-126"
-   },
-   "extra_profit_per_100": 15.87,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Cal Baptist Lancers @ UC Davis Aggies",
-   "commence_time": "2026-12-15T02:00:00Z",
-   "market": "h2h",
-   "bet": "UC Davis Aggies moneyline",
-   "books_compared": 5,
+   "bet": "Minnesota Timberwolves moneyline",
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-152"
+    "price": "-180"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-182"
+    "price": "-220"
    },
-   "extra_profit_per_100": 10.84,
-   "implied_gap_pts": 4.2
+   "extra_profit_per_100": 10.11,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "NBA",
+   "game": "Minnesota Timberwolves @ Utah Jazz",
+   "commence_time": "2026-12-15T02:10:00Z",
+   "market": "h2h",
+   "bet": "Utah Jazz moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "+180"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+152"
+   },
+   "extra_profit_per_100": 28,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Charleston Cougars @ Belmont Bruins",
+   "commence_time": "2026-12-15T00:30:00Z",
+   "market": "spreads",
+   "bet": "Charleston Cougars -1.5",
+   "books_compared": 3,
+   "best": {
+    "book": "DraftKings",
+    "price": "+102"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 15.04,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Charleston Cougars @ Belmont Bruins",
+   "commence_time": "2026-12-15T00:30:00Z",
+   "market": "spreads",
+   "bet": "Belmont Bruins +1.5",
+   "books_compared": 3,
+   "best": {
+    "book": "BetMGM",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-123"
+   },
+   "extra_profit_per_100": 13.94,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "College Basketball",
@@ -75,24 +129,6 @@
    },
    "extra_profit_per_100": 12.33,
    "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Cal Baptist Lancers @ UC Davis Aggies",
-   "commence_time": "2026-12-15T02:00:00Z",
-   "market": "h2h",
-   "bet": "Cal Baptist Lancers moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+145"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+125"
-   },
-   "extra_profit_per_100": 20,
-   "implied_gap_pts": 3.6
   },
   {
    "sport": "College Basketball",
@@ -131,58 +167,22 @@
    "implied_gap_pts": 3.6
   },
   {
-   "sport": "NHL",
-   "game": "Utah Mammoth @ Colorado Avalanche",
-   "commence_time": "2026-12-15T02:10:00Z",
-   "market": "spreads",
-   "bet": "Colorado Avalanche -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+160"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+140"
-   },
-   "extra_profit_per_100": 20,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Denver Pioneers @ Utah Tech Trailblazers",
-   "commence_time": "2026-12-15T02:00:00Z",
-   "market": "h2h",
-   "bet": "Utah Tech Trailblazers moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-134"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-152"
-   },
-   "extra_profit_per_100": 8.84,
-   "implied_gap_pts": 3.1
-  },
-  {
    "sport": "NBA",
    "game": "Washington Wizards @ Boston Celtics",
    "commence_time": "2026-12-15T00:40:00Z",
-   "market": "h2h",
-   "bet": "Washington Wizards moneyline",
+   "market": "spreads",
+   "bet": "Boston Celtics -10.5",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+390"
+    "book": "BetMGM",
+    "price": "-105"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+330"
+    "book": "BetRivers",
+    "price": "-121"
    },
-   "extra_profit_per_100": 60,
-   "implied_gap_pts": 2.8
+   "extra_profit_per_100": 12.6,
+   "implied_gap_pts": 3.5
   }
  ]
 }
