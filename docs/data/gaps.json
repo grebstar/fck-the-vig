@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-14T12:18:14.430Z",
- "odds_generated_at": "2026-12-14T12:18:04.597Z",
+ "generated_at": "2026-12-14T14:18:15.212Z",
+ "odds_generated_at": "2026-12-14T14:18:04.631Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "NBA",
+   "game": "Miami Heat @ Chicago Bulls",
+   "commence_time": "2026-12-15T01:10:00Z",
+   "market": "spreads",
+   "bet": "Chicago Bulls +7.5",
+   "books_compared": 4,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-118"
+   },
+   "extra_profit_per_100": 15.25,
+   "implied_gap_pts": 4.1
+  },
   {
    "sport": "NHL",
    "game": "Utah Mammoth @ Colorado Avalanche",
@@ -12,15 +30,15 @@
    "bet": "Colorado Avalanche -1.5",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+163"
+    "book": "BetMGM",
+    "price": "+165"
    },
    "worst": {
     "book": "Hard Rock Bet",
     "price": "+140"
    },
-   "extra_profit_per_100": 23,
-   "implied_gap_pts": 3.6
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "NHL",
@@ -28,7 +46,7 @@
    "commence_time": "2026-12-15T00:40:00Z",
    "market": "spreads",
    "bet": "Edmonton Oilers +1.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "DraftKings",
     "price": "-250"
@@ -42,111 +60,57 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Denver Pioneers @ Utah Tech Trailblazers",
-   "commence_time": "2026-12-15T02:00:00Z",
-   "market": "h2h",
-   "bet": "Utah Tech Trailblazers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-132"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-152"
-   },
-   "extra_profit_per_100": 9.97,
-   "implied_gap_pts": 3.4
-  },
-  {
-   "sport": "College Basketball",
    "game": "Queens University Royals @ Sacred Heart Pioneers",
    "commence_time": "2026-12-14T16:00:00Z",
    "market": "h2h",
    "bet": "Queens University Royals moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-225"
+    "book": "DraftKings",
+    "price": "-247"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-265"
+    "price": "-295"
    },
-   "extra_profit_per_100": 6.7,
-   "implied_gap_pts": 3.4
+   "extra_profit_per_100": 6.59,
+   "implied_gap_pts": 3.5
   },
   {
    "sport": "NBA",
    "game": "Miami Heat @ Chicago Bulls",
    "commence_time": "2026-12-15T01:10:00Z",
    "market": "spreads",
-   "bet": "Chicago Bulls +7.5",
-   "books_compared": 5,
+   "bet": "Miami Heat -7.5",
+   "books_compared": 4,
    "best": {
-    "book": "theScore Bet",
-    "price": "+100"
+    "book": "BetRivers",
+    "price": "-105"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-114"
+    "book": "Hard Rock Bet",
+    "price": "-120"
    },
-   "extra_profit_per_100": 12.28,
+   "extra_profit_per_100": 11.91,
    "implied_gap_pts": 3.3
   },
   {
-   "sport": "College Basketball",
-   "game": "Denver Pioneers @ Utah Tech Trailblazers",
-   "commence_time": "2026-12-15T02:00:00Z",
-   "market": "h2h",
-   "bet": "Denver Pioneers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+125"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+110"
-   },
-   "extra_profit_per_100": 15,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Denver Pioneers @ Utah Tech Trailblazers",
-   "commence_time": "2026-12-15T02:00:00Z",
-   "market": "spreads",
-   "bet": "Denver Pioneers +2.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-125"
-   },
-   "extra_profit_per_100": 10.91,
-   "implied_gap_pts": 3.2
-  },
-  {
    "sport": "NBA",
-   "game": "Minnesota Timberwolves @ Utah Jazz",
-   "commence_time": "2026-12-15T02:10:00Z",
+   "game": "Philadelphia 76ers @ Orlando Magic",
+   "commence_time": "2026-12-15T00:10:00Z",
    "market": "h2h",
-   "bet": "Minnesota Timberwolves moneyline",
+   "bet": "Philadelphia 76ers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "-190"
+    "book": "BetMGM",
+    "price": "-125"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-220"
+    "price": "-141"
    },
-   "extra_profit_per_100": 7.18,
-   "implied_gap_pts": 3.2
+   "extra_profit_per_100": 9.08,
+   "implied_gap_pts": 3
   },
   {
    "sport": "NBA",
@@ -157,32 +121,68 @@
    "books_compared": 6,
    "best": {
     "book": "BetRivers",
-    "price": "+380"
+    "price": "+340"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+325"
+    "book": "theScore Bet",
+    "price": "+290"
    },
-   "extra_profit_per_100": 55,
-   "implied_gap_pts": 2.7
+   "extra_profit_per_100": 50,
+   "implied_gap_pts": 2.9
   },
   {
-   "sport": "NHL",
-   "game": "Buffalo Sabres @ Ottawa Senators",
-   "commence_time": "2026-12-14T19:10:00Z",
-   "market": "spreads",
-   "bet": "Ottawa Senators -1.5",
+   "sport": "College Basketball",
+   "game": "Queens University Royals @ Sacred Heart Pioneers",
+   "commence_time": "2026-12-14T16:00:00Z",
+   "market": "h2h",
+   "bet": "Sacred Heart Pioneers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "+145"
+    "book": "BetRivers",
+    "price": "+230"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+130"
+    "book": "DraftKings",
+    "price": "+201"
    },
-   "extra_profit_per_100": 15,
-   "implied_gap_pts": 2.7
+   "extra_profit_per_100": 29,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "NBA",
+   "game": "Philadelphia 76ers @ Orlando Magic",
+   "commence_time": "2026-12-15T00:10:00Z",
+   "market": "h2h",
+   "bet": "Orlando Magic moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+118"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+105"
+   },
+   "extra_profit_per_100": 13,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "NBA",
+   "game": "Toronto Raptors @ Charlotte Hornets",
+   "commence_time": "2026-12-15T00:10:00Z",
+   "market": "h2h",
+   "bet": "Charlotte Hornets moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+102"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-110"
+   },
+   "extra_profit_per_100": 11.09,
+   "implied_gap_pts": 2.9
   }
  ]
 }
