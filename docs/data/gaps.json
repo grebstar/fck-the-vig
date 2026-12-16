@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T10:18:17.066Z",
- "odds_generated_at": "2026-12-16T10:18:05.725Z",
+ "generated_at": "2026-12-16T12:18:11.913Z",
+ "odds_generated_at": "2026-12-16T12:18:03.837Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -46,7 +46,7 @@
    "commence_time": "2026-12-17T01:30:00Z",
    "market": "h2h",
    "bet": "San Francisco Dons moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "BetRivers",
     "price": "+350"
@@ -82,7 +82,7 @@
    "commence_time": "2026-12-17T00:00:00Z",
    "market": "h2h",
    "bet": "North Florida Ospreys moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-152"
@@ -93,42 +93,6 @@
    },
    "extra_profit_per_100": 10.23,
    "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Saint Peter's Peacocks @ Rutgers Scarlet Knights",
-   "commence_time": "2026-12-16T23:30:00Z",
-   "market": "spreads",
-   "bet": "Rutgers Scarlet Knights -22.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-117"
-   },
-   "extra_profit_per_100": 14.53,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Alabama St Hornets @ West Florida Argonauts",
-   "commence_time": "2026-12-17T00:00:00Z",
-   "market": "h2h",
-   "bet": "West Florida Argonauts moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-165"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-195"
-   },
-   "extra_profit_per_100": 9.33,
-   "implied_gap_pts": 3.8
   },
   {
    "sport": "College Basketball",
@@ -154,7 +118,7 @@
    "commence_time": "2026-12-17T01:30:00Z",
    "market": "h2h",
    "bet": "Louisiana Tech Bulldogs moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
     "price": "-142"
@@ -183,6 +147,42 @@
    },
    "extra_profit_per_100": 12.57,
    "implied_gap_pts": 3.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Saint Peter's Peacocks @ Rutgers Scarlet Knights",
+   "commence_time": "2026-12-16T23:30:00Z",
+   "market": "spreads",
+   "bet": "Rutgers Scarlet Knights -22.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
+  },
+  {
+   "sport": "NBA",
+   "game": "San Antonio Spurs @ Toronto Raptors",
+   "commence_time": "2026-12-17T00:40:00Z",
+   "market": "spreads",
+   "bet": "Toronto Raptors +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-106"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-121"
+   },
+   "extra_profit_per_100": 11.7,
+   "implied_gap_pts": 3.3
   }
  ]
 }
