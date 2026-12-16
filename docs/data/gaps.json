@@ -1,134 +1,44 @@
 {
- "generated_at": "2026-12-16T08:18:19.505Z",
- "odds_generated_at": "2026-12-16T08:18:06.747Z",
+ "generated_at": "2026-12-16T10:18:17.066Z",
+ "odds_generated_at": "2026-12-16T10:18:05.725Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Longwood Lancers @ Elon Phoenix",
-   "commence_time": "2026-12-17T00:00:00Z",
-   "market": "h2h",
-   "bet": "Elon Phoenix moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetMGM",
-    "price": "-145"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-250"
-   },
-   "extra_profit_per_100": 28.97,
-   "implied_gap_pts": 12.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Longwood Lancers @ Elon Phoenix",
-   "commence_time": "2026-12-17T00:00:00Z",
-   "market": "h2h",
-   "bet": "Longwood Lancers moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+195"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+120"
-   },
-   "extra_profit_per_100": 75,
-   "implied_gap_pts": 11.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Louisiana Tech Bulldogs @ Troy Trojans",
-   "commence_time": "2026-12-17T01:30:00Z",
-   "market": "h2h",
-   "bet": "Louisiana Tech Bulldogs moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "-136"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-175"
-   },
-   "extra_profit_per_100": 16.39,
-   "implied_gap_pts": 6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Louisiana Tech Bulldogs @ Troy Trojans",
-   "commence_time": "2026-12-17T01:30:00Z",
-   "market": "h2h",
-   "bet": "Troy Trojans moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+140"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "+112"
-   },
-   "extra_profit_per_100": 28,
-   "implied_gap_pts": 5.5
-  },
-  {
-   "sport": "NHL",
-   "game": "New York Rangers @ Philadelphia Flyers",
-   "commence_time": "2026-12-17T00:40:00Z",
+   "game": "Akron Zips @ Buffalo Bulls",
+   "commence_time": "2026-12-16T23:30:00Z",
    "market": "spreads",
-   "bet": "Philadelphia Flyers -1.5",
+   "bet": "Buffalo Bulls +4.5",
    "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "+170"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+140"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Bellarmine Knights @ Southern Indiana Screaming Eagles",
-   "commence_time": "2026-12-17T01:00:00Z",
-   "market": "totals",
-   "bet": "Under 138.5",
-   "books_compared": 3,
    "best": {
     "book": "DraftKings",
     "price": "-113"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-134"
+    "price": "-136"
    },
-   "extra_profit_per_100": 13.87,
-   "implied_gap_pts": 4.2
+   "extra_profit_per_100": 14.97,
+   "implied_gap_pts": 4.6
   },
   {
-   "sport": "College Basketball",
-   "game": "Ohio Bobcats @ Ball State Cardinals",
-   "commence_time": "2026-12-17T00:00:00Z",
+   "sport": "NHL",
+   "game": "Vancouver Canucks @ Anaheim Ducks",
+   "commence_time": "2026-12-17T02:10:00Z",
    "market": "h2h",
-   "bet": "Ohio Bobcats moneyline",
-   "books_compared": 5,
+   "bet": "Vancouver Canucks moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-194"
+    "book": "BetMGM",
+    "price": "+225"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-235"
+    "book": "Hard Rock Bet",
+    "price": "+185"
    },
-   "extra_profit_per_100": 9,
-   "implied_gap_pts": 4.2
+   "extra_profit_per_100": 40,
+   "implied_gap_pts": 4.3
   },
   {
    "sport": "College Basketball",
@@ -149,32 +59,14 @@
    "implied_gap_pts": 4.1
   },
   {
-   "sport": "NHL",
-   "game": "Vancouver Canucks @ Anaheim Ducks",
-   "commence_time": "2026-12-17T02:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "+136"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+115"
-   },
-   "extra_profit_per_100": 21,
-   "implied_gap_pts": 4.1
-  },
-  {
    "sport": "College Basketball",
-   "game": "Bellarmine Knights @ Southern Indiana Screaming Eagles",
-   "commence_time": "2026-12-17T01:00:00Z",
-   "market": "totals",
-   "bet": "Over 138.5",
-   "books_compared": 3,
+   "game": "Akron Zips @ Buffalo Bulls",
+   "commence_time": "2026-12-16T23:30:00Z",
+   "market": "spreads",
+   "bet": "Akron Zips -4.5",
+   "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
+    "book": "BetRivers",
     "price": "+110"
    },
    "worst": {
@@ -183,6 +75,114 @@
    },
    "extra_profit_per_100": 16.54,
    "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Charleston Southern Buccaneers @ North Florida Ospreys",
+   "commence_time": "2026-12-17T00:00:00Z",
+   "market": "h2h",
+   "bet": "North Florida Ospreys moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-152"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-180"
+   },
+   "extra_profit_per_100": 10.23,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Saint Peter's Peacocks @ Rutgers Scarlet Knights",
+   "commence_time": "2026-12-16T23:30:00Z",
+   "market": "spreads",
+   "bet": "Rutgers Scarlet Knights -22.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-117"
+   },
+   "extra_profit_per_100": 14.53,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Alabama St Hornets @ West Florida Argonauts",
+   "commence_time": "2026-12-17T00:00:00Z",
+   "market": "h2h",
+   "bet": "West Florida Argonauts moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-165"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-195"
+   },
+   "extra_profit_per_100": 9.33,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Oakland Golden Grizzlies @ Toledo Rockets",
+   "commence_time": "2026-12-17T00:00:00Z",
+   "market": "h2h",
+   "bet": "Toledo Rockets moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-210"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-250"
+   },
+   "extra_profit_per_100": 7.62,
+   "implied_gap_pts": 3.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Louisiana Tech Bulldogs @ Troy Trojans",
+   "commence_time": "2026-12-17T01:30:00Z",
+   "market": "h2h",
+   "bet": "Louisiana Tech Bulldogs moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-142"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-165"
+   },
+   "extra_profit_per_100": 9.81,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "NBA",
+   "game": "Miami Heat @ Memphis Grizzlies",
+   "commence_time": "2026-12-17T01:10:00Z",
+   "market": "spreads",
+   "bet": "Memphis Grizzlies +1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetMGM",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-117"
+   },
+   "extra_profit_per_100": 12.57,
+   "implied_gap_pts": 3.4
   }
  ]
 }
