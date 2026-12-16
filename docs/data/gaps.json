@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T22:11:26.045Z",
- "odds_generated_at": "2026-12-16T22:11:14.701Z",
+ "generated_at": "2026-12-16T22:18:11.447Z",
+ "odds_generated_at": "2026-12-16T22:18:02.699Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -21,6 +21,24 @@
    },
    "extra_profit_per_100": 45,
    "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Rangers @ Philadelphia Flyers",
+   "commence_time": "2026-12-17T00:40:00Z",
+   "market": "spreads",
+   "bet": "Philadelphia Flyers -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+170"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 4.6
   },
   {
    "sport": "NHL",
@@ -56,6 +74,24 @@
     "price": "+180"
    },
    "extra_profit_per_100": 40,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Football",
+   "game": "Fresno State Bulldogs @ South Alabama Jaguars",
+   "commence_time": "2026-12-17T00:30:00Z",
+   "market": "h2h",
+   "bet": "Fresno State Bulldogs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-145"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-175"
+   },
+   "extra_profit_per_100": 11.83,
    "implied_gap_pts": 4.5
   },
   {
@@ -146,42 +182,6 @@
     "price": "+115"
    },
    "extra_profit_per_100": 20,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Akron Zips @ Buffalo Bulls",
-   "commence_time": "2026-12-16T23:30:00Z",
-   "market": "h2h",
-   "bet": "Akron Zips moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-172"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-205"
-   },
-   "extra_profit_per_100": 9.36,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "NBA",
-   "game": "Phoenix Suns @ Detroit Pistons",
-   "commence_time": "2026-12-17T00:10:00Z",
-   "market": "h2h",
-   "bet": "Detroit Pistons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-195"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-235"
-   },
-   "extra_profit_per_100": 8.73,
    "implied_gap_pts": 4
   }
  ]
