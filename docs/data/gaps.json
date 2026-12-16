@@ -1,44 +1,116 @@
 {
- "generated_at": "2026-12-16T04:18:21.751Z",
- "odds_generated_at": "2026-12-16T04:18:08.334Z",
+ "generated_at": "2026-12-16T06:18:08.266Z",
+ "odds_generated_at": "2026-12-16T06:18:00.017Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Alabama St Hornets @ West Florida Argonauts",
-   "commence_time": "2026-12-17T00:00:00Z",
+   "game": "Louisiana Tech Bulldogs @ Troy Trojans",
+   "commence_time": "2026-12-17T01:30:00Z",
    "market": "h2h",
-   "bet": "West Florida Argonauts moneyline",
-   "books_compared": 4,
+   "bet": "Louisiana Tech Bulldogs moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-172"
+    "book": "DraftKings",
+    "price": "-136"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-220"
+    "price": "-175"
    },
-   "extra_profit_per_100": 12.69,
+   "extra_profit_per_100": 16.39,
+   "implied_gap_pts": 6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Louisiana Tech Bulldogs @ Troy Trojans",
+   "commence_time": "2026-12-17T01:30:00Z",
+   "market": "h2h",
+   "bet": "Troy Trojans moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+140"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "+112"
+   },
+   "extra_profit_per_100": 28,
    "implied_gap_pts": 5.5
   },
   {
    "sport": "College Basketball",
-   "game": "Alabama St Hornets @ West Florida Argonauts",
+   "game": "Georgia St Panthers @ James Madison Dukes",
    "commence_time": "2026-12-17T00:00:00Z",
-   "market": "h2h",
-   "bet": "Alabama St Hornets moneyline",
+   "market": "spreads",
+   "bet": "James Madison Dukes -7.5",
    "books_compared": 4,
    "best": {
-    "book": "BetRivers",
-    "price": "+175"
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "+142"
+    "price": "-120"
    },
-   "extra_profit_per_100": 33,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Ohio Bobcats @ Ball State Cardinals",
+   "commence_time": "2026-12-17T00:00:00Z",
+   "market": "h2h",
+   "bet": "Ohio Bobcats moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "-193"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-235"
+   },
+   "extra_profit_per_100": 9.26,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Bellarmine Knights @ Southern Indiana Screaming Eagles",
+   "commence_time": "2026-12-17T01:00:00Z",
+   "market": "totals",
+   "bet": "Under 138.5",
+   "books_compared": 3,
+   "best": {
+    "book": "DraftKings",
+    "price": "-113"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-134"
+   },
+   "extra_profit_per_100": 13.87,
+   "implied_gap_pts": 4.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Longwood Lancers @ Elon Phoenix",
+   "commence_time": "2026-12-17T00:00:00Z",
+   "market": "h2h",
+   "bet": "Elon Phoenix moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-205"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-250"
+   },
+   "extra_profit_per_100": 8.78,
+   "implied_gap_pts": 4.2
   },
   {
    "sport": "College Basketball",
@@ -78,111 +150,39 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Albany Great Danes @ St. Bonaventure Bonnies",
-   "commence_time": "2026-12-17T00:00:00Z",
+   "game": "Bellarmine Knights @ Southern Indiana Screaming Eagles",
+   "commence_time": "2026-12-17T01:00:00Z",
    "market": "totals",
-   "bet": "Over 142.5",
-   "books_compared": 6,
+   "bet": "Over 138.5",
+   "books_compared": 3,
    "best": {
-    "book": "FanDuel",
-    "price": "-110"
+    "book": "Hard Rock Bet",
+    "price": "+110"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-129"
+    "book": "DraftKings",
+    "price": "-107"
    },
-   "extra_profit_per_100": 13.39,
-   "implied_gap_pts": 4
+   "extra_profit_per_100": 16.54,
+   "implied_gap_pts": 4.1
   },
   {
    "sport": "College Basketball",
-   "game": "Oral Roberts Golden Eagles @ Oklahoma St Cowboys",
-   "commence_time": "2026-12-17T01:00:00Z",
+   "game": "Georgia St Panthers @ James Madison Dukes",
+   "commence_time": "2026-12-17T00:00:00Z",
    "market": "spreads",
-   "bet": "Oral Roberts Golden Eagles +24.5",
-   "books_compared": 6,
+   "bet": "Georgia St Panthers +7.5",
+   "books_compared": 4,
    "best": {
+    "book": "FanDuel",
+    "price": "-102"
+   },
+   "worst": {
     "book": "theScore Bet",
-    "price": "-110"
+    "price": "-120"
    },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-129"
-   },
-   "extra_profit_per_100": 13.39,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Longwood Lancers @ Elon Phoenix",
-   "commence_time": "2026-12-17T00:00:00Z",
-   "market": "h2h",
-   "bet": "Elon Phoenix moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetMGM",
-    "price": "-210"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-250"
-   },
-   "extra_profit_per_100": 7.62,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Oakland Golden Grizzlies @ Toledo Rockets",
-   "commence_time": "2026-12-17T00:00:00Z",
-   "market": "h2h",
-   "bet": "Toledo Rockets moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-210"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-250"
-   },
-   "extra_profit_per_100": 7.62,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Albany Great Danes @ St. Bonaventure Bonnies",
-   "commence_time": "2026-12-17T00:00:00Z",
-   "market": "totals",
-   "bet": "Under 142.5",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 14.09,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Oral Roberts Golden Eagles @ Oklahoma St Cowboys",
-   "commence_time": "2026-12-17T01:00:00Z",
-   "market": "spreads",
-   "bet": "Oklahoma St Cowboys -24.5",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 14.09,
-   "implied_gap_pts": 3.6
+   "extra_profit_per_100": 14.71,
+   "implied_gap_pts": 4.1
   }
  ]
 }
