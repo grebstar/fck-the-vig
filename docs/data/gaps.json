@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T04:18:12.544Z",
- "odds_generated_at": "2026-12-17T04:18:03.411Z",
+ "generated_at": "2026-12-17T06:18:14.000Z",
+ "odds_generated_at": "2026-12-17T06:18:02.939Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -21,24 +21,6 @@
    },
    "extra_profit_per_100": 10.69,
    "implied_gap_pts": 5.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ Wagner Seahawks",
-   "commence_time": "2026-12-18T00:00:00Z",
-   "market": "h2h",
-   "bet": "Wagner Seahawks moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-122"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-148"
-   },
-   "extra_profit_per_100": 14.4,
-   "implied_gap_pts": 4.7
   },
   {
    "sport": "NHL",
@@ -74,24 +56,6 @@
     "price": "+115"
    },
    "extra_profit_per_100": 21,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ Wagner Seahawks",
-   "commence_time": "2026-12-18T00:00:00Z",
-   "market": "h2h",
-   "bet": "Manhattan Jaspers moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+120"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+102"
-   },
-   "extra_profit_per_100": 18,
    "implied_gap_pts": 4.1
   },
   {
@@ -182,6 +146,42 @@
     "price": "+200"
    },
    "extra_profit_per_100": 35,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Los Angeles Kings @ Pittsburgh Penguins",
+   "commence_time": "2026-12-18T00:10:00Z",
+   "market": "spreads",
+   "bet": "Pittsburgh Penguins -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+210"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Seattle Kraken @ Columbus Blue Jackets",
+   "commence_time": "2026-12-18T00:10:00Z",
+   "market": "spreads",
+   "bet": "Columbus Blue Jackets -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+150"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+130"
+   },
+   "extra_profit_per_100": 20,
    "implied_gap_pts": 3.5
   }
  ]
