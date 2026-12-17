@@ -1,27 +1,9 @@
 {
- "generated_at": "2026-12-17T14:18:24.777Z",
- "odds_generated_at": "2026-12-17T14:18:16.181Z",
+ "generated_at": "2026-12-17T16:18:17.072Z",
+ "odds_generated_at": "2026-12-17T16:18:04.695Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "North Carolina A&T Aggies @ Howard Bison",
-   "commence_time": "2026-12-18T01:00:00Z",
-   "market": "h2h",
-   "bet": "Howard Bison moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-275"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-375"
-   },
-   "extra_profit_per_100": 9.69,
-   "implied_gap_pts": 5.6
-  },
   {
    "sport": "NHL",
    "game": "Detroit Red Wings @ Washington Capitals",
@@ -41,94 +23,22 @@
    "implied_gap_pts": 4.1
   },
   {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ Wagner Seahawks",
-   "commence_time": "2026-12-18T00:00:00Z",
-   "market": "h2h",
-   "bet": "Manhattan Jaspers moneyline",
+   "sport": "NHL",
+   "game": "Carolina Hurricanes @ Utah Mammoth",
+   "commence_time": "2026-12-18T02:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-112"
-   },
-   "extra_profit_per_100": 15.71,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "NHL",
-   "game": "Dallas Stars @ Edmonton Oilers",
-   "commence_time": "2026-12-18T01:10:00Z",
-   "market": "spreads",
-   "bet": "Edmonton Oilers -1.5",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "+235"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+200"
-   },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ Wagner Seahawks",
-   "commence_time": "2026-12-18T00:00:00Z",
-   "market": "h2h",
-   "bet": "Wagner Seahawks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-125"
-   },
-   "extra_profit_per_100": 10.91,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "NHL",
-   "game": "Detroit Red Wings @ Washington Capitals",
-   "commence_time": "2026-12-18T00:10:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-108"
-   },
-   "extra_profit_per_100": 12.41,
-   "implied_gap_pts": 3.1
-  },
-  {
-   "sport": "NHL",
-   "game": "Toronto Maple Leafs @ New Jersey Devils",
-   "commence_time": "2026-12-18T00:40:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
     "price": "+100"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-113"
+    "price": "-117"
    },
-   "extra_profit_per_100": 11.5,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 14.53,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "NBA",
@@ -139,14 +49,32 @@
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-175"
+    "price": "-170"
    },
    "worst": {
     "book": "BetRivers",
     "price": "-200"
    },
-   "extra_profit_per_100": 7.14,
-   "implied_gap_pts": 3
+   "extra_profit_per_100": 8.82,
+   "implied_gap_pts": 3.7
+  },
+  {
+   "sport": "NHL",
+   "game": "Dallas Stars @ Edmonton Oilers",
+   "commence_time": "2026-12-18T01:10:00Z",
+   "market": "spreads",
+   "bet": "Edmonton Oilers +1.5",
+   "books_compared": 3,
+   "best": {
+    "book": "BetMGM",
+    "price": "-250"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-300"
+   },
+   "extra_profit_per_100": 6.67,
+   "implied_gap_pts": 3.6
   },
   {
    "sport": "NHL",
@@ -157,32 +85,104 @@
    "books_compared": 6,
    "best": {
     "book": "BetRivers",
-    "price": "+205"
+    "price": "+210"
    },
    "worst": {
     "book": "Hard Rock Bet",
     "price": "+180"
    },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 2.9
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Manhattan Jaspers @ Wagner Seahawks",
+   "commence_time": "2026-12-18T00:00:00Z",
+   "market": "spreads",
+   "bet": "Manhattan Jaspers +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Middle Tennessee Blue Raiders @ UAB Blazers",
+   "commence_time": "2026-12-18T00:30:00Z",
+   "market": "h2h",
+   "bet": "UAB Blazers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-200"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-235"
+   },
+   "extra_profit_per_100": 7.45,
+   "implied_gap_pts": 3.5
   },
   {
    "sport": "NHL",
-   "game": "Detroit Red Wings @ Washington Capitals",
+   "game": "Seattle Kraken @ Columbus Blue Jackets",
    "commence_time": "2026-12-18T00:10:00Z",
    "market": "totals",
    "bet": "Under 6.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "-114"
+    "book": "DraftKings",
+    "price": "-115"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "-128"
+    "book": "BetRivers",
+    "price": "-132"
    },
-   "extra_profit_per_100": 9.59,
-   "implied_gap_pts": 2.9
+   "extra_profit_per_100": 11.2,
+   "implied_gap_pts": 3.4
+  },
+  {
+   "sport": "NBA",
+   "game": "Dallas Mavericks @ Philadelphia 76ers",
+   "commence_time": "2026-12-18T00:10:00Z",
+   "market": "spreads",
+   "bet": "Dallas Mavericks +8.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Manhattan Jaspers @ Wagner Seahawks",
+   "commence_time": "2026-12-18T00:00:00Z",
+   "market": "spreads",
+   "bet": "Wagner Seahawks -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
   }
  ]
 }
