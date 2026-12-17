@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T08:18:19.021Z",
- "odds_generated_at": "2026-12-17T08:18:07.501Z",
+ "generated_at": "2026-12-17T10:18:15.163Z",
+ "odds_generated_at": "2026-12-17T10:18:04.124Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -10,7 +10,7 @@
    "commence_time": "2026-12-18T01:00:00Z",
    "market": "h2h",
    "bet": "Howard Bison moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "Hard Rock Bet",
     "price": "-230"
@@ -21,42 +21,6 @@
    },
    "extra_profit_per_100": 10.69,
    "implied_gap_pts": 5.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ Wagner Seahawks",
-   "commence_time": "2026-12-18T00:00:00Z",
-   "market": "spreads",
-   "bet": "Wagner Seahawks -1.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-113"
-   },
-   "extra_profit_per_100": 16.5,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "NHL",
-   "game": "Toronto Maple Leafs @ New Jersey Devils",
-   "commence_time": "2026-12-18T00:40:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-113"
-   },
-   "extra_profit_per_100": 16.5,
-   "implied_gap_pts": 4.3
   },
   {
    "sport": "NHL",
@@ -77,22 +41,22 @@
    "implied_gap_pts": 4.1
   },
   {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ Wagner Seahawks",
-   "commence_time": "2026-12-18T00:00:00Z",
-   "market": "spreads",
-   "bet": "Manhattan Jaspers +1.5",
+   "sport": "NHL",
+   "game": "Toronto Maple Leafs @ New Jersey Devils",
+   "commence_time": "2026-12-18T00:40:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
    "books_compared": 5,
    "best": {
-    "book": "BetRivers",
-    "price": "-110"
+    "book": "FanDuel",
+    "price": "+104"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "-130"
+    "book": "BetRivers",
+    "price": "-113"
    },
-   "extra_profit_per_100": 13.99,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 15.5,
+   "implied_gap_pts": 4
   },
   {
    "sport": "NHL",
@@ -113,30 +77,12 @@
    "implied_gap_pts": 4
   },
   {
-   "sport": "NBA",
-   "game": "Atlanta Hawks @ Denver Nuggets",
-   "commence_time": "2026-12-18T02:10:00Z",
-   "market": "h2h",
-   "bet": "Denver Nuggets moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-180"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-215"
-   },
-   "extra_profit_per_100": 9.05,
-   "implied_gap_pts": 4
-  },
-  {
    "sport": "College Basketball",
    "game": "Illinois St Redbirds @ Murray St Racers",
    "commence_time": "2026-12-17T23:00:00Z",
    "market": "h2h",
    "bet": "Illinois St Redbirds moneyline",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "Hard Rock Bet",
     "price": "+400"
@@ -183,6 +129,60 @@
    },
    "extra_profit_per_100": 12.78,
    "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "North Carolina A&T Aggies @ Howard Bison",
+   "commence_time": "2026-12-18T01:00:00Z",
+   "market": "h2h",
+   "bet": "North Carolina A&T Aggies moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+235"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+200"
+   },
+   "extra_profit_per_100": 35,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Los Angeles Kings @ Pittsburgh Penguins",
+   "commence_time": "2026-12-18T00:10:00Z",
+   "market": "spreads",
+   "bet": "Pittsburgh Penguins -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+210"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Seattle Kraken @ Columbus Blue Jackets",
+   "commence_time": "2026-12-18T00:10:00Z",
+   "market": "spreads",
+   "bet": "Columbus Blue Jackets -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+150"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+130"
+   },
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 3.5
   }
  ]
 }
