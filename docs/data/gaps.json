@@ -1,62 +1,26 @@
 {
- "generated_at": "2026-12-18T01:29:02.283Z",
- "odds_generated_at": "2026-12-18T01:28:53.534Z",
+ "generated_at": "2026-12-18T02:18:09.279Z",
+ "odds_generated_at": "2026-12-18T02:18:00.830Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "College Basketball",
-   "game": "Utah Tech Trailblazers @ UC Riverside Highlanders",
-   "commence_time": "2026-12-19T01:00:00Z",
-   "market": "h2h",
-   "bet": "UC Riverside Highlanders moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-182"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-235"
-   },
-   "extra_profit_per_100": 12.4,
-   "implied_gap_pts": 5.6
-  },
-  {
    "sport": "NBA",
-   "game": "Houston Rockets @ Memphis Grizzlies",
-   "commence_time": "2026-12-19T01:10:00Z",
-   "market": "h2h",
-   "bet": "Houston Rockets moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-152"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-186"
-   },
-   "extra_profit_per_100": 12.03,
-   "implied_gap_pts": 4.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Utah Tech Trailblazers @ UC Riverside Highlanders",
-   "commence_time": "2026-12-19T01:00:00Z",
-   "market": "h2h",
-   "bet": "Utah Tech Trailblazers moneyline",
+   "game": "Oklahoma City Thunder @ Charlotte Hornets",
+   "commence_time": "2026-12-19T00:10:00Z",
+   "market": "spreads",
+   "bet": "Charlotte Hornets +3.5",
    "books_compared": 5,
    "best": {
-    "book": "BetRivers",
-    "price": "+185"
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+152"
+    "book": "BetRivers",
+    "price": "-122"
    },
-   "extra_profit_per_100": 33,
-   "implied_gap_pts": 4.6
+   "extra_profit_per_100": 18.03,
+   "implied_gap_pts": 5
   },
   {
    "sport": "College Basketball",
@@ -78,21 +42,21 @@
   },
   {
    "sport": "NBA",
-   "game": "Golden State Warriors @ Toronto Raptors",
-   "commence_time": "2026-12-19T00:10:00Z",
+   "game": "Houston Rockets @ Memphis Grizzlies",
+   "commence_time": "2026-12-19T01:10:00Z",
    "market": "h2h",
-   "bet": "Toronto Raptors moneyline",
-   "books_compared": 5,
+   "bet": "Houston Rockets moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-112"
+    "book": "DraftKings",
+    "price": "-152"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-134"
+    "price": "-182"
    },
-   "extra_profit_per_100": 14.66,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 10.84,
+   "implied_gap_pts": 4.2
   },
   {
    "sport": "NHL",
@@ -131,6 +95,24 @@
    "implied_gap_pts": 4.1
   },
   {
+   "sport": "College Basketball",
+   "game": "Drake Bulldogs @ Davidson Wildcats",
+   "commence_time": "2026-12-19T00:00:00Z",
+   "market": "h2h",
+   "bet": "Davidson Wildcats moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "BetMGM",
+    "price": "-175"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-210"
+   },
+   "extra_profit_per_100": 9.52,
+   "implied_gap_pts": 4.1
+  },
+  {
    "sport": "NHL",
    "game": "Seattle Kraken @ Pittsburgh Penguins",
    "commence_time": "2026-12-19T00:10:00Z",
@@ -149,21 +131,21 @@
    "implied_gap_pts": 4
   },
   {
-   "sport": "College Basketball",
-   "game": "Drake Bulldogs @ Davidson Wildcats",
-   "commence_time": "2026-12-19T00:00:00Z",
-   "market": "h2h",
-   "bet": "Davidson Wildcats moneyline",
-   "books_compared": 5,
+   "sport": "NHL",
+   "game": "Chicago Blackhawks @ Ottawa Senators",
+   "commence_time": "2026-12-18T18:10:00Z",
+   "market": "totals",
+   "bet": "Over 5.5",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-176"
+    "book": "BetMGM",
+    "price": "-110"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-210"
+    "price": "-129"
    },
-   "extra_profit_per_100": 9.2,
+   "extra_profit_per_100": 13.39,
    "implied_gap_pts": 4
   },
   {
@@ -183,6 +165,24 @@
    },
    "extra_profit_per_100": 75,
    "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Northern Iowa Panthers @ Southern Illinois Salukis",
+   "commence_time": "2026-12-19T01:00:00Z",
+   "market": "h2h",
+   "bet": "Southern Illinois Salukis moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-310"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-385"
+   },
+   "extra_profit_per_100": 6.29,
+   "implied_gap_pts": 3.8
   }
  ]
 }
