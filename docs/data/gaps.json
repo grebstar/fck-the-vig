@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-18T06:18:36.578Z",
- "odds_generated_at": "2026-12-18T06:18:24.235Z",
+ "generated_at": "2026-12-18T08:11:08.235Z",
+ "odds_generated_at": "2026-12-18T08:10:56.359Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "College Basketball",
+   "game": "Binghamton Bearcats @ Niagara Purple Eagles",
+   "commence_time": "2026-12-18T23:30:00Z",
+   "market": "h2h",
+   "bet": "Niagara Purple Eagles moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "BetMGM",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-143"
+   },
+   "extra_profit_per_100": 25.31,
+   "implied_gap_pts": 7.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Binghamton Bearcats @ Niagara Purple Eagles",
+   "commence_time": "2026-12-18T23:30:00Z",
+   "market": "h2h",
+   "bet": "Binghamton Bearcats moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+116"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 29.04,
+   "implied_gap_pts": 7.2
+  },
   {
    "sport": "College Basketball",
    "game": "New Mexico Lobos @ UC Irvine Anteaters",
@@ -59,21 +95,21 @@
    "implied_gap_pts": 4.1
   },
   {
-   "sport": "College Basketball",
-   "game": "Miss Valley St Delta Devils @ Tulane Green Wave",
-   "commence_time": "2026-12-19T00:30:00Z",
+   "sport": "NHL",
+   "game": "Chicago Blackhawks @ Ottawa Senators",
+   "commence_time": "2026-12-18T18:10:00Z",
    "market": "spreads",
-   "bet": "Tulane Green Wave -15.5",
-   "books_compared": 4,
+   "bet": "Chicago Blackhawks +1.5",
+   "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-102"
+    "book": "theScore Bet",
+    "price": "+110"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "-120"
+    "book": "BetRivers",
+    "price": "-107"
    },
-   "extra_profit_per_100": 14.71,
+   "extra_profit_per_100": 16.54,
    "implied_gap_pts": 4.1
   },
   {
@@ -95,21 +131,21 @@
    "implied_gap_pts": 4.1
   },
   {
-   "sport": "NBA",
-   "game": "Golden State Warriors @ Toronto Raptors",
-   "commence_time": "2026-12-19T00:10:00Z",
-   "market": "h2h",
-   "bet": "Golden State Warriors moneyline",
+   "sport": "NHL",
+   "game": "Chicago Blackhawks @ Ottawa Senators",
+   "commence_time": "2026-12-18T18:10:00Z",
+   "market": "totals",
+   "bet": "Over 5.5",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "+105"
+    "book": "FanDuel",
+    "price": "-110"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-112"
+    "price": "-129"
    },
-   "extra_profit_per_100": 15.71,
+   "extra_profit_per_100": 13.39,
    "implied_gap_pts": 4
   },
   {
@@ -146,42 +182,6 @@
     "price": "+146"
    },
    "extra_profit_per_100": 24,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Football",
-   "game": "Indiana Hoosiers @ BYU Cougars",
-   "commence_time": "2026-12-19T01:00:00Z",
-   "market": "h2h",
-   "bet": "BYU Cougars moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 14.09,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Miss Valley St Delta Devils @ Tulane Green Wave",
-   "commence_time": "2026-12-19T00:30:00Z",
-   "market": "spreads",
-   "bet": "Miss Valley St Delta Devils +15.5",
-   "books_compared": 4,
-   "best": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "-118"
-   },
-   "extra_profit_per_100": 13.29,
    "implied_gap_pts": 3.6
   }
  ]
