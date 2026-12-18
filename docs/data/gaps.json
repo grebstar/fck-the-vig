@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T14:59:03.872Z",
- "odds_generated_at": "2026-12-18T14:58:54.032Z",
+ "generated_at": "2026-12-18T16:18:22.199Z",
+ "odds_generated_at": "2026-12-18T16:18:11.409Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -62,36 +62,18 @@
    "sport": "College Basketball",
    "game": "Drake Bulldogs @ Davidson Wildcats",
    "commence_time": "2026-12-19T00:00:00Z",
-   "market": "spreads",
-   "bet": "Drake Bulldogs +3.5",
+   "market": "h2h",
+   "bet": "Davidson Wildcats moneyline",
    "books_compared": 5,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
+    "book": "FanDuel",
+    "price": "-176"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-115"
+    "price": "-215"
    },
-   "extra_profit_per_100": 18.04,
-   "implied_gap_pts": 4.7
-  },
-  {
-   "sport": "NHL",
-   "game": "Anaheim Ducks @ Minnesota Wild",
-   "commence_time": "2026-12-19T01:10:00Z",
-   "market": "spreads",
-   "bet": "Minnesota Wild -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+138"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+115"
-   },
-   "extra_profit_per_100": 23,
+   "extra_profit_per_100": 10.31,
    "implied_gap_pts": 4.5
   },
   {
@@ -113,21 +95,21 @@
    "implied_gap_pts": 4.3
   },
   {
-   "sport": "College Basketball",
-   "game": "Binghamton Bearcats @ Niagara Purple Eagles",
-   "commence_time": "2026-12-18T23:30:00Z",
-   "market": "h2h",
-   "bet": "Niagara Purple Eagles moneyline",
+   "sport": "NHL",
+   "game": "Seattle Kraken @ Pittsburgh Penguins",
+   "commence_time": "2026-12-19T00:10:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-130"
+    "book": "DraftKings",
+    "price": "+105"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-155"
+    "book": "BetRivers",
+    "price": "-113"
    },
-   "extra_profit_per_100": 12.4,
+   "extra_profit_per_100": 16.5,
    "implied_gap_pts": 4.3
   },
   {
@@ -149,6 +131,24 @@
    "implied_gap_pts": 4.2
   },
   {
+   "sport": "NHL",
+   "game": "Seattle Kraken @ Pittsburgh Penguins",
+   "commence_time": "2026-12-19T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "-110"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 13.99,
+   "implied_gap_pts": 4.1
+  },
+  {
    "sport": "College Basketball",
    "game": "Belmont Bruins @ Bradley Braves",
    "commence_time": "2026-12-19T01:00:00Z",
@@ -168,20 +168,20 @@
   },
   {
    "sport": "NHL",
-   "game": "Seattle Kraken @ Pittsburgh Penguins",
+   "game": "Nashville Predators @ New York Rangers",
    "commence_time": "2026-12-19T00:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
+   "market": "spreads",
+   "bet": "Nashville Predators -1.5",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "+105"
+    "book": "BetRivers",
+    "price": "+215"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-112"
+    "book": "Hard Rock Bet",
+    "price": "+180"
    },
-   "extra_profit_per_100": 15.71,
+   "extra_profit_per_100": 35,
    "implied_gap_pts": 4
   }
  ]
