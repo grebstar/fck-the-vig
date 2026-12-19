@@ -1,26 +1,44 @@
 {
- "generated_at": "2026-12-19T16:18:19.800Z",
- "odds_generated_at": "2026-12-19T16:18:07.551Z",
+ "generated_at": "2026-12-19T18:18:25.413Z",
+ "odds_generated_at": "2026-12-19T18:18:15.345Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Ohio State Buckeyes @ Kansas Jayhawks",
-   "commence_time": "2026-12-19T17:00:00Z",
+   "game": "West Florida Argonauts @ West Georgia Wolves",
+   "commence_time": "2026-12-19T19:00:00Z",
    "market": "h2h",
-   "bet": "Kansas Jayhawks moneyline",
+   "bet": "West Georgia Wolves moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-245"
+    "price": "-220"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-300"
+   },
+   "extra_profit_per_100": 12.12,
+   "implied_gap_pts": 6.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Colorado Buffaloes @ Purdue Boilermakers",
+   "commence_time": "2026-12-19T22:30:00Z",
+   "market": "h2h",
+   "bet": "Purdue Boilermakers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-250"
    },
    "worst": {
     "book": "BetRivers",
     "price": "-335"
    },
-   "extra_profit_per_100": 10.97,
-   "implied_gap_pts": 6
+   "extra_profit_per_100": 10.15,
+   "implied_gap_pts": 5.6
   },
   {
    "sport": "College Basketball",
@@ -42,24 +60,6 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Buffalo Bulls @ Ohio Bobcats",
-   "commence_time": "2026-12-19T19:00:00Z",
-   "market": "h2h",
-   "bet": "Ohio Bobcats moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-215"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-275"
-   },
-   "extra_profit_per_100": 10.15,
-   "implied_gap_pts": 5.1
-  },
-  {
-   "sport": "College Basketball",
    "game": "Wisconsin Badgers @ Auburn Tigers",
    "commence_time": "2026-12-19T21:00:00Z",
    "market": "h2h",
@@ -78,20 +78,38 @@
   },
   {
    "sport": "College Basketball",
-   "game": "West Virginia Mountaineers @ Wake Forest Demon Deacons",
-   "commence_time": "2026-12-19T20:45:00Z",
+   "game": "West Florida Argonauts @ West Georgia Wolves",
+   "commence_time": "2026-12-19T19:00:00Z",
    "market": "h2h",
-   "bet": "West Virginia Mountaineers moneyline",
+   "bet": "West Florida Argonauts moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+230"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+184"
+   },
+   "extra_profit_per_100": 46,
+   "implied_gap_pts": 4.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Sam Houston St Bearkats @ Utah Utes",
+   "commence_time": "2026-12-20T00:00:00Z",
+   "market": "h2h",
+   "bet": "Utah Utes moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-275"
+    "price": "-210"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-360"
+    "price": "-265"
    },
-   "extra_profit_per_100": 8.58,
+   "extra_profit_per_100": 9.88,
    "implied_gap_pts": 4.9
   },
   {
@@ -113,40 +131,40 @@
    "implied_gap_pts": 4.6
   },
   {
-   "sport": "College Basketball",
-   "game": "James Madison Dukes @ Southern Miss Golden Eagles",
-   "commence_time": "2026-12-19T20:00:00Z",
+   "sport": "College Football",
+   "game": "Texas Tech Red Raiders @ Miami Hurricanes",
+   "commence_time": "2026-12-20T00:30:00Z",
    "market": "h2h",
-   "bet": "James Madison Dukes moneyline",
+   "bet": "Miami Hurricanes moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-146"
+    "book": "theScore Bet",
+    "price": "-290"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-177"
+    "price": "-375"
    },
-   "extra_profit_per_100": 11.99,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 7.81,
+   "implied_gap_pts": 4.6
   },
   {
-   "sport": "College Basketball",
-   "game": "Syracuse Orange @ Providence Friars",
-   "commence_time": "2026-12-19T17:00:00Z",
-   "market": "h2h",
-   "bet": "Providence Friars moneyline",
-   "books_compared": 6,
+   "sport": "NHL",
+   "game": "Utah Mammoth @ Edmonton Oilers",
+   "commence_time": "2026-12-19T20:40:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-188"
+    "book": "theScore Bet",
+    "price": "+115"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-230"
+    "price": "-104"
    },
-   "extra_profit_per_100": 9.71,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 18.85,
+   "implied_gap_pts": 4.5
   },
   {
    "sport": "College Basketball",
@@ -164,24 +182,6 @@
     "price": "-300"
    },
    "extra_profit_per_100": 8.34,
-   "implied_gap_pts": 4.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Baylor Bears @ Washington Huskies",
-   "commence_time": "2026-12-20T03:00:00Z",
-   "market": "h2h",
-   "bet": "Baylor Bears moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-310"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-400"
-   },
-   "extra_profit_per_100": 7.26,
    "implied_gap_pts": 4.4
   }
  ]
