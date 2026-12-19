@@ -1,44 +1,98 @@
 {
- "generated_at": "2026-12-19T08:18:14.559Z",
- "odds_generated_at": "2026-12-19T08:18:06.158Z",
+ "generated_at": "2026-12-19T10:18:15.058Z",
+ "odds_generated_at": "2026-12-19T10:18:06.673Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Stephen F. Austin Lumberjacks @ UT Rio Grande Valley Vaqueros",
-   "commence_time": "2026-12-19T22:30:00Z",
+   "game": "Xavier Musketeers @ Marquette Golden Eagles",
+   "commence_time": "2026-12-19T23:30:00Z",
    "market": "h2h",
-   "bet": "Stephen F. Austin Lumberjacks moneyline",
-   "books_compared": 5,
+   "bet": "Marquette Golden Eagles moneyline",
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-135"
+    "price": "-250"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-182"
+    "price": "-335"
    },
-   "extra_profit_per_100": 19.12,
-   "implied_gap_pts": 7.1
+   "extra_profit_per_100": 10.15,
+   "implied_gap_pts": 5.6
   },
   {
    "sport": "College Basketball",
-   "game": "Stephen F. Austin Lumberjacks @ UT Rio Grande Valley Vaqueros",
-   "commence_time": "2026-12-19T22:30:00Z",
+   "game": "Bellarmine Knights @ Austin Peay Governors",
+   "commence_time": "2026-12-19T20:00:00Z",
    "market": "h2h",
-   "bet": "UT Rio Grande Valley Vaqueros moneyline",
-   "books_compared": 5,
+   "bet": "Austin Peay Governors moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+145"
+    "book": "FanDuel",
+    "price": "-245"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-325"
+   },
+   "extra_profit_per_100": 10.05,
+   "implied_gap_pts": 5.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "VCU Rams @ Mississippi St Bulldogs",
+   "commence_time": "2026-12-19T20:00:00Z",
+   "market": "spreads",
+   "bet": "Mississippi St Bulldogs +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-105"
    },
    "worst": {
     "book": "theScore Bet",
-    "price": "+115"
+    "price": "-130"
    },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 5.7
+   "extra_profit_per_100": 18.32,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Nicholls St Colonels @ Incarnate Word Cardinals",
+   "commence_time": "2026-12-19T22:00:00Z",
+   "market": "h2h",
+   "bet": "Incarnate Word Cardinals moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-188"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-240"
+   },
+   "extra_profit_per_100": 11.52,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UNC Asheville Bulldogs @ Morehead St Eagles",
+   "commence_time": "2026-12-19T21:30:00Z",
+   "market": "h2h",
+   "bet": "UNC Asheville Bulldogs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-215"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-278"
+   },
+   "extra_profit_per_100": 10.54,
+   "implied_gap_pts": 5.3
   },
   {
    "sport": "College Basketball",
@@ -60,6 +114,42 @@
   },
   {
    "sport": "College Basketball",
+   "game": "Abilene Christian Wildcats @ Stetson Hatters",
+   "commence_time": "2026-12-19T19:00:00Z",
+   "market": "h2h",
+   "bet": "Abilene Christian Wildcats moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-125"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-155"
+   },
+   "extra_profit_per_100": 15.48,
+   "implied_gap_pts": 5.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Presbyterian Blue Hose @ Navy Midshipmen",
+   "commence_time": "2026-12-19T19:00:00Z",
+   "market": "h2h",
+   "bet": "Presbyterian Blue Hose moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-172"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-215"
+   },
+   "extra_profit_per_100": 11.63,
+   "implied_gap_pts": 5
+  },
+  {
+   "sport": "College Basketball",
    "game": "Chicago St Cougars @ South Dakota Coyotes",
    "commence_time": "2026-12-19T17:00:00Z",
    "market": "h2h",
@@ -78,111 +168,21 @@
   },
   {
    "sport": "College Basketball",
-   "game": "West Florida Argonauts @ West Georgia Wolves",
-   "commence_time": "2026-12-19T19:00:00Z",
+   "game": "South Carolina Gamecocks @ Maryland Terrapins",
+   "commence_time": "2026-12-19T18:00:00Z",
    "market": "h2h",
-   "bet": "West Georgia Wolves moneyline",
-   "books_compared": 5,
+   "bet": "Maryland Terrapins moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-165"
+    "book": "theScore Bet",
+    "price": "-210"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-205"
+    "price": "-265"
    },
-   "extra_profit_per_100": 11.83,
+   "extra_profit_per_100": 9.88,
    "implied_gap_pts": 4.9
-  },
-  {
-   "sport": "NFL",
-   "game": "Jacksonville Jaguars @ Houston Texans",
-   "commence_time": "2026-12-20T18:00:00Z",
-   "market": "totals",
-   "bet": "Over 40.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-121"
-   },
-   "extra_profit_per_100": 17.36,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Nicholls St Colonels @ Incarnate Word Cardinals",
-   "commence_time": "2026-12-19T22:00:00Z",
-   "market": "spreads",
-   "bet": "Incarnate Word Cardinals -4.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-121"
-   },
-   "extra_profit_per_100": 17.36,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "BYU Cougars @ San Diego St Aztecs",
-   "commence_time": "2026-12-20T03:00:00Z",
-   "market": "h2h",
-   "bet": "BYU Cougars moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-200"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-250"
-   },
-   "extra_profit_per_100": 10,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Ohio State Buckeyes @ Kansas Jayhawks",
-   "commence_time": "2026-12-19T17:00:00Z",
-   "market": "h2h",
-   "bet": "Kansas Jayhawks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-260"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-335"
-   },
-   "extra_profit_per_100": 8.61,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Xavier Musketeers @ Marquette Golden Eagles",
-   "commence_time": "2026-12-19T23:30:00Z",
-   "market": "h2h",
-   "bet": "Marquette Golden Eagles moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-260"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-335"
-   },
-   "extra_profit_per_100": 8.61,
-   "implied_gap_pts": 4.8
   }
  ]
 }
