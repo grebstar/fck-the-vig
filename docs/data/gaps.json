@@ -1,62 +1,62 @@
 {
- "generated_at": "2026-12-19T02:18:28.320Z",
- "odds_generated_at": "2026-12-19T02:18:15.896Z",
+ "generated_at": "2026-12-19T04:18:20.097Z",
+ "odds_generated_at": "2026-12-19T04:18:08.447Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Sacramento St Hornets @ Fresno St Bulldogs",
-   "commence_time": "2026-12-19T21:30:00Z",
+   "game": "BYU Cougars @ San Diego St Aztecs",
+   "commence_time": "2026-12-20T03:00:00Z",
    "market": "h2h",
-   "bet": "Fresno St Bulldogs moneyline",
-   "books_compared": 5,
+   "bet": "BYU Cougars moneyline",
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
+    "price": "-188"
+   },
+   "worst": {
+    "book": "BetRivers",
     "price": "-245"
    },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-350"
-   },
-   "extra_profit_per_100": 12.25,
-   "implied_gap_pts": 6.8
+   "extra_profit_per_100": 12.37,
+   "implied_gap_pts": 5.7
   },
   {
    "sport": "College Basketball",
-   "game": "Sacramento St Hornets @ Fresno St Bulldogs",
-   "commence_time": "2026-12-19T21:30:00Z",
-   "market": "h2h",
-   "bet": "Sacramento St Hornets moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+265"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+200"
-   },
-   "extra_profit_per_100": 65,
-   "implied_gap_pts": 5.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns",
-   "commence_time": "2026-12-19T21:00:00Z",
-   "market": "h2h",
-   "bet": "Marshall Thundering Herd moneyline",
-   "books_compared": 5,
+   "game": "James Madison Dukes @ Southern Miss Golden Eagles",
+   "commence_time": "2026-12-19T20:00:00Z",
+   "market": "spreads",
+   "bet": "Southern Miss Golden Eagles +4.5",
+   "books_compared": 3,
    "best": {
     "book": "FanDuel",
-    "price": "-150"
+    "price": "-114"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-186"
+    "price": "-141"
    },
-   "extra_profit_per_100": 12.91,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 16.8,
+   "implied_gap_pts": 5.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "James Madison Dukes @ Southern Miss Golden Eagles",
+   "commence_time": "2026-12-19T20:00:00Z",
+   "market": "spreads",
+   "bet": "James Madison Dukes -4.5",
+   "books_compared": 3,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+115"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-106"
+   },
+   "extra_profit_per_100": 20.66,
+   "implied_gap_pts": 4.9
   },
   {
    "sport": "College Basketball",
@@ -64,7 +64,7 @@
    "commence_time": "2026-12-19T21:30:00Z",
    "market": "spreads",
    "bet": "Virginia Tech Hokies -1.5",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "BetMGM",
     "price": "-110"
@@ -78,111 +78,111 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Ohio State Buckeyes @ Kansas Jayhawks",
-   "commence_time": "2026-12-19T17:00:00Z",
+   "game": "Virginia Tech Hokies @ UCF Knights",
+   "commence_time": "2026-12-19T21:30:00Z",
+   "market": "spreads",
+   "bet": "UCF Knights +1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+110"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-110"
+   },
+   "extra_profit_per_100": 19.09,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Xavier Musketeers @ Marquette Golden Eagles",
+   "commence_time": "2026-12-19T23:30:00Z",
    "market": "h2h",
-   "bet": "Kansas Jayhawks moneyline",
+   "bet": "Marquette Golden Eagles moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-275"
+    "book": "theScore Bet",
+    "price": "-260"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-360"
+    "price": "-335"
    },
-   "extra_profit_per_100": 8.58,
-   "implied_gap_pts": 4.9
+   "extra_profit_per_100": 8.61,
+   "implied_gap_pts": 4.8
   },
   {
-   "sport": "NHL",
-   "game": "St Louis Blues @ Washington Capitals",
-   "commence_time": "2026-12-20T00:10:00Z",
-   "market": "spreads",
-   "bet": "St Louis Blues +1.5",
+   "sport": "College Basketball",
+   "game": "NC State Wolfpack @ Ole Miss Rebels",
+   "commence_time": "2026-12-20T00:00:00Z",
+   "market": "h2h",
+   "bet": "Ole Miss Rebels moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-160"
+    "book": "theScore Bet",
+    "price": "-240"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "-196"
+    "book": "BetRivers",
+    "price": "-305"
    },
-   "extra_profit_per_100": 11.48,
+   "extra_profit_per_100": 8.88,
    "implied_gap_pts": 4.7
   },
   {
    "sport": "College Basketball",
-   "game": "Ohio State Buckeyes @ Kansas Jayhawks",
-   "commence_time": "2026-12-19T17:00:00Z",
-   "market": "h2h",
-   "bet": "Ohio State Buckeyes moneyline",
+   "game": "Western Carolina Catamounts @ Furman Paladins",
+   "commence_time": "2026-12-19T21:00:00Z",
+   "market": "spreads",
+   "bet": "Furman Paladins -6.5",
    "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+275"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+220"
-   },
-   "extra_profit_per_100": 55,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns",
-   "commence_time": "2026-12-19T21:00:00Z",
-   "market": "h2h",
-   "bet": "Louisiana Ragin' Cajuns moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+150"
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "+125"
+    "price": "-120"
    },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
   },
   {
    "sport": "College Basketball",
-   "game": "Monmouth Hawks @ Pennsylvania Quakers",
-   "commence_time": "2026-12-19T18:00:00Z",
+   "game": "BYU Cougars @ San Diego St Aztecs",
+   "commence_time": "2026-12-20T03:00:00Z",
    "market": "h2h",
-   "bet": "Monmouth Hawks moneyline",
+   "bet": "San Diego St Aztecs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+190"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+158"
+   },
+   "extra_profit_per_100": 32,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "VCU Rams @ Mississippi St Bulldogs",
+   "commence_time": "2026-12-19T20:00:00Z",
+   "market": "spreads",
+   "bet": "VCU Rams -1.5",
    "books_compared": 5,
    "best": {
     "book": "DraftKings",
-    "price": "+353"
+    "price": "+106"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+280"
+    "book": "BetRivers",
+    "price": "-112"
    },
-   "extra_profit_per_100": 73,
-   "implied_gap_pts": 4.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Colorado Buffaloes @ Purdue Boilermakers",
-   "commence_time": "2026-12-19T22:30:00Z",
-   "market": "h2h",
-   "bet": "Colorado Buffaloes moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+230"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+190"
-   },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 4.2
+   "extra_profit_per_100": 16.71,
+   "implied_gap_pts": 4.3
   }
  ]
 }
