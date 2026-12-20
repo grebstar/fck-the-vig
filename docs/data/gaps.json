@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T17:17:55.096Z",
- "odds_generated_at": "2026-12-20T17:17:45.217Z",
+ "generated_at": "2026-12-20T18:18:18.354Z",
+ "odds_generated_at": "2026-12-20T18:18:08.733Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -41,24 +41,6 @@
    "implied_gap_pts": 4.9
   },
   {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ New Hampshire Wildcats",
-   "commence_time": "2026-12-20T18:00:00Z",
-   "market": "h2h",
-   "bet": "New Hampshire Wildcats moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-115"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-140"
-   },
-   "extra_profit_per_100": 15.53,
-   "implied_gap_pts": 4.8
-  },
-  {
    "sport": "NHL",
    "game": "Dallas Stars @ Winnipeg Jets",
    "commence_time": "2026-12-20T22:10:00Z",
@@ -77,39 +59,21 @@
    "implied_gap_pts": 4.5
   },
   {
-   "sport": "College Basketball",
-   "game": "Manhattan Jaspers @ New Hampshire Wildcats",
-   "commence_time": "2026-12-20T18:00:00Z",
-   "market": "h2h",
-   "bet": "Manhattan Jaspers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+115"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-104"
-   },
-   "extra_profit_per_100": 18.85,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "NFL",
-   "game": "Cincinnati Bengals @ Carolina Panthers",
-   "commence_time": "2026-12-20T18:00:00Z",
-   "market": "h2h",
-   "bet": "Carolina Panthers moneyline",
+   "sport": "NHL",
+   "game": "Dallas Stars @ Winnipeg Jets",
+   "commence_time": "2026-12-20T22:10:00Z",
+   "market": "spreads",
+   "bet": "Winnipeg Jets +1.5",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "+180"
+    "price": "-225"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "+150"
+    "price": "-278"
    },
-   "extra_profit_per_100": 30,
+   "extra_profit_per_100": 8.47,
    "implied_gap_pts": 4.3
   },
   {
@@ -120,7 +84,7 @@
    "bet": "Las Vegas Raiders moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
+    "book": "FanDuel",
     "price": "+250"
    },
    "worst": {
@@ -149,40 +113,76 @@
    "implied_gap_pts": 4.1
   },
   {
-   "sport": "NHL",
-   "game": "Philadelphia Flyers @ Boston Bruins",
-   "commence_time": "2026-12-20T18:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
+   "sport": "NFL",
+   "game": "Denver Broncos @ Las Vegas Raiders",
+   "commence_time": "2026-12-20T21:25:00Z",
+   "market": "h2h",
+   "bet": "Denver Broncos moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-110"
+    "book": "BetRivers",
+    "price": "-265"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-130"
+    "price": "-325"
    },
-   "extra_profit_per_100": 13.99,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 6.97,
+   "implied_gap_pts": 3.9
   },
   {
-   "sport": "NHL",
-   "game": "Dallas Stars @ Winnipeg Jets",
-   "commence_time": "2026-12-20T22:10:00Z",
-   "market": "spreads",
-   "bet": "Winnipeg Jets +1.5",
+   "sport": "College Basketball",
+   "game": "Northern Kentucky Norse @ Harvard Crimson",
+   "commence_time": "2026-12-20T21:00:00Z",
+   "market": "h2h",
+   "bet": "Harvard Crimson moneyline",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-225"
+    "price": "-290"
    },
    "worst": {
-    "book": "BetMGM",
-    "price": "-275"
+    "book": "BetRivers",
+    "price": "-360"
    },
-   "extra_profit_per_100": 8.08,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 6.7,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Florida Atlantic Owls @ Colorado St Rams",
+   "commence_time": "2026-12-20T23:00:00Z",
+   "market": "h2h",
+   "bet": "Colorado St Rams moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-210"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-250"
+   },
+   "extra_profit_per_100": 7.62,
+   "implied_gap_pts": 3.7
+  },
+  {
+   "sport": "NFL",
+   "game": "Detroit Lions @ Minnesota Vikings",
+   "commence_time": "2026-12-21T01:20:00Z",
+   "market": "h2h",
+   "bet": "Minnesota Vikings moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-179"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-210"
+   },
+   "extra_profit_per_100": 8.25,
+   "implied_gap_pts": 3.6
   }
  ]
 }
