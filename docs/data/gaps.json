@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-12-20T02:18:13.699Z",
- "odds_generated_at": "2026-12-20T02:18:04.553Z",
+ "generated_at": "2026-12-20T04:18:20.259Z",
+ "odds_generated_at": "2026-12-20T04:18:07.808Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Houston Cougars @ Florida St Seminoles",
+   "game": "Northwestern Wildcats @ Oklahoma St Cowboys",
    "commence_time": "2026-12-20T18:00:00Z",
    "market": "spreads",
-   "bet": "Florida St Seminoles +12.5",
-   "books_compared": 6,
+   "bet": "Northwestern Wildcats +16.5",
+   "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
-    "price": "-105"
+    "book": "FanDuel",
+    "price": "-110"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-129"
+    "price": "-137"
    },
-   "extra_profit_per_100": 17.72,
-   "implied_gap_pts": 5.1
+   "extra_profit_per_100": 17.92,
+   "implied_gap_pts": 5.4
   },
   {
    "sport": "College Basketball",
-   "game": "Houston Cougars @ Florida St Seminoles",
+   "game": "Northwestern Wildcats @ Oklahoma St Cowboys",
    "commence_time": "2026-12-20T18:00:00Z",
    "market": "spreads",
-   "bet": "Houston Cougars -12.5",
-   "books_compared": 6,
+   "bet": "Oklahoma St Cowboys -16.5",
+   "books_compared": 5,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
+    "book": "BetRivers",
+    "price": "+112"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "-115"
+    "book": "FanDuel",
+    "price": "-110"
    },
-   "extra_profit_per_100": 18.04,
-   "implied_gap_pts": 4.7
+   "extra_profit_per_100": 21.09,
+   "implied_gap_pts": 5.2
   },
   {
    "sport": "NHL",
@@ -59,12 +59,30 @@
    "implied_gap_pts": 4.3
   },
   {
+   "sport": "NBA",
+   "game": "Houston Rockets @ Toronto Raptors",
+   "commence_time": "2026-12-20T20:40:00Z",
+   "market": "h2h",
+   "bet": "Houston Rockets moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-268"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-335"
+   },
+   "extra_profit_per_100": 7.46,
+   "implied_gap_pts": 4.2
+  },
+  {
    "sport": "College Basketball",
    "game": "Portland St Vikings @ Oregon Ducks",
    "commence_time": "2026-12-20T21:30:00Z",
    "market": "spreads",
    "bet": "Portland St Vikings +14.5",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "DraftKings",
     "price": "-110"
@@ -95,40 +113,22 @@
    "implied_gap_pts": 4
   },
   {
-   "sport": "College Basketball",
-   "game": "Baylor Bears @ Washington Huskies",
-   "commence_time": "2026-12-20T03:00:00Z",
-   "market": "h2h",
-   "bet": "Washington Huskies moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+310"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+255"
-   },
-   "extra_profit_per_100": 55,
-   "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "NHL",
-   "game": "Nashville Predators @ New Jersey Devils",
+   "sport": "NBA",
+   "game": "Oklahoma City Thunder @ Atlanta Hawks",
    "commence_time": "2026-12-21T00:10:00Z",
-   "market": "spreads",
-   "bet": "New Jersey Devils -1.5",
-   "books_compared": 6,
+   "market": "h2h",
+   "bet": "Oklahoma City Thunder moneyline",
+   "books_compared": 5,
    "best": {
     "book": "DraftKings",
-    "price": "+164"
+    "price": "-122"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+140"
+    "book": "BetRivers",
+    "price": "-143"
    },
-   "extra_profit_per_100": 24,
-   "implied_gap_pts": 3.8
+   "extra_profit_per_100": 12.04,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "NHL",
@@ -149,30 +149,12 @@
    "implied_gap_pts": 3.8
   },
   {
-   "sport": "NHL",
-   "game": "Tampa Bay Lightning @ Detroit Red Wings",
-   "commence_time": "2026-12-20T22:10:00Z",
-   "market": "h2h",
-   "bet": "Detroit Red Wings moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+116"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+100"
-   },
-   "extra_profit_per_100": 16,
-   "implied_gap_pts": 3.7
-  },
-  {
    "sport": "College Basketball",
    "game": "Northern Kentucky Norse @ Harvard Crimson",
    "commence_time": "2026-12-20T21:00:00Z",
    "market": "h2h",
    "bet": "Harvard Crimson moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-275"
@@ -183,6 +165,24 @@
    },
    "extra_profit_per_100": 6.51,
    "implied_gap_pts": 3.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Portland St Vikings @ Oregon Ducks",
+   "commence_time": "2026-12-20T21:30:00Z",
+   "market": "spreads",
+   "bet": "Oregon Ducks -14.5",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-110"
+   },
+   "extra_profit_per_100": 14.09,
+   "implied_gap_pts": 3.6
   }
  ]
 }
