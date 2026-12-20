@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T20:18:25.241Z",
- "odds_generated_at": "2026-12-20T20:18:07.462Z",
+ "generated_at": "2026-12-20T21:33:29.434Z",
+ "odds_generated_at": "2026-12-20T21:32:57.157Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -41,24 +41,6 @@
    "implied_gap_pts": 4.9
   },
   {
-   "sport": "NFL",
-   "game": "Denver Broncos @ Las Vegas Raiders",
-   "commence_time": "2026-12-20T21:25:00Z",
-   "market": "h2h",
-   "bet": "Las Vegas Raiders moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+250"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+200"
-   },
-   "extra_profit_per_100": 50,
-   "implied_gap_pts": 4.8
-  },
-  {
    "sport": "NHL",
    "game": "Columbus Blue Jackets @ Philadelphia Flyers",
    "commence_time": "2026-12-22T00:10:00Z",
@@ -77,22 +59,22 @@
    "implied_gap_pts": 4.5
   },
   {
-   "sport": "NHL",
-   "game": "Seattle Kraken @ Colorado Avalanche",
-   "commence_time": "2026-12-21T01:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 5,
+   "sport": "College Basketball",
+   "game": "Duke Blue Devils @ Texas Tech Red Raiders",
+   "commence_time": "2026-12-22T00:00:00Z",
+   "market": "h2h",
+   "bet": "Texas Tech Red Raiders moneyline",
+   "books_compared": 4,
    "best": {
     "book": "theScore Bet",
-    "price": "+120"
+    "price": "+150"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "+102"
+    "book": "FanDuel",
+    "price": "+125"
    },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 4.4
   },
   {
    "sport": "NHL",
@@ -113,60 +95,6 @@
    "implied_gap_pts": 4
   },
   {
-   "sport": "NFL",
-   "game": "Denver Broncos @ Las Vegas Raiders",
-   "commence_time": "2026-12-20T21:25:00Z",
-   "market": "h2h",
-   "bet": "Denver Broncos moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "-265"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-325"
-   },
-   "extra_profit_per_100": 6.97,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Northern Kentucky Norse @ Harvard Crimson",
-   "commence_time": "2026-12-20T21:00:00Z",
-   "market": "h2h",
-   "bet": "Harvard Crimson moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-290"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-360"
-   },
-   "extra_profit_per_100": 6.7,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "NFL",
-   "game": "Dallas Cowboys @ Los Angeles Rams",
-   "commence_time": "2026-12-20T21:25:00Z",
-   "market": "h2h",
-   "bet": "Los Angeles Rams moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-185"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-220"
-   },
-   "extra_profit_per_100": 8.6,
-   "implied_gap_pts": 3.8
-  },
-  {
    "sport": "College Basketball",
    "game": "Florida Atlantic Owls @ Colorado St Rams",
    "commence_time": "2026-12-20T23:00:00Z",
@@ -183,6 +111,78 @@
    },
    "extra_profit_per_100": 7.62,
    "implied_gap_pts": 3.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Duke Blue Devils @ Texas Tech Red Raiders",
+   "commence_time": "2026-12-22T00:00:00Z",
+   "market": "h2h",
+   "bet": "Duke Blue Devils moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-150"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-175"
+   },
+   "extra_profit_per_100": 9.53,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "NHL",
+   "game": "Tampa Bay Lightning @ Detroit Red Wings",
+   "commence_time": "2026-12-20T22:10:00Z",
+   "market": "spreads",
+   "bet": "Detroit Red Wings +1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "BetMGM",
+    "price": "-250"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-300"
+   },
+   "extra_profit_per_100": 6.67,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "NHL",
+   "game": "Utah Mammoth @ Vancouver Canucks",
+   "commence_time": "2026-12-22T02:10:00Z",
+   "market": "h2h",
+   "bet": "Vancouver Canucks moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "+235"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+200"
+   },
+   "extra_profit_per_100": 35,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NFL",
+   "game": "Detroit Lions @ Minnesota Vikings",
+   "commence_time": "2026-12-21T01:20:00Z",
+   "market": "spreads",
+   "bet": "Minnesota Vikings -3.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
   }
  ]
 }
