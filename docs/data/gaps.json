@@ -1,45 +1,9 @@
 {
- "generated_at": "2026-12-20T04:18:20.259Z",
- "odds_generated_at": "2026-12-20T04:18:07.808Z",
+ "generated_at": "2026-12-20T04:54:42.625Z",
+ "odds_generated_at": "2026-12-20T04:54:30.019Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "Northwestern Wildcats @ Oklahoma St Cowboys",
-   "commence_time": "2026-12-20T18:00:00Z",
-   "market": "spreads",
-   "bet": "Northwestern Wildcats +16.5",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-137"
-   },
-   "extra_profit_per_100": 17.92,
-   "implied_gap_pts": 5.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Northwestern Wildcats @ Oklahoma St Cowboys",
-   "commence_time": "2026-12-20T18:00:00Z",
-   "market": "spreads",
-   "bet": "Oklahoma St Cowboys -16.5",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+112"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 21.09,
-   "implied_gap_pts": 5.2
-  },
   {
    "sport": "NHL",
    "game": "Anaheim Ducks @ Edmonton Oilers",
@@ -48,15 +12,33 @@
    "bet": "Over 6.5",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-102"
+    "book": "theScore Bet",
+    "price": "+100"
    },
    "worst": {
     "book": "BetRivers",
     "price": "-121"
    },
-   "extra_profit_per_100": 15.4,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 17.36,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "NBA",
+   "game": "Oklahoma City Thunder @ Atlanta Hawks",
+   "commence_time": "2026-12-21T00:10:00Z",
+   "market": "h2h",
+   "bet": "Oklahoma City Thunder moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "-122"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-148"
+   },
+   "extra_profit_per_100": 14.4,
+   "implied_gap_pts": 4.7
   },
   {
    "sport": "NBA",
@@ -77,6 +59,24 @@
    "implied_gap_pts": 4.2
   },
   {
+   "sport": "NBA",
+   "game": "Oklahoma City Thunder @ Atlanta Hawks",
+   "commence_time": "2026-12-21T00:10:00Z",
+   "market": "spreads",
+   "bet": "Oklahoma City Thunder -1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-110"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-129"
+   },
+   "extra_profit_per_100": 13.39,
+   "implied_gap_pts": 4
+  },
+  {
    "sport": "College Basketball",
    "game": "Portland St Vikings @ Oregon Ducks",
    "commence_time": "2026-12-20T21:30:00Z",
@@ -95,39 +95,21 @@
    "implied_gap_pts": 4
   },
   {
-   "sport": "NHL",
-   "game": "Los Angeles Kings @ Buffalo Sabres",
-   "commence_time": "2026-12-20T23:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-129"
-   },
-   "extra_profit_per_100": 13.39,
-   "implied_gap_pts": 4
-  },
-  {
    "sport": "NBA",
-   "game": "Oklahoma City Thunder @ Atlanta Hawks",
-   "commence_time": "2026-12-21T00:10:00Z",
+   "game": "Utah Jazz @ Cleveland Cavaliers",
+   "commence_time": "2026-12-20T23:10:00Z",
    "market": "h2h",
-   "bet": "Oklahoma City Thunder moneyline",
-   "books_compared": 5,
+   "bet": "Utah Jazz moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-122"
+    "book": "FanDuel",
+    "price": "+265"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-143"
+    "book": "theScore Bet",
+    "price": "+220"
    },
-   "extra_profit_per_100": 12.04,
+   "extra_profit_per_100": 45,
    "implied_gap_pts": 3.9
   },
   {
@@ -142,47 +124,65 @@
     "price": "-103"
    },
    "worst": {
-    "book": "FanDuel",
+    "book": "theScore Bet",
     "price": "-120"
    },
    "extra_profit_per_100": 13.76,
    "implied_gap_pts": 3.8
   },
   {
-   "sport": "College Basketball",
-   "game": "Northern Kentucky Norse @ Harvard Crimson",
-   "commence_time": "2026-12-20T21:00:00Z",
+   "sport": "NBA",
+   "game": "Utah Jazz @ Cleveland Cavaliers",
+   "commence_time": "2026-12-20T23:10:00Z",
    "market": "h2h",
-   "bet": "Harvard Crimson moneyline",
-   "books_compared": 5,
+   "bet": "Cleveland Cavaliers moneyline",
+   "books_compared": 6,
    "best": {
+    "book": "theScore Bet",
+    "price": "-270"
+   },
+   "worst": {
     "book": "FanDuel",
-    "price": "-275"
+    "price": "-330"
+   },
+   "extra_profit_per_100": 6.74,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UConn Huskies @ Virginia Cavaliers",
+   "commence_time": "2026-12-20T20:00:00Z",
+   "market": "h2h",
+   "bet": "Virginia Cavaliers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+137"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-335"
+    "price": "+118"
    },
-   "extra_profit_per_100": 6.51,
+   "extra_profit_per_100": 19,
    "implied_gap_pts": 3.7
   },
   {
    "sport": "College Basketball",
-   "game": "Portland St Vikings @ Oregon Ducks",
-   "commence_time": "2026-12-20T21:30:00Z",
+   "game": "Northwestern Wildcats @ Oklahoma St Cowboys",
+   "commence_time": "2026-12-20T18:00:00Z",
    "market": "spreads",
-   "bet": "Oregon Ducks -14.5",
-   "books_compared": 5,
+   "bet": "Northwestern Wildcats +16.5",
+   "books_compared": 3,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
+    "book": "DraftKings",
+    "price": "-118"
    },
    "worst": {
-    "book": "BetMGM",
-    "price": "-110"
+    "book": "BetRivers",
+    "price": "-137"
    },
-   "extra_profit_per_100": 14.09,
-   "implied_gap_pts": 3.6
+   "extra_profit_per_100": 11.76,
+   "implied_gap_pts": 3.7
   }
  ]
 }
