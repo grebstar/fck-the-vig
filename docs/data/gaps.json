@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-21T08:18:30.978Z",
- "odds_generated_at": "2026-12-21T08:18:10.759Z",
+ "generated_at": "2026-12-21T08:50:06.807Z",
+ "odds_generated_at": "2026-12-21T08:49:49.451Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "College Basketball",
+   "game": "Merrimack Warriors @ Maine Black Bears",
+   "commence_time": "2026-12-21T19:00:00Z",
+   "market": "h2h",
+   "bet": "Merrimack Warriors moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-240"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-345"
+   },
+   "extra_profit_per_100": 12.68,
+   "implied_gap_pts": 6.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Merrimack Warriors @ Maine Black Bears",
+   "commence_time": "2026-12-21T19:00:00Z",
+   "market": "h2h",
+   "bet": "Maine Black Bears moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+260"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "+200"
+   },
+   "extra_profit_per_100": 60,
+   "implied_gap_pts": 5.6
+  },
   {
    "sport": "College Basketball",
    "game": "West Florida Argonauts @ North Alabama Lions",
@@ -131,58 +167,22 @@
    "implied_gap_pts": 4.3
   },
   {
-   "sport": "College Basketball",
-   "game": "Queens University Royals @ West Georgia Wolves",
-   "commence_time": "2026-12-22T00:00:00Z",
-   "market": "h2h",
-   "bet": "West Georgia Wolves moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+275"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+225"
-   },
-   "extra_profit_per_100": 50,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "SE Louisiana Lions @ Northwestern St Demons",
-   "commence_time": "2026-12-22T00:30:00Z",
-   "market": "h2h",
-   "bet": "SE Louisiana Lions moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+130"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+110"
-   },
-   "extra_profit_per_100": 20,
-   "implied_gap_pts": 4.1
-  },
-  {
    "sport": "NBA",
-   "game": "Philadelphia 76ers @ Charlotte Hornets",
-   "commence_time": "2026-12-22T00:10:00Z",
+   "game": "Chicago Bulls @ Miami Heat",
+   "commence_time": "2026-12-22T00:40:00Z",
    "market": "h2h",
-   "bet": "Charlotte Hornets moneyline",
+   "bet": "Miami Heat moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "+120"
+    "book": "Hard Rock Bet",
+    "price": "-275"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "+102"
+    "price": "-345"
    },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 7.37,
+   "implied_gap_pts": 4.2
   }
  ]
 }
