@@ -1,98 +1,26 @@
 {
- "generated_at": "2026-12-21T02:18:30.764Z",
- "odds_generated_at": "2026-12-21T02:18:11.387Z",
+ "generated_at": "2026-12-21T04:18:23.554Z",
+ "odds_generated_at": "2026-12-21T04:18:05.984Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Santa Clara Broncos @ Boise State Broncos",
-   "commence_time": "2026-12-21T22:30:00Z",
+   "game": "West Florida Argonauts @ North Alabama Lions",
+   "commence_time": "2026-12-22T00:00:00Z",
    "market": "h2h",
-   "bet": "Boise State Broncos moneyline",
+   "bet": "North Alabama Lions moneyline",
    "books_compared": 4,
    "best": {
-    "book": "BetMGM",
-    "price": "-190"
+    "book": "FanDuel",
+    "price": "-182"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-235"
+    "price": "-230"
    },
-   "extra_profit_per_100": 10.08,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Santa Clara Broncos @ Boise State Broncos",
-   "commence_time": "2026-12-21T22:30:00Z",
-   "market": "h2h",
-   "bet": "Santa Clara Broncos moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "BetRivers",
-    "price": "+185"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+155"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "SIU-Edwardsville Cougars @ UMKC Kangaroos",
-   "commence_time": "2026-12-21T20:00:00Z",
-   "market": "h2h",
-   "bet": "SIU-Edwardsville Cougars moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "DraftKings",
-    "price": "+137"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+117"
-   },
-   "extra_profit_per_100": 20,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "SIU-Edwardsville Cougars @ UMKC Kangaroos",
-   "commence_time": "2026-12-21T20:00:00Z",
-   "market": "h2h",
-   "bet": "UMKC Kangaroos moneyline",
-   "books_compared": 4,
-   "best": {
-    "book": "BetRivers",
-    "price": "-143"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "-166"
-   },
-   "extra_profit_per_100": 9.69,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Santa Clara Broncos @ Boise State Broncos",
-   "commence_time": "2026-12-21T22:30:00Z",
-   "market": "spreads",
-   "bet": "Boise State Broncos -4.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-121"
-   },
-   "extra_profit_per_100": 12.6,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 11.47,
+   "implied_gap_pts": 5.2
   },
   {
    "sport": "College Basketball",
@@ -100,89 +28,161 @@
    "commence_time": "2026-12-22T01:00:00Z",
    "market": "h2h",
    "bet": "South Dakota St Jackrabbits moneyline",
-   "books_compared": 3,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-225"
    },
    "worst": {
-    "book": "DraftKings",
-    "price": "-267"
+    "book": "BetRivers",
+    "price": "-286"
    },
-   "extra_profit_per_100": 6.99,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 9.47,
+   "implied_gap_pts": 4.9
   },
   {
    "sport": "College Basketball",
-   "game": "Cornell Big Red @ Monmouth Hawks",
-   "commence_time": "2026-12-22T00:00:00Z",
-   "market": "spreads",
-   "bet": "Cornell Big Red -1.5",
-   "books_compared": 3,
-   "best": {
-    "book": "DraftKings",
-    "price": "+108"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-106"
-   },
-   "extra_profit_per_100": 13.66,
-   "implied_gap_pts": 3.4
-  },
-  {
-   "sport": "NBA",
-   "game": "Philadelphia 76ers @ Charlotte Hornets",
-   "commence_time": "2026-12-22T00:10:00Z",
-   "market": "h2h",
-   "bet": "Charlotte Hornets moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-117"
-   },
-   "extra_profit_per_100": 12.57,
-   "implied_gap_pts": 3.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Cornell Big Red @ Monmouth Hawks",
+   "game": "Queens University Royals @ West Georgia Wolves",
    "commence_time": "2026-12-22T00:00:00Z",
    "market": "h2h",
-   "bet": "Cornell Big Red moneyline",
+   "bet": "Queens University Royals moneyline",
    "books_compared": 4,
    "best": {
-    "book": "BetMGM",
-    "price": "-105"
+    "book": "FanDuel",
+    "price": "-275"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-120"
+    "price": "-360"
    },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
+   "extra_profit_per_100": 8.58,
+   "implied_gap_pts": 4.9
   },
   {
    "sport": "College Basketball",
-   "game": "Green Bay Phoenix @ South Dakota St Jackrabbits",
-   "commence_time": "2026-12-22T01:00:00Z",
-   "market": "h2h",
-   "bet": "Green Bay Phoenix moneyline",
-   "books_compared": 3,
+   "game": "GW Revolutionaries @ Utah State Aggies",
+   "commence_time": "2026-12-21T23:30:00Z",
+   "market": "spreads",
+   "bet": "Utah State Aggies -9.5",
+   "books_compared": 4,
    "best": {
-    "book": "DraftKings",
-    "price": "+217"
+    "book": "Hard Rock Bet",
+    "price": "+110"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+188"
+    "book": "BetMGM",
+    "price": "-110"
    },
-   "extra_profit_per_100": 29,
-   "implied_gap_pts": 3.2
+   "extra_profit_per_100": 19.09,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Queens University Royals @ West Georgia Wolves",
+   "commence_time": "2026-12-22T00:00:00Z",
+   "market": "h2h",
+   "bet": "West Georgia Wolves moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+275"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+220"
+   },
+   "extra_profit_per_100": 55,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Queens University Royals @ West Georgia Wolves",
+   "commence_time": "2026-12-22T00:00:00Z",
+   "market": "spreads",
+   "bet": "Queens University Royals -6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-104"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 16.15,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "SE Louisiana Lions @ Northwestern St Demons",
+   "commence_time": "2026-12-22T00:30:00Z",
+   "market": "h2h",
+   "bet": "Northwestern St Demons moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-132"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-159"
+   },
+   "extra_profit_per_100": 12.87,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Le Moyne Dolphins @ Notre Dame Fighting Irish",
+   "commence_time": "2026-12-21T19:00:00Z",
+   "market": "spreads",
+   "bet": "Le Moyne Dolphins +28.5",
+   "books_compared": 3,
+   "best": {
+    "book": "FanDuel",
+    "price": "-114"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-136"
+   },
+   "extra_profit_per_100": 14.19,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UIC Flames @ Missouri St Bears",
+   "commence_time": "2026-12-21T20:00:00Z",
+   "market": "h2h",
+   "bet": "Missouri St Bears moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+375"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "+295"
+   },
+   "extra_profit_per_100": 80,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "West Florida Argonauts @ North Alabama Lions",
+   "commence_time": "2026-12-22T00:00:00Z",
+   "market": "h2h",
+   "bet": "West Florida Argonauts moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "BetRivers",
+    "price": "+180"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+150"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 4.3
   }
  ]
 }
