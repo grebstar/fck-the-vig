@@ -1,27 +1,9 @@
 {
- "generated_at": "2026-12-21T20:18:38.858Z",
- "odds_generated_at": "2026-12-21T20:18:22.360Z",
+ "generated_at": "2026-12-21T22:18:27.532Z",
+ "odds_generated_at": "2026-12-21T22:18:08.344Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "College Basketball",
-   "game": "Tulsa Golden Hurricane @ San Francisco Dons",
-   "commence_time": "2026-12-21T21:00:00Z",
-   "market": "h2h",
-   "bet": "Tulsa Golden Hurricane moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-160"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-205"
-   },
-   "extra_profit_per_100": 13.72,
-   "implied_gap_pts": 5.7
-  },
   {
    "sport": "College Basketball",
    "game": "Lipscomb Bisons @ Austin Peay Governors",
@@ -42,39 +24,21 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Tulsa Golden Hurricane @ San Francisco Dons",
-   "commence_time": "2026-12-21T21:00:00Z",
-   "market": "h2h",
-   "bet": "San Francisco Dons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+165"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+134"
-   },
-   "extra_profit_per_100": 31,
-   "implied_gap_pts": 5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Omaha Mavericks @ Howard Bison",
+   "game": "Bradley Braves @ Northern Iowa Panthers",
    "commence_time": "2026-12-22T00:00:00Z",
    "market": "h2h",
-   "bet": "Howard Bison moneyline",
-   "books_compared": 5,
+   "bet": "Northern Iowa Panthers moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-150"
+    "book": "FanDuel",
+    "price": "-170"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-186"
+    "book": "Hard Rock Bet",
+    "price": "-210"
    },
-   "extra_profit_per_100": 12.91,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 11.2,
+   "implied_gap_pts": 4.8
   },
   {
    "sport": "College Basketball",
@@ -95,40 +59,94 @@
    "implied_gap_pts": 4.8
   },
   {
-   "sport": "College Basketball",
-   "game": "Omaha Mavericks @ Howard Bison",
-   "commence_time": "2026-12-22T00:00:00Z",
+   "sport": "NHL",
+   "game": "Columbus Blue Jackets @ Philadelphia Flyers",
+   "commence_time": "2026-12-22T00:10:00Z",
    "market": "spreads",
-   "bet": "Howard Bison -3.5",
+   "bet": "Columbus Blue Jackets -1.5",
    "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
-    "price": "+100"
+    "book": "DraftKings",
+    "price": "+220"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-120"
+    "price": "+180"
    },
-   "extra_profit_per_100": 16.67,
+   "extra_profit_per_100": 40,
    "implied_gap_pts": 4.5
   },
   {
-   "sport": "College Basketball",
-   "game": "Lamar Cardinals @ UT Rio Grande Valley Vaqueros",
-   "commence_time": "2026-12-22T00:30:00Z",
+   "sport": "NHL",
+   "game": "Los Angeles Kings @ Minnesota Wild",
+   "commence_time": "2026-12-23T01:08:00Z",
    "market": "spreads",
-   "bet": "Lamar Cardinals +1.5",
-   "books_compared": 5,
+   "bet": "Minnesota Wild -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+136"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+115"
+   },
+   "extra_profit_per_100": 21,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "NHL",
+   "game": "Utah Mammoth @ Vancouver Canucks",
+   "commence_time": "2026-12-22T02:10:00Z",
+   "market": "spreads",
+   "bet": "Vancouver Canucks +1.5",
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "+100"
+    "price": "+105"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-117"
+    "price": "-112"
    },
-   "extra_profit_per_100": 14.53,
+   "extra_profit_per_100": 15.71,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Bradley Braves @ Northern Iowa Panthers",
+   "commence_time": "2026-12-22T00:00:00Z",
+   "market": "h2h",
+   "bet": "Bradley Braves moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+165"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 25,
    "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Utah Mammoth @ Vancouver Canucks",
+   "commence_time": "2026-12-22T02:10:00Z",
+   "market": "spreads",
+   "bet": "Utah Mammoth -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "-110"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-128"
+   },
+   "extra_profit_per_100": 12.78,
+   "implied_gap_pts": 3.8
   },
   {
    "sport": "NHL",
@@ -136,7 +154,7 @@
    "commence_time": "2026-12-23T01:10:00Z",
    "market": "spreads",
    "bet": "Calgary Flames +1.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
     "price": "-120"
@@ -149,39 +167,21 @@
    "implied_gap_pts": 3.8
   },
   {
-   "sport": "College Basketball",
-   "game": "Lamar Cardinals @ UT Rio Grande Valley Vaqueros",
-   "commence_time": "2026-12-22T00:30:00Z",
-   "market": "h2h",
-   "bet": "Lamar Cardinals moneyline",
+   "sport": "NHL",
+   "game": "San Jose Sharks @ Seattle Kraken",
+   "commence_time": "2026-12-23T02:40:00Z",
+   "market": "spreads",
+   "bet": "San Jose Sharks -1.5",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "+112"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-103"
-   },
-   "extra_profit_per_100": 14.91,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "New Mexico Lobos @ Oregon St Beavers",
-   "commence_time": "2026-12-22T01:00:00Z",
-   "market": "h2h",
-   "bet": "Oregon St Beavers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+110"
+    "book": "DraftKings",
+    "price": "+205"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-105"
+    "price": "+175"
    },
-   "extra_profit_per_100": 14.76,
+   "extra_profit_per_100": 30,
    "implied_gap_pts": 3.6
   }
  ]
