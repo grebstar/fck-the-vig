@@ -1,9 +1,63 @@
 {
- "generated_at": "2026-12-22T06:18:26.416Z",
- "odds_generated_at": "2026-12-22T06:18:08.027Z",
+ "generated_at": "2026-12-22T08:18:44.028Z",
+ "odds_generated_at": "2026-12-22T08:18:23.782Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "College Basketball",
+   "game": "Norfolk St Spartans @ Drexel Dragons",
+   "commence_time": "2026-12-22T23:00:00Z",
+   "market": "h2h",
+   "bet": "Norfolk St Spartans moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+325"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+240"
+   },
+   "extra_profit_per_100": 85,
+   "implied_gap_pts": 5.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Longwood Lancers @ Georgia Tech Yellow Jackets",
+   "commence_time": "2026-12-23T00:00:00Z",
+   "market": "spreads",
+   "bet": "Longwood Lancers +10.5",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "-109"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-134"
+   },
+   "extra_profit_per_100": 17.11,
+   "implied_gap_pts": 5.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Longwood Lancers @ Georgia Tech Yellow Jackets",
+   "commence_time": "2026-12-23T00:00:00Z",
+   "market": "spreads",
+   "bet": "Georgia Tech Yellow Jackets -10.5",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+110"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-110"
+   },
+   "extra_profit_per_100": 19.09,
+   "implied_gap_pts": 4.8
+  },
   {
    "sport": "College Basketball",
    "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
@@ -42,20 +96,20 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Norfolk St Spartans @ Drexel Dragons",
-   "commence_time": "2026-12-22T23:00:00Z",
-   "market": "h2h",
-   "bet": "Norfolk St Spartans moneyline",
-   "books_compared": 5,
+   "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
+   "commence_time": "2026-12-23T00:00:00Z",
+   "market": "spreads",
+   "bet": "Fresno St Bulldogs +6.5",
+   "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+325"
+    "book": "DraftKings",
+    "price": "-109"
    },
    "worst": {
-    "book": "BetMGM",
-    "price": "+260"
+    "book": "BetRivers",
+    "price": "-129"
    },
-   "extra_profit_per_100": 65,
+   "extra_profit_per_100": 14.22,
    "implied_gap_pts": 4.2
   },
   {
@@ -95,6 +149,24 @@
    "implied_gap_pts": 3.8
   },
   {
+   "sport": "College Basketball",
+   "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
+   "commence_time": "2026-12-23T00:00:00Z",
+   "market": "spreads",
+   "bet": "UC Santa Barbara Gauchos -6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-111"
+   },
+   "extra_profit_per_100": 14.91,
+   "implied_gap_pts": 3.8
+  },
+  {
    "sport": "NHL",
    "game": "Vegas Golden Knights @ Anaheim Ducks",
    "commence_time": "2026-12-23T02:39:20Z",
@@ -111,78 +183,6 @@
    },
    "extra_profit_per_100": 11.68,
    "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "NBA",
-   "game": "Toronto Raptors @ Washington Wizards",
-   "commence_time": "2026-12-23T00:10:00Z",
-   "market": "h2h",
-   "bet": "Toronto Raptors moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 14.09,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Buffalo Bulls @ Rhode Island Rams",
-   "commence_time": "2026-12-22T23:00:00Z",
-   "market": "h2h",
-   "bet": "Rhode Island Rams moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "-294"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-360"
-   },
-   "extra_profit_per_100": 6.23,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "NHL",
-   "game": "Buffalo Sabres @ Pittsburgh Penguins",
-   "commence_time": "2026-12-23T00:10:00Z",
-   "market": "spreads",
-   "bet": "Buffalo Sabres -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+210"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+180"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Portland Pilots @ Long Beach St 49ers",
-   "commence_time": "2026-12-22T22:00:00Z",
-   "market": "totals",
-   "bet": "Over 147.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 13.04,
-   "implied_gap_pts": 3.5
   }
  ]
 }
