@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-12-22T08:50:36.382Z",
- "odds_generated_at": "2026-12-22T08:50:16.013Z",
+ "generated_at": "2026-12-22T10:18:23.871Z",
+ "odds_generated_at": "2026-12-22T10:18:07.788Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "College Basketball",
-   "game": "Norfolk St Spartans @ Drexel Dragons",
-   "commence_time": "2026-12-22T23:00:00Z",
+   "sport": "NBA",
+   "game": "Dallas Mavericks @ Golden State Warriors",
+   "commence_time": "2026-12-23T03:40:00Z",
    "market": "h2h",
-   "bet": "Norfolk St Spartans moneyline",
-   "books_compared": 5,
+   "bet": "Golden State Warriors moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+325"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+240"
-   },
-   "extra_profit_per_100": 85,
-   "implied_gap_pts": 5.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Wyoming Cowboys @ Loyola Marymount Lions",
-   "commence_time": "2026-12-22T23:00:00Z",
-   "market": "h2h",
-   "bet": "Wyoming Cowboys moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "-284"
+    "book": "FanDuel",
+    "price": "-144"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-385"
+    "price": "-175"
    },
-   "extra_profit_per_100": 9.24,
-   "implied_gap_pts": 5.4
+   "extra_profit_per_100": 12.3,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Buffalo Bulls @ Rhode Island Rams",
+   "commence_time": "2026-12-22T23:00:00Z",
+   "market": "h2h",
+   "bet": "Rhode Island Rams moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-280"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-360"
+   },
+   "extra_profit_per_100": 7.93,
+   "implied_gap_pts": 4.6
   },
   {
    "sport": "College Basketball",
@@ -78,47 +78,47 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Wyoming Cowboys @ Loyola Marymount Lions",
-   "commence_time": "2026-12-22T23:00:00Z",
+   "game": "Samford Bulldogs @ Chattanooga Mocs",
+   "commence_time": "2026-12-23T00:00:00Z",
    "market": "h2h",
-   "bet": "Loyola Marymount Lions moneyline",
-   "books_compared": 5,
+   "bet": "Chattanooga Mocs moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+285"
+    "book": "theScore Bet",
+    "price": "-155"
    },
    "worst": {
-    "book": "BetMGM",
-    "price": "+230"
+    "book": "BetRivers",
+    "price": "-186"
    },
-   "extra_profit_per_100": 55,
+   "extra_profit_per_100": 10.76,
    "implied_gap_pts": 4.3
   },
   {
    "sport": "College Basketball",
-   "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
-   "commence_time": "2026-12-23T00:00:00Z",
-   "market": "spreads",
-   "bet": "Fresno St Bulldogs +6.5",
+   "game": "Norfolk St Spartans @ Drexel Dragons",
+   "commence_time": "2026-12-22T23:00:00Z",
+   "market": "h2h",
+   "bet": "Norfolk St Spartans moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-109"
+    "book": "Hard Rock Bet",
+    "price": "+325"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-129"
+    "book": "theScore Bet",
+    "price": "+260"
    },
-   "extra_profit_per_100": 14.22,
+   "extra_profit_per_100": 65,
    "implied_gap_pts": 4.2
   },
   {
    "sport": "College Basketball",
-   "game": "Canisius Golden Griffins @ DePaul Blue Demons",
-   "commence_time": "2026-12-23T01:00:00Z",
+   "game": "Wyoming Cowboys @ Loyola Marymount Lions",
+   "commence_time": "2026-12-22T23:00:00Z",
    "market": "spreads",
-   "bet": "Canisius Golden Griffins +35.5",
-   "books_compared": 4,
+   "bet": "Loyola Marymount Lions +6.5",
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
     "price": "+100"
@@ -129,6 +129,24 @@
    },
    "extra_profit_per_100": 15.25,
    "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "NBA",
+   "game": "Dallas Mavericks @ Golden State Warriors",
+   "commence_time": "2026-12-23T03:40:00Z",
+   "market": "h2h",
+   "bet": "Dallas Mavericks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+143"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+122"
+   },
+   "extra_profit_per_100": 21,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "College Basketball",
@@ -150,39 +168,21 @@
   },
   {
    "sport": "College Basketball",
-   "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
-   "commence_time": "2026-12-23T00:00:00Z",
+   "game": "Maryland-Eastern Shore Hawks @ Liberty Flames",
+   "commence_time": "2026-12-22T21:00:00Z",
    "market": "spreads",
-   "bet": "UC Santa Barbara Gauchos -6.5",
-   "books_compared": 6,
+   "bet": "Maryland-Eastern Shore Hawks +26.5",
+   "books_compared": 4,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
+    "book": "BetMGM",
+    "price": "-110"
    },
    "worst": {
-    "book": "DraftKings",
-    "price": "-111"
+    "book": "BetRivers",
+    "price": "-127"
    },
-   "extra_profit_per_100": 14.91,
-   "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "NHL",
-   "game": "Vegas Golden Knights @ Anaheim Ducks",
-   "commence_time": "2026-12-23T02:39:20Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-124"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-145"
-   },
-   "extra_profit_per_100": 11.68,
-   "implied_gap_pts": 3.8
+   "extra_profit_per_100": 12.17,
+   "implied_gap_pts": 3.6
   }
  ]
 }
