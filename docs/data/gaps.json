@@ -1,188 +1,188 @@
 {
- "generated_at": "2026-12-22T20:18:23.978Z",
- "odds_generated_at": "2026-12-22T20:18:07.356Z",
+ "generated_at": "2026-12-22T22:18:40.569Z",
+ "odds_generated_at": "2026-12-22T22:18:20.002Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NBA",
-   "game": "Dallas Mavericks @ Golden State Warriors",
-   "commence_time": "2026-12-23T03:40:00Z",
-   "market": "h2h",
-   "bet": "Dallas Mavericks moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "+128"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 37.09,
-   "implied_gap_pts": 8.5
-  },
-  {
-   "sport": "NBA",
-   "game": "Dallas Mavericks @ Golden State Warriors",
-   "commence_time": "2026-12-23T03:40:00Z",
-   "market": "h2h",
-   "bet": "Golden State Warriors moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-152"
-   },
-   "extra_profit_per_100": 25.12,
-   "implied_gap_pts": 7.9
-  },
-  {
    "sport": "College Basketball",
-   "game": "Eastern Washington Eagles @ Washington St Cougars",
-   "commence_time": "2026-12-23T03:00:00Z",
-   "market": "h2h",
-   "bet": "Washington St Cougars moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-200"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-275"
-   },
-   "extra_profit_per_100": 13.64,
-   "implied_gap_pts": 6.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Creighton Bluejays @ Xavier Musketeers",
+   "game": "Oklahoma Sooners @ SMU Mustangs",
    "commence_time": "2026-12-23T01:30:00Z",
    "market": "h2h",
-   "bet": "Xavier Musketeers moneyline",
+   "bet": "SMU Mustangs moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-175"
+    "book": "FanDuel",
+    "price": "-150"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-230"
+    "book": "Hard Rock Bet",
+    "price": "-190"
    },
-   "extra_profit_per_100": 13.66,
-   "implied_gap_pts": 6.1
+   "extra_profit_per_100": 14.04,
+   "implied_gap_pts": 5.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Boston Bruins @ New York Islanders",
+   "commence_time": "2026-12-23T00:08:00Z",
+   "market": "spreads",
+   "bet": "Boston Bruins -1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "+225"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 45,
+   "implied_gap_pts": 4.9
   },
   {
    "sport": "College Basketball",
-   "game": "Stony Brook Seawolves @ Brown Bears",
-   "commence_time": "2026-12-22T21:00:00Z",
+   "game": "NJIT Highlanders @ Wagner Seahawks",
+   "commence_time": "2026-12-23T18:00:00Z",
+   "market": "spreads",
+   "bet": "Wagner Seahawks -2.5",
+   "books_compared": 3,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Samford Bulldogs @ Chattanooga Mocs",
+   "commence_time": "2026-12-23T00:00:00Z",
    "market": "h2h",
-   "bet": "Stony Brook Seawolves moneyline",
+   "bet": "Chattanooga Mocs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-155"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-186"
+   },
+   "extra_profit_per_100": 10.76,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Oklahoma Sooners @ SMU Mustangs",
+   "commence_time": "2026-12-23T01:30:00Z",
+   "market": "h2h",
+   "bet": "Oklahoma Sooners moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+150"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+126"
+   },
+   "extra_profit_per_100": 24,
+   "implied_gap_pts": 4.2
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
+   "commence_time": "2026-12-23T00:00:00Z",
+   "market": "h2h",
+   "bet": "Fresno St Bulldogs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+210"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+175"
+   },
+   "extra_profit_per_100": 35,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "NHL",
+   "game": "San Jose Sharks @ Seattle Kraken",
+   "commence_time": "2026-12-23T02:40:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+125"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+106"
+   },
+   "extra_profit_per_100": 19,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "NJIT Highlanders @ Wagner Seahawks",
+   "commence_time": "2026-12-23T18:00:00Z",
+   "market": "spreads",
+   "bet": "NJIT Highlanders +2.5",
+   "books_compared": 3,
+   "best": {
+    "book": "FanDuel",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 14.71,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "NHL",
+   "game": "San Jose Sharks @ Seattle Kraken",
+   "commence_time": "2026-12-23T02:40:00Z",
+   "market": "spreads",
+   "bet": "San Jose Sharks -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+190"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+160"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
+   "commence_time": "2026-12-23T00:00:00Z",
+   "market": "h2h",
+   "bet": "UC Santa Barbara Gauchos moneyline",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
     "price": "-215"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-286"
-   },
-   "extra_profit_per_100": 11.54,
-   "implied_gap_pts": 5.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Norfolk St Spartans @ Drexel Dragons",
-   "commence_time": "2026-12-22T23:00:00Z",
-   "market": "h2h",
-   "bet": "Drexel Dragons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-295"
-   },
-   "worst": {
     "book": "Hard Rock Bet",
-    "price": "-400"
+    "price": "-260"
    },
-   "extra_profit_per_100": 8.9,
-   "implied_gap_pts": 5.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Norfolk St Spartans @ Drexel Dragons",
-   "commence_time": "2026-12-22T23:00:00Z",
-   "market": "h2h",
-   "bet": "Norfolk St Spartans moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+300"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+235"
-   },
-   "extra_profit_per_100": 65,
-   "implied_gap_pts": 4.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Eastern Washington Eagles @ Washington St Cougars",
-   "commence_time": "2026-12-23T03:00:00Z",
-   "market": "h2h",
-   "bet": "Eastern Washington Eagles moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+210"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "+170"
-   },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Stony Brook Seawolves @ Brown Bears",
-   "commence_time": "2026-12-22T21:00:00Z",
-   "market": "h2h",
-   "bet": "Brown Bears moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+220"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "+180"
-   },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Creighton Bluejays @ Xavier Musketeers",
-   "commence_time": "2026-12-23T01:30:00Z",
-   "market": "h2h",
-   "bet": "Creighton Bluejays moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+180"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "+150"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 8.05,
+   "implied_gap_pts": 4
   }
  ]
 }
