@@ -1,62 +1,62 @@
 {
- "generated_at": "2026-12-22T12:18:23.555Z",
- "odds_generated_at": "2026-12-22T12:18:07.040Z",
+ "generated_at": "2026-12-22T14:18:26.726Z",
+ "odds_generated_at": "2026-12-22T14:18:08.922Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Longwood Lancers @ Georgia Tech Yellow Jackets",
-   "commence_time": "2026-12-23T00:00:00Z",
-   "market": "spreads",
-   "bet": "Longwood Lancers +10.5",
+   "game": "North Dakota St Bison @ CSU Northridge Matadors",
+   "commence_time": "2026-12-23T03:00:00Z",
+   "market": "h2h",
+   "bet": "CSU Northridge Matadors moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-109"
+    "book": "FanDuel",
+    "price": "-245"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-134"
+    "price": "-335"
    },
-   "extra_profit_per_100": 17.11,
-   "implied_gap_pts": 5.1
+   "extra_profit_per_100": 10.97,
+   "implied_gap_pts": 6
   },
   {
    "sport": "College Basketball",
-   "game": "Longwood Lancers @ Georgia Tech Yellow Jackets",
-   "commence_time": "2026-12-23T00:00:00Z",
-   "market": "spreads",
-   "bet": "Georgia Tech Yellow Jackets -10.5",
+   "game": "North Dakota St Bison @ CSU Northridge Matadors",
+   "commence_time": "2026-12-23T03:00:00Z",
+   "market": "h2h",
+   "bet": "North Dakota St Bison moneyline",
    "books_compared": 6,
    "best": {
     "book": "Hard Rock Bet",
-    "price": "+110"
+    "price": "+250"
    },
    "worst": {
-    "book": "DraftKings",
-    "price": "-111"
+    "book": "BetMGM",
+    "price": "+200"
    },
-   "extra_profit_per_100": 19.91,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 50,
+   "implied_gap_pts": 4.8
   },
   {
-   "sport": "College Basketball",
-   "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
-   "commence_time": "2026-12-22T17:00:00Z",
-   "market": "h2h",
-   "bet": "William & Mary Tribe moneyline",
+   "sport": "NHL",
+   "game": "Winnipeg Jets @ Nashville Predators",
+   "commence_time": "2026-12-23T01:09:00Z",
+   "market": "spreads",
+   "bet": "Nashville Predators -1.5",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-290"
+    "book": "DraftKings",
+    "price": "+170"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-385"
+    "book": "Hard Rock Bet",
+    "price": "+140"
    },
-   "extra_profit_per_100": 8.51,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 4.6
   },
   {
    "sport": "College Basketball",
@@ -78,31 +78,13 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Fairfield Stags @ New Hampshire Wildcats",
-   "commence_time": "2026-12-22T18:00:00Z",
+   "game": "UC San Diego Tritons @ San José St Spartans",
+   "commence_time": "2026-12-23T00:30:00Z",
    "market": "spreads",
-   "bet": "New Hampshire Wildcats +4.5",
-   "books_compared": 4,
+   "bet": "San José St Spartans -7.5",
+   "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Southern Miss Golden Eagles @ Ole Miss Rebels",
-   "commence_time": "2026-12-22T21:00:00Z",
-   "market": "spreads",
-   "bet": "Ole Miss Rebels -27.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
+    "book": "Hard Rock Bet",
     "price": "+100"
    },
    "worst": {
@@ -118,7 +100,7 @@
    "commence_time": "2026-12-23T01:00:00Z",
    "market": "spreads",
    "bet": "Stanford Cardinal -10.5",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "theScore Bet",
     "price": "+100"
@@ -128,24 +110,6 @@
     "price": "-120"
    },
    "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "North Dakota St Bison @ CSU Northridge Matadors",
-   "commence_time": "2026-12-23T03:00:00Z",
-   "market": "totals",
-   "bet": "Over 165.5",
-   "books_compared": 3,
-   "best": {
-    "book": "FanDuel",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-132"
-   },
-   "extra_profit_per_100": 15.15,
    "implied_gap_pts": 4.5
   },
   {
@@ -167,21 +131,57 @@
    "implied_gap_pts": 4.4
   },
   {
-   "sport": "College Basketball",
-   "game": "Wyoming Cowboys @ Loyola Marymount Lions",
-   "commence_time": "2026-12-22T23:00:00Z",
-   "market": "spreads",
-   "bet": "Wyoming Cowboys -6.5",
+   "sport": "NHL",
+   "game": "Toronto Maple Leafs @ Detroit Red Wings",
+   "commence_time": "2026-12-23T00:09:00Z",
+   "market": "totals",
+   "bet": "Over 5.5",
    "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
+    "book": "DraftKings",
+    "price": "-112"
    },
    "worst": {
-    "book": "theScore Bet",
-    "price": "-125"
+    "book": "BetRivers",
+    "price": "-134"
    },
-   "extra_profit_per_100": 15.24,
+   "extra_profit_per_100": 14.66,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
+   "commence_time": "2026-12-22T17:00:00Z",
+   "market": "h2h",
+   "bet": "William & Mary Tribe moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-300"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-385"
+   },
+   "extra_profit_per_100": 7.36,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Samford Bulldogs @ Chattanooga Mocs",
+   "commence_time": "2026-12-23T00:00:00Z",
+   "market": "h2h",
+   "bet": "Chattanooga Mocs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-155"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-186"
+   },
+   "extra_profit_per_100": 10.76,
    "implied_gap_pts": 4.3
   }
  ]
