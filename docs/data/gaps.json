@@ -1,112 +1,22 @@
 {
- "generated_at": "2026-12-22T02:18:23.414Z",
- "odds_generated_at": "2026-12-22T02:18:06.773Z",
+ "generated_at": "2026-12-22T04:18:41.601Z",
+ "odds_generated_at": "2026-12-22T04:18:11.859Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Creighton Bluejays @ Xavier Musketeers",
-   "commence_time": "2026-12-23T01:30:00Z",
-   "market": "h2h",
-   "bet": "Xavier Musketeers moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-170"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-225"
-   },
-   "extra_profit_per_100": 14.38,
-   "implied_gap_pts": 6.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Creighton Bluejays @ Xavier Musketeers",
-   "commence_time": "2026-12-23T01:30:00Z",
-   "market": "h2h",
-   "bet": "Creighton Bluejays moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+175"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+140"
-   },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 5.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "CSU Bakersfield Roadrunners @ San Diego Toreros",
-   "commence_time": "2026-12-22T21:00:00Z",
+   "game": "Canisius Golden Griffins @ DePaul Blue Demons",
+   "commence_time": "2026-12-23T01:00:00Z",
    "market": "spreads",
-   "bet": "San Diego Toreros -8.5",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "CSU Bakersfield Roadrunners @ San Diego Toreros",
-   "commence_time": "2026-12-22T21:00:00Z",
-   "market": "spreads",
-   "bet": "CSU Bakersfield Roadrunners +8.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-121"
-   },
-   "extra_profit_per_100": 15.4,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Southern Illinois Salukis @ Drake Bulldogs",
-   "commence_time": "2026-12-23T00:00:00Z",
-   "market": "h2h",
-   "bet": "Drake Bulldogs moneyline",
-   "books_compared": 3,
-   "best": {
-    "book": "FanDuel",
-    "price": "-152"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-182"
-   },
-   "extra_profit_per_100": 10.84,
-   "implied_gap_pts": 4.2
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Pacific Tigers @ Sacramento St Hornets",
-   "commence_time": "2026-12-23T03:00:00Z",
-   "market": "spreads",
-   "bet": "Sacramento St Hornets +2.5",
+   "bet": "Canisius Golden Griffins +35.5",
    "books_compared": 4,
    "best": {
     "book": "theScore Bet",
     "price": "+100"
    },
    "worst": {
-    "book": "DraftKings",
+    "book": "BetRivers",
     "price": "-118"
    },
    "extra_profit_per_100": 15.25,
@@ -114,75 +24,165 @@
   },
   {
    "sport": "College Basketball",
-   "game": "St. Thomas (MN) Tommies @ Stanford Cardinal",
-   "commence_time": "2026-12-23T01:00:00Z",
-   "market": "spreads",
-   "bet": "St. Thomas (MN) Tommies +9.5",
-   "books_compared": 3,
-   "best": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 14.71,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Pacific Tigers @ Sacramento St Hornets",
+   "game": "Cal Poly Mustangs @ UNLV Rebels",
    "commence_time": "2026-12-23T03:00:00Z",
    "market": "spreads",
-   "bet": "Pacific Tigers -2.5",
-   "books_compared": 4,
-   "best": {
-    "book": "DraftKings",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 14.71,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Mercer Bears @ Tennessee Tech Golden Eagles",
-   "commence_time": "2026-12-23T00:30:00Z",
-   "market": "spreads",
-   "bet": "Mercer Bears +11.5",
-   "books_compared": 4,
+   "bet": "Cal Poly Mustangs +10.5",
+   "books_compared": 3,
    "best": {
     "book": "theScore Bet",
     "price": "+100"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-117"
+    "price": "-118"
    },
-   "extra_profit_per_100": 14.53,
-   "implied_gap_pts": 3.9
+   "extra_profit_per_100": 15.25,
+   "implied_gap_pts": 4.1
   },
   {
-   "sport": "NHL",
-   "game": "St Louis Blues @ Tampa Bay Lightning",
-   "commence_time": "2026-12-23T00:12:00Z",
-   "market": "spreads",
-   "bet": "St Louis Blues +1.5",
-   "books_compared": 6,
+   "sport": "College Basketball",
+   "game": "Providence Friars @ Villanova Wildcats",
+   "commence_time": "2026-12-22T23:30:00Z",
+   "market": "h2h",
+   "bet": "Providence Friars moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
-    "price": "-115"
+    "book": "DraftKings",
+    "price": "+112"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-134"
+    "price": "-104"
    },
-   "extra_profit_per_100": 12.33,
+   "extra_profit_per_100": 15.85,
    "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Mercer Bears @ Tennessee Tech Golden Eagles",
+   "commence_time": "2026-12-23T00:30:00Z",
+   "market": "spreads",
+   "bet": "Tennessee Tech Golden Eagles -13.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-103"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 13.76,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "NHL",
+   "game": "Vegas Golden Knights @ Anaheim Ducks",
+   "commence_time": "2026-12-23T02:39:20Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-124"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-145"
+   },
+   "extra_profit_per_100": 11.68,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Buffalo Bulls @ Rhode Island Rams",
+   "commence_time": "2026-12-22T23:00:00Z",
+   "market": "h2h",
+   "bet": "Rhode Island Rams moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "DraftKings",
+    "price": "-294"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-360"
+   },
+   "extra_profit_per_100": 6.23,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "NHL",
+   "game": "Buffalo Sabres @ Pittsburgh Penguins",
+   "commence_time": "2026-12-23T00:10:00Z",
+   "market": "spreads",
+   "bet": "Buffalo Sabres -1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "+210"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Oakland Golden Grizzlies @ Michigan St Spartans",
+   "commence_time": "2026-12-22T23:00:00Z",
+   "market": "totals",
+   "bet": "Over 148.5",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Oakland Golden Grizzlies @ Michigan St Spartans",
+   "commence_time": "2026-12-22T23:00:00Z",
+   "market": "totals",
+   "bet": "Under 148.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-121"
+   },
+   "extra_profit_per_100": 12.6,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Providence Friars @ Villanova Wildcats",
+   "commence_time": "2026-12-22T23:30:00Z",
+   "market": "spreads",
+   "bet": "Providence Friars +1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-117"
+   },
+   "extra_profit_per_100": 12.57,
+   "implied_gap_pts": 3.4
   }
  ]
 }
