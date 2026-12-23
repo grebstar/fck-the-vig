@@ -1,134 +1,62 @@
 {
- "generated_at": "2026-12-23T14:18:28.056Z",
- "odds_generated_at": "2026-12-23T14:18:09.172Z",
+ "generated_at": "2026-12-23T16:18:27.421Z",
+ "odds_generated_at": "2026-12-23T16:18:08.372Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
-  {
-   "sport": "NBA",
-   "game": "Detroit Pistons @ Atlanta Hawks",
-   "commence_time": "2026-12-24T00:10:00Z",
-   "market": "h2h",
-   "bet": "Atlanta Hawks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-125"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-148"
-   },
-   "extra_profit_per_100": 12.43,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Ohio Bobcats @ Robert Morris Colonials",
-   "commence_time": "2026-12-23T19:00:00Z",
-   "market": "h2h",
-   "bet": "Ohio Bobcats moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-255"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-315"
-   },
-   "extra_profit_per_100": 7.47,
-   "implied_gap_pts": 4.1
-  },
   {
    "sport": "College Basketball",
    "game": "St. John's Red Storm @ Seton Hall Pirates",
    "commence_time": "2026-12-24T01:00:00Z",
    "market": "h2h",
    "bet": "St. John's Red Storm moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-320"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-400"
-   },
-   "extra_profit_per_100": 6.25,
-   "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "College Football",
-   "game": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
-   "commence_time": "2026-12-23T19:00:00Z",
-   "market": "spreads",
-   "bet": "Louisiana Ragin Cajuns -3.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 14.09,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "NBA",
-   "game": "San Antonio Spurs @ Brooklyn Nets",
-   "commence_time": "2026-12-24T00:40:00Z",
-   "market": "totals",
-   "bet": "Over 215.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 13.04,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NBA",
-   "game": "Detroit Pistons @ Atlanta Hawks",
-   "commence_time": "2026-12-24T00:10:00Z",
-   "market": "h2h",
-   "bet": "Detroit Pistons moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+120"
-   },
-   "worst": {
     "book": "Hard Rock Bet",
-    "price": "+105"
-   },
-   "extra_profit_per_100": 15,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NBA",
-   "game": "San Antonio Spurs @ Brooklyn Nets",
-   "commence_time": "2026-12-24T00:40:00Z",
-   "market": "totals",
-   "bet": "Under 215.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
+    "price": "-275"
    },
    "worst": {
     "book": "theScore Bet",
-    "price": "-120"
+    "price": "-360"
    },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
+   "extra_profit_per_100": 8.58,
+   "implied_gap_pts": 4.9
+  },
+  {
+   "sport": "College Basketball",
+   "game": "St. John's Red Storm @ Seton Hall Pirates",
+   "commence_time": "2026-12-24T01:00:00Z",
+   "market": "h2h",
+   "bet": "Seton Hall Pirates moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+280"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+225"
+   },
+   "extra_profit_per_100": 55,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Boise State Broncos @ New Mexico Lobos",
+   "commence_time": "2026-12-23T20:30:00Z",
+   "market": "h2h",
+   "bet": "New Mexico Lobos moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-150"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-182"
+   },
+   "extra_profit_per_100": 11.72,
+   "implied_gap_pts": 4.5
   },
   {
    "sport": "College Football",
@@ -136,53 +64,125 @@
    "commence_time": "2026-12-23T19:00:00Z",
    "market": "spreads",
    "bet": "Jacksonville State Gamecocks +3.5",
-   "books_compared": 5,
+   "books_compared": 3,
    "best": {
     "book": "FanDuel",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-125"
-   },
-   "extra_profit_per_100": 10.91,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "College Football",
-   "game": "San Diego State Aztecs @ UNLV Rebels",
-   "commence_time": "2026-12-25T00:00:00Z",
-   "market": "h2h",
-   "bet": "San Diego State Aztecs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "+124"
+    "price": "+104"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "+110"
+    "price": "-113"
    },
-   "extra_profit_per_100": 14,
-   "implied_gap_pts": 3
+   "extra_profit_per_100": 15.5,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "NBA",
+   "game": "Utah Jazz @ New York Knicks",
+   "commence_time": "2026-12-24T00:40:00Z",
+   "market": "h2h",
+   "bet": "New York Knicks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-235"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-286"
+   },
+   "extra_profit_per_100": 7.58,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "College Basketball",
-   "game": "Ohio Bobcats @ Robert Morris Colonials",
-   "commence_time": "2026-12-23T19:00:00Z",
-   "market": "spreads",
-   "bet": "Ohio Bobcats -6.5",
+   "game": "NJIT Highlanders @ Wagner Seahawks",
+   "commence_time": "2026-12-23T18:00:00Z",
+   "market": "h2h",
+   "bet": "Wagner Seahawks moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "-102"
+    "book": "theScore Bet",
+    "price": "-195"
    },
    "worst": {
-    "book": "Hard Rock Bet",
+    "book": "BetRivers",
+    "price": "-230"
+   },
+   "extra_profit_per_100": 7.8,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "College Football",
+   "game": "UTSA Roadrunners @ Air Force Falcons",
+   "commence_time": "2026-12-23T22:30:00Z",
+   "market": "totals",
+   "bet": "Over 53.5",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
     "price": "-115"
    },
-   "extra_profit_per_100": 11.08,
-   "implied_gap_pts": 3
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NBA",
+   "game": "Indiana Pacers @ Phoenix Suns",
+   "commence_time": "2026-12-24T02:10:00Z",
+   "market": "h2h",
+   "bet": "Phoenix Suns moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-134"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-155"
+   },
+   "extra_profit_per_100": 10.11,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Boise State Broncos @ New Mexico Lobos",
+   "commence_time": "2026-12-23T20:30:00Z",
+   "market": "h2h",
+   "bet": "Boise State Broncos moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+145"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+126"
+   },
+   "extra_profit_per_100": 19,
+   "implied_gap_pts": 3.4
+  },
+  {
+   "sport": "College Football",
+   "game": "UTSA Roadrunners @ Air Force Falcons",
+   "commence_time": "2026-12-23T22:30:00Z",
+   "market": "totals",
+   "bet": "Under 53.5",
+   "books_compared": 4,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
   }
  ]
 }
