@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-23T00:18:27.065Z",
- "odds_generated_at": "2026-12-23T00:18:08.815Z",
+ "generated_at": "2026-12-23T02:18:36.066Z",
+ "odds_generated_at": "2026-12-23T02:18:15.806Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Oklahoma Sooners @ SMU Mustangs",
-   "commence_time": "2026-12-23T01:30:00Z",
-   "market": "h2h",
-   "bet": "SMU Mustangs moneyline",
-   "books_compared": 6,
+   "game": "St. John's Red Storm @ Seton Hall Pirates",
+   "commence_time": "2026-12-24T01:00:00Z",
+   "market": "spreads",
+   "bet": "Seton Hall Pirates +8.5",
+   "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-162"
+    "book": "theScore Bet",
+    "price": "-110"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-195"
+    "book": "Hard Rock Bet",
+    "price": "-130"
    },
-   "extra_profit_per_100": 10.45,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 13.99,
+   "implied_gap_pts": 4.1
   },
   {
    "sport": "NHL",
@@ -39,42 +39,6 @@
    },
    "extra_profit_per_100": 35,
    "implied_gap_pts": 4
-  },
-  {
-   "sport": "NHL",
-   "game": "San Jose Sharks @ Seattle Kraken",
-   "commence_time": "2026-12-23T02:40:00Z",
-   "market": "spreads",
-   "bet": "San Jose Sharks -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+190"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+160"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Marquette Golden Eagles @ Butler Bulldogs",
-   "commence_time": "2026-12-23T23:00:00Z",
-   "market": "h2h",
-   "bet": "Marquette Golden Eagles moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-300"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-375"
-   },
-   "extra_profit_per_100": 6.66,
-   "implied_gap_pts": 3.9
   },
   {
    "sport": "College Football",
@@ -96,92 +60,128 @@
   },
   {
    "sport": "NBA",
-   "game": "Portland Trail Blazers @ Boston Celtics",
+   "game": "Utah Jazz @ New York Knicks",
    "commence_time": "2026-12-24T00:40:00Z",
    "market": "h2h",
-   "bet": "Portland Trail Blazers moneyline",
+   "bet": "New York Knicks moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-280"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-345"
+   },
+   "extra_profit_per_100": 6.72,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "NBA",
+   "game": "Denver Nuggets @ Los Angeles Lakers",
+   "commence_time": "2026-12-24T03:10:00Z",
+   "market": "h2h",
+   "bet": "Denver Nuggets moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+165"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+142"
+   },
+   "extra_profit_per_100": 23,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "St. John's Red Storm @ Seton Hall Pirates",
+   "commence_time": "2026-12-24T01:00:00Z",
+   "market": "spreads",
+   "bet": "St. John's Red Storm -8.5",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-110"
+   },
+   "extra_profit_per_100": 14.09,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "NBA",
+   "game": "Denver Nuggets @ Los Angeles Lakers",
+   "commence_time": "2026-12-24T03:10:00Z",
+   "market": "h2h",
+   "bet": "Los Angeles Lakers moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+340"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+280"
-   },
-   "extra_profit_per_100": 60,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "UC Davis Aggies @ Seattle Redhawks",
-   "commence_time": "2026-12-23T03:00:00Z",
-   "market": "spreads",
-   "bet": "UC Davis Aggies +15.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-118"
-   },
-   "extra_profit_per_100": 13.29,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Fort Wayne Mastodons @ Wisconsin Badgers",
-   "commence_time": "2026-12-23T01:00:00Z",
-   "market": "spreads",
-   "bet": "Fort Wayne Mastodons +25.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+100"
+    "price": "-168"
    },
    "worst": {
     "book": "theScore Bet",
-    "price": "-115"
+    "price": "-195"
    },
-   "extra_profit_per_100": 13.04,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 8.24,
+   "implied_gap_pts": 3.4
   },
   {
-   "sport": "College Basketball",
-   "game": "Oklahoma Sooners @ SMU Mustangs",
-   "commence_time": "2026-12-23T01:30:00Z",
+   "sport": "NBA",
+   "game": "Utah Jazz @ New York Knicks",
+   "commence_time": "2026-12-24T00:40:00Z",
    "market": "h2h",
-   "bet": "Oklahoma Sooners moneyline",
-   "books_compared": 6,
+   "bet": "Utah Jazz moneyline",
+   "books_compared": 5,
    "best": {
     "book": "BetRivers",
-    "price": "+155"
+    "price": "+270"
    },
    "worst": {
-    "book": "BetMGM",
-    "price": "+135"
+    "book": "theScore Bet",
+    "price": "+230"
    },
-   "extra_profit_per_100": 20,
+   "extra_profit_per_100": 40,
    "implied_gap_pts": 3.3
   },
   {
    "sport": "College Basketball",
-   "game": "Fort Wayne Mastodons @ Wisconsin Badgers",
-   "commence_time": "2026-12-23T01:00:00Z",
+   "game": "NJIT Highlanders @ Wagner Seahawks",
+   "commence_time": "2026-12-23T18:00:00Z",
    "market": "spreads",
-   "bet": "Wisconsin Badgers -25.5",
-   "books_compared": 5,
+   "bet": "Wagner Seahawks -2.5",
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
     "price": "-105"
    },
    "worst": {
-    "book": "Hard Rock Bet",
+    "book": "FanDuel",
     "price": "-120"
    },
    "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Marquette Golden Eagles @ Butler Bulldogs",
+   "commence_time": "2026-12-23T23:00:00Z",
+   "market": "h2h",
+   "bet": "Marquette Golden Eagles moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-310"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-375"
+   },
+   "extra_profit_per_100": 5.59,
    "implied_gap_pts": 3.3
   }
  ]
