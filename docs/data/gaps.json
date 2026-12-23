@@ -1,61 +1,61 @@
 {
- "generated_at": "2026-12-22T23:00:52.957Z",
- "odds_generated_at": "2026-12-22T23:00:33.533Z",
+ "generated_at": "2026-12-23T00:18:27.065Z",
+ "odds_generated_at": "2026-12-23T00:18:08.815Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NHL",
-   "game": "Boston Bruins @ New York Islanders",
-   "commence_time": "2026-12-23T00:08:00Z",
-   "market": "spreads",
-   "bet": "Boston Bruins -1.5",
+   "sport": "College Basketball",
+   "game": "Oklahoma Sooners @ SMU Mustangs",
+   "commence_time": "2026-12-23T01:30:00Z",
+   "market": "h2h",
+   "bet": "SMU Mustangs moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "+220"
+    "book": "FanDuel",
+    "price": "-162"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-195"
+   },
+   "extra_profit_per_100": 10.45,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "NHL",
+   "game": "Vegas Golden Knights @ Anaheim Ducks",
+   "commence_time": "2026-12-23T02:39:20Z",
+   "market": "spreads",
+   "bet": "Vegas Golden Knights -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+215"
    },
    "worst": {
     "book": "Hard Rock Bet",
     "price": "+180"
    },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 35,
+   "implied_gap_pts": 4
   },
   {
-   "sport": "College Basketball",
-   "game": "Samford Bulldogs @ Chattanooga Mocs",
-   "commence_time": "2026-12-23T00:00:00Z",
-   "market": "h2h",
-   "bet": "Chattanooga Mocs moneyline",
+   "sport": "NHL",
+   "game": "San Jose Sharks @ Seattle Kraken",
+   "commence_time": "2026-12-23T02:40:00Z",
+   "market": "spreads",
+   "bet": "San Jose Sharks -1.5",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-155"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-186"
-   },
-   "extra_profit_per_100": 10.76,
-   "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Providence Friars @ Villanova Wildcats",
-   "commence_time": "2026-12-22T23:30:00Z",
-   "market": "h2h",
-   "bet": "Providence Friars moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+102"
+    "price": "+190"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-115"
+    "price": "+160"
    },
-   "extra_profit_per_100": 15.04,
+   "extra_profit_per_100": 30,
    "implied_gap_pts": 4
   },
   {
@@ -64,7 +64,7 @@
    "commence_time": "2026-12-23T23:00:00Z",
    "market": "h2h",
    "bet": "Marquette Golden Eagles moneyline",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-300"
@@ -95,58 +95,40 @@
    "implied_gap_pts": 3.8
   },
   {
-   "sport": "College Basketball",
-   "game": "Providence Friars @ Villanova Wildcats",
-   "commence_time": "2026-12-22T23:30:00Z",
+   "sport": "NBA",
+   "game": "Portland Trail Blazers @ Boston Celtics",
+   "commence_time": "2026-12-24T00:40:00Z",
    "market": "h2h",
-   "bet": "Villanova Wildcats moneyline",
+   "bet": "Portland Trail Blazers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
-   },
-   "worst": {
     "book": "FanDuel",
-    "price": "-122"
+    "price": "+340"
    },
-   "extra_profit_per_100": 13.27,
-   "implied_gap_pts": 3.7
+   "worst": {
+    "book": "BetRivers",
+    "price": "+280"
+   },
+   "extra_profit_per_100": 60,
+   "implied_gap_pts": 3.6
   },
   {
    "sport": "College Basketball",
-   "game": "Southern Illinois Salukis @ Drake Bulldogs",
-   "commence_time": "2026-12-23T00:00:00Z",
-   "market": "h2h",
-   "bet": "Drake Bulldogs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-170"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-200"
-   },
-   "extra_profit_per_100": 8.82,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "NHL",
-   "game": "Vegas Golden Knights @ Anaheim Ducks",
-   "commence_time": "2026-12-23T02:39:20Z",
+   "game": "UC Davis Aggies @ Seattle Redhawks",
+   "commence_time": "2026-12-23T03:00:00Z",
    "market": "spreads",
-   "bet": "Vegas Golden Knights -1.5",
+   "bet": "UC Davis Aggies +15.5",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "+210"
+    "book": "BetMGM",
+    "price": "-102"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+180"
+    "book": "BetRivers",
+    "price": "-118"
    },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 13.29,
+   "implied_gap_pts": 3.6
   },
   {
    "sport": "College Basketball",
@@ -168,21 +150,39 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Elon Phoenix @ Radford Highlanders",
-   "commence_time": "2026-12-23T00:00:00Z",
+   "game": "Oklahoma Sooners @ SMU Mustangs",
+   "commence_time": "2026-12-23T01:30:00Z",
    "market": "h2h",
-   "bet": "Radford Highlanders moneyline",
+   "bet": "Oklahoma Sooners moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-112"
+    "book": "BetRivers",
+    "price": "+155"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-129"
+    "book": "BetMGM",
+    "price": "+135"
    },
-   "extra_profit_per_100": 11.77,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 3.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Fort Wayne Mastodons @ Wisconsin Badgers",
+   "commence_time": "2026-12-23T01:00:00Z",
+   "market": "spreads",
+   "bet": "Wisconsin Badgers -25.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 11.91,
+   "implied_gap_pts": 3.3
   }
  ]
 }
