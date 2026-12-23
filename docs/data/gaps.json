@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T18:18:28.707Z",
- "odds_generated_at": "2026-12-23T18:18:09.513Z",
+ "generated_at": "2026-12-23T19:57:06.688Z",
+ "odds_generated_at": "2026-12-23T19:56:48.411Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -21,24 +21,6 @@
    },
    "extra_profit_per_100": 11.72,
    "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Boise State Broncos @ New Mexico Lobos",
-   "commence_time": "2026-12-23T20:30:00Z",
-   "market": "h2h",
-   "bet": "Boise State Broncos moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+145"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+125"
-   },
-   "extra_profit_per_100": 20,
-   "implied_gap_pts": 3.6
   },
   {
    "sport": "College Basketball",
@@ -77,6 +59,24 @@
    "implied_gap_pts": 3.5
   },
   {
+   "sport": "College Football",
+   "game": "UTSA Roadrunners @ Air Force Falcons",
+   "commence_time": "2026-12-23T22:30:00Z",
+   "market": "h2h",
+   "bet": "UTSA Roadrunners moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+310"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+260"
+   },
+   "extra_profit_per_100": 50,
+   "implied_gap_pts": 3.4
+  },
+  {
    "sport": "College Basketball",
    "game": "St. John's Red Storm @ Seton Hall Pirates",
    "commence_time": "2026-12-24T01:00:00Z",
@@ -96,39 +96,21 @@
   },
   {
    "sport": "College Football",
-   "game": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
-   "commence_time": "2026-12-23T19:00:00Z",
-   "market": "h2h",
-   "bet": "Louisiana Ragin Cajuns moneyline",
-   "books_compared": 6,
+   "game": "UTSA Roadrunners @ Air Force Falcons",
+   "commence_time": "2026-12-23T22:30:00Z",
+   "market": "totals",
+   "bet": "Over 53.5",
+   "books_compared": 4,
    "best": {
     "book": "FanDuel",
-    "price": "-235"
+    "price": "+100"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-275"
+    "price": "-113"
    },
-   "extra_profit_per_100": 6.19,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "NFL",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "commence_time": "2026-12-25T01:15:00Z",
-   "market": "h2h",
-   "bet": "Philadelphia Eagles moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+310"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+265"
-   },
-   "extra_profit_per_100": 45,
-   "implied_gap_pts": 3
+   "extra_profit_per_100": 11.5,
+   "implied_gap_pts": 3.1
   },
   {
    "sport": "College Basketball",
@@ -167,22 +149,40 @@
    "implied_gap_pts": 2.9
   },
   {
-   "sport": "NBA",
-   "game": "Dallas Mavericks @ Sacramento Kings",
-   "commence_time": "2026-12-24T03:10:00Z",
-   "market": "spreads",
-   "bet": "Sacramento Kings +7.5",
+   "sport": "College Basketball",
+   "game": "Boise State Broncos @ New Mexico Lobos",
+   "commence_time": "2026-12-23T20:30:00Z",
+   "market": "h2h",
+   "bet": "Boise State Broncos moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-105"
+    "book": "BetRivers",
+    "price": "+145"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "-118"
+    "book": "theScore Bet",
+    "price": "+130"
    },
-   "extra_profit_per_100": 10.49,
-   "implied_gap_pts": 2.9
+   "extra_profit_per_100": 15,
+   "implied_gap_pts": 2.7
+  },
+  {
+   "sport": "College Football",
+   "game": "Wyoming Cowboys @ Tulane Green Wave",
+   "commence_time": "2026-12-24T19:30:00Z",
+   "market": "h2h",
+   "bet": "Tulane Green Wave moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-106"
+   },
+   "extra_profit_per_100": 10.66,
+   "implied_gap_pts": 2.7
   }
  ]
 }
