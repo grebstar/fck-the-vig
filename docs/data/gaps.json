@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T22:18:28.435Z",
- "odds_generated_at": "2026-12-24T22:18:08.811Z",
+ "generated_at": "2026-12-24T22:49:57.771Z",
+ "odds_generated_at": "2026-12-24T22:49:39.042Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -113,24 +113,6 @@
    "implied_gap_pts": 2.6
   },
   {
-   "sport": "NFL",
-   "game": "Buffalo Bills @ Denver Broncos",
-   "commence_time": "2026-12-25T21:30:00Z",
-   "market": "spreads",
-   "bet": "Denver Broncos +3",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 9.09,
-   "implied_gap_pts": 2.4
-  },
-  {
    "sport": "NBA",
    "game": "Denver Nuggets @ Golden State Warriors",
    "commence_time": "2026-12-26T03:30:00Z",
@@ -175,6 +157,24 @@
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 8.28,
+   "implied_gap_pts": 2.3
+  },
+  {
+   "sport": "NBA",
+   "game": "Miami Heat @ Boston Celtics",
+   "commence_time": "2026-12-25T19:30:00Z",
+   "market": "spreads",
+   "bet": "Boston Celtics -6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
     "price": "-105"
    },
    "worst": {
