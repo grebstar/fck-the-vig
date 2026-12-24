@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T06:18:44.984Z",
- "odds_generated_at": "2026-12-24T06:18:25.059Z",
+ "generated_at": "2026-12-24T08:18:28.441Z",
+ "odds_generated_at": "2026-12-24T08:18:12.251Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -42,57 +42,21 @@
   },
   {
    "sport": "NBA",
-   "game": "San Antonio Spurs @ New York Knicks",
-   "commence_time": "2026-12-25T17:00:00Z",
+   "game": "Miami Heat @ Boston Celtics",
+   "commence_time": "2026-12-25T19:30:00Z",
    "market": "h2h",
-   "bet": "New York Knicks moneyline",
+   "bet": "Boston Celtics moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+152"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "+136"
-   },
-   "extra_profit_per_100": 16,
-   "implied_gap_pts": 2.7
-  },
-  {
-   "sport": "NBA",
-   "game": "San Antonio Spurs @ New York Knicks",
-   "commence_time": "2026-12-25T17:00:00Z",
-   "market": "h2h",
-   "bet": "San Antonio Spurs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-162"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-180"
-   },
-   "extra_profit_per_100": 6.17,
-   "implied_gap_pts": 2.5
-  },
-  {
-   "sport": "NBA",
-   "game": "San Antonio Spurs @ New York Knicks",
-   "commence_time": "2026-12-25T17:00:00Z",
-   "market": "spreads",
-   "bet": "New York Knicks +3.5",
-   "books_compared": 3,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+100"
+    "price": "-220"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-110"
+    "price": "-250"
    },
-   "extra_profit_per_100": 9.09,
-   "implied_gap_pts": 2.4
+   "extra_profit_per_100": 5.45,
+   "implied_gap_pts": 2.7
   },
   {
    "sport": "College Football",
@@ -113,21 +77,39 @@
    "implied_gap_pts": 2.4
   },
   {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "commence_time": "2026-12-25T18:00:00Z",
-   "market": "h2h",
-   "bet": "Chicago Bears moneyline",
-   "books_compared": 6,
+   "sport": "NBA",
+   "game": "San Antonio Spurs @ New York Knicks",
+   "commence_time": "2026-12-25T17:00:00Z",
+   "market": "spreads",
+   "bet": "New York Knicks +4.5",
+   "books_compared": 5,
    "best": {
-    "book": "DraftKings",
-    "price": "-172"
+    "book": "theScore Bet",
+    "price": "-105"
    },
    "worst": {
-    "book": "BetMGM",
-    "price": "-190"
+    "book": "Hard Rock Bet",
+    "price": "-115"
    },
-   "extra_profit_per_100": 5.51,
+   "extra_profit_per_100": 8.28,
+   "implied_gap_pts": 2.3
+  },
+  {
+   "sport": "NBA",
+   "game": "San Antonio Spurs @ New York Knicks",
+   "commence_time": "2026-12-25T17:00:00Z",
+   "market": "spreads",
+   "bet": "San Antonio Spurs -4.5",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 8.28,
    "implied_gap_pts": 2.3
   },
   {
@@ -167,22 +149,40 @@
    "implied_gap_pts": 1.9
   },
   {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "commence_time": "2026-12-25T18:00:00Z",
+   "sport": "College Football",
+   "game": "San Diego State Aztecs @ UNLV Rebels",
+   "commence_time": "2026-12-25T00:00:00Z",
    "market": "totals",
-   "bet": "Over 48.5",
-   "books_compared": 4,
+   "bet": "Under 50.5",
+   "books_compared": 5,
    "best": {
-    "book": "theScore Bet",
-    "price": "+100"
+    "book": "DraftKings",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-110"
+   },
+   "extra_profit_per_100": 7.13,
+   "implied_gap_pts": 1.9
+  },
+  {
+   "sport": "NFL",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "commence_time": "2026-12-25T01:15:00Z",
+   "market": "h2h",
+   "bet": "Philadelphia Eagles moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+290"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-108"
+    "price": "+265"
    },
-   "extra_profit_per_100": 7.41,
-   "implied_gap_pts": 1.9
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 1.8
   }
  ]
 }
