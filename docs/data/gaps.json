@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T08:18:28.441Z",
- "odds_generated_at": "2026-12-24T08:18:12.251Z",
+ "generated_at": "2026-12-24T08:48:21.383Z",
+ "odds_generated_at": "2026-12-24T08:48:02.003Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -59,78 +59,6 @@
    "implied_gap_pts": 2.7
   },
   {
-   "sport": "College Football",
-   "game": "Wyoming Cowboys @ Tulane Green Wave",
-   "commence_time": "2026-12-24T19:30:00Z",
-   "market": "spreads",
-   "bet": "Wyoming Cowboys -1.5",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-110"
-   },
-   "extra_profit_per_100": 9.09,
-   "implied_gap_pts": 2.4
-  },
-  {
-   "sport": "NBA",
-   "game": "San Antonio Spurs @ New York Knicks",
-   "commence_time": "2026-12-25T17:00:00Z",
-   "market": "spreads",
-   "bet": "New York Knicks +4.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 8.28,
-   "implied_gap_pts": 2.3
-  },
-  {
-   "sport": "NBA",
-   "game": "San Antonio Spurs @ New York Knicks",
-   "commence_time": "2026-12-25T17:00:00Z",
-   "market": "spreads",
-   "bet": "San Antonio Spurs -4.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 8.28,
-   "implied_gap_pts": 2.3
-  },
-  {
-   "sport": "College Football",
-   "game": "Wyoming Cowboys @ Tulane Green Wave",
-   "commence_time": "2026-12-24T19:30:00Z",
-   "market": "spreads",
-   "bet": "Tulane Green Wave +1.5",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-110"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 7.58,
-   "implied_gap_pts": 2.2
-  },
-  {
    "sport": "NFL",
    "game": "Green Bay Packers @ Chicago Bears",
    "commence_time": "2026-12-25T18:00:00Z",
@@ -183,6 +111,78 @@
    },
    "extra_profit_per_100": 25,
    "implied_gap_pts": 1.8
+  },
+  {
+   "sport": "NBA",
+   "game": "Miami Heat @ Boston Celtics",
+   "commence_time": "2026-12-25T19:30:00Z",
+   "market": "h2h",
+   "bet": "Miami Heat moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+200"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+185"
+   },
+   "extra_profit_per_100": 15,
+   "implied_gap_pts": 1.8
+  },
+  {
+   "sport": "NBA",
+   "game": "San Antonio Spurs @ New York Knicks",
+   "commence_time": "2026-12-25T17:00:00Z",
+   "market": "h2h",
+   "bet": "New York Knicks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "+156"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "+145"
+   },
+   "extra_profit_per_100": 11,
+   "implied_gap_pts": 1.8
+  },
+  {
+   "sport": "NFL",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "commence_time": "2026-12-25T01:15:00Z",
+   "market": "h2h",
+   "bet": "Houston Texans moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-338"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-375"
+   },
+   "extra_profit_per_100": 2.92,
+   "implied_gap_pts": 1.8
+  },
+  {
+   "sport": "College Football",
+   "game": "San Diego State Aztecs @ UNLV Rebels",
+   "commence_time": "2026-12-25T00:00:00Z",
+   "market": "totals",
+   "bet": "Over 50.5",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "-110"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-118"
+   },
+   "extra_profit_per_100": 6.16,
+   "implied_gap_pts": 1.7
   }
  ]
 }
