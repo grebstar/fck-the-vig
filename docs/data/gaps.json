@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T04:18:36.597Z",
- "odds_generated_at": "2026-12-25T04:18:15.582Z",
+ "generated_at": "2026-12-25T05:55:26.316Z",
+ "odds_generated_at": "2026-12-25T05:55:08.417Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -34,29 +34,11 @@
     "price": "-186"
    },
    "worst": {
-    "book": "DraftKings",
-    "price": "-213"
+    "book": "Hard Rock Bet",
+    "price": "-220"
    },
-   "extra_profit_per_100": 6.81,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "NBA",
-   "game": "San Antonio Spurs @ New York Knicks",
-   "commence_time": "2026-12-25T17:00:00Z",
-   "market": "h2h",
-   "bet": "San Antonio Spurs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-200"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-225"
-   },
-   "extra_profit_per_100": 5.56,
-   "implied_gap_pts": 2.6
+   "extra_profit_per_100": 8.31,
+   "implied_gap_pts": 3.7
   },
   {
    "sport": "NFL",
@@ -67,14 +49,14 @@
    "books_compared": 6,
    "best": {
     "book": "DraftKings",
-    "price": "-171"
+    "price": "-167"
    },
    "worst": {
     "book": "Hard Rock Bet",
     "price": "-190"
    },
-   "extra_profit_per_100": 5.85,
-   "implied_gap_pts": 2.4
+   "extra_profit_per_100": 7.25,
+   "implied_gap_pts": 3
   },
   {
    "sport": "NBA",
@@ -96,11 +78,29 @@
   },
   {
    "sport": "NFL",
+   "game": "Green Bay Packers @ Chicago Bears",
+   "commence_time": "2026-12-25T18:00:00Z",
+   "market": "h2h",
+   "bet": "Green Bay Packers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+155"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "+141"
+   },
+   "extra_profit_per_100": 14,
+   "implied_gap_pts": 2.3
+  },
+  {
+   "sport": "NFL",
    "game": "Los Angeles Rams @ Seattle Seahawks",
    "commence_time": "2026-12-26T01:15:00Z",
    "market": "spreads",
    "bet": "Los Angeles Rams +3.5",
-   "books_compared": 6,
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
     "price": "-105"
@@ -118,9 +118,27 @@
    "commence_time": "2026-12-26T01:15:00Z",
    "market": "spreads",
    "bet": "Seattle Seahawks -3.5",
-   "books_compared": 6,
+   "books_compared": 5,
    "best": {
     "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 8.28,
+   "implied_gap_pts": 2.3
+  },
+  {
+   "sport": "NBA",
+   "game": "Miami Heat @ Boston Celtics",
+   "commence_time": "2026-12-25T19:30:00Z",
+   "market": "spreads",
+   "bet": "Boston Celtics -6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
     "price": "-105"
    },
    "worst": {
@@ -131,58 +149,40 @@
    "implied_gap_pts": 2.3
   },
   {
-   "sport": "NFL",
-   "game": "Los Angeles Rams @ Seattle Seahawks",
-   "commence_time": "2026-12-26T01:15:00Z",
-   "market": "h2h",
-   "bet": "Seattle Seahawks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-190"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-210"
-   },
-   "extra_profit_per_100": 5.01,
-   "implied_gap_pts": 2.2
-  },
-  {
    "sport": "NBA",
    "game": "Miami Heat @ Boston Celtics",
    "commence_time": "2026-12-25T19:30:00Z",
-   "market": "h2h",
-   "bet": "Boston Celtics moneyline",
+   "market": "spreads",
+   "bet": "Miami Heat +6.5",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-225"
+    "book": "FanDuel",
+    "price": "-105"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-250"
+    "book": "Hard Rock Bet",
+    "price": "-115"
    },
-   "extra_profit_per_100": 4.44,
-   "implied_gap_pts": 2.2
+   "extra_profit_per_100": 8.28,
+   "implied_gap_pts": 2.3
   },
   {
-   "sport": "NFL",
-   "game": "Green Bay Packers @ Chicago Bears",
-   "commence_time": "2026-12-25T18:00:00Z",
+   "sport": "NBA",
+   "game": "San Antonio Spurs @ New York Knicks",
+   "commence_time": "2026-12-25T17:00:00Z",
    "market": "h2h",
-   "bet": "Green Bay Packers moneyline",
+   "bet": "San Antonio Spurs moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetMGM",
-    "price": "+155"
+    "book": "FanDuel",
+    "price": "-198"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "+143"
+    "book": "Hard Rock Bet",
+    "price": "-220"
    },
-   "extra_profit_per_100": 12,
-   "implied_gap_pts": 1.9
+   "extra_profit_per_100": 5.06,
+   "implied_gap_pts": 2.3
   }
  ]
 }
