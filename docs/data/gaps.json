@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-25T02:18:23.595Z",
- "odds_generated_at": "2026-12-25T02:18:07.338Z",
+ "generated_at": "2026-12-25T04:18:36.597Z",
+ "odds_generated_at": "2026-12-25T04:18:15.582Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "NBA",
+   "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+   "commence_time": "2026-12-26T01:00:00Z",
+   "market": "h2h",
+   "bet": "Oklahoma City Thunder moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+177"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+150"
+   },
+   "extra_profit_per_100": 27,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "NBA",
+   "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+   "commence_time": "2026-12-26T01:00:00Z",
+   "market": "h2h",
+   "bet": "Minnesota Timberwolves moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "-186"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-213"
+   },
+   "extra_profit_per_100": 6.81,
+   "implied_gap_pts": 3
+  },
   {
    "sport": "NBA",
    "game": "San Antonio Spurs @ New York Knicks",
@@ -23,21 +59,21 @@
    "implied_gap_pts": 2.6
   },
   {
-   "sport": "NBA",
-   "game": "Philadelphia 76ers @ Los Angeles Lakers",
-   "commence_time": "2026-12-25T22:00:00Z",
+   "sport": "NFL",
+   "game": "Green Bay Packers @ Chicago Bears",
+   "commence_time": "2026-12-25T18:00:00Z",
    "market": "h2h",
-   "bet": "Los Angeles Lakers moneyline",
+   "bet": "Chicago Bears moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "+105"
+    "book": "DraftKings",
+    "price": "-171"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-105"
+    "price": "-190"
    },
-   "extra_profit_per_100": 9.76,
+   "extra_profit_per_100": 5.85,
    "implied_gap_pts": 2.4
   },
   {
@@ -95,24 +131,6 @@
    "implied_gap_pts": 2.3
   },
   {
-   "sport": "NBA",
-   "game": "Philadelphia 76ers @ Los Angeles Lakers",
-   "commence_time": "2026-12-25T22:00:00Z",
-   "market": "h2h",
-   "bet": "Philadelphia 76ers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-114"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-125"
-   },
-   "extra_profit_per_100": 7.72,
-   "implied_gap_pts": 2.3
-  },
-  {
    "sport": "NFL",
    "game": "Los Angeles Rams @ Seattle Seahawks",
    "commence_time": "2026-12-26T01:15:00Z",
@@ -149,40 +167,22 @@
    "implied_gap_pts": 2.2
   },
   {
-   "sport": "NBA",
-   "game": "Philadelphia 76ers @ Los Angeles Lakers",
-   "commence_time": "2026-12-25T22:00:00Z",
-   "market": "totals",
-   "bet": "Over 220.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-114"
-   },
-   "extra_profit_per_100": 7.52,
-   "implied_gap_pts": 2.1
-  },
-  {
    "sport": "NFL",
    "game": "Green Bay Packers @ Chicago Bears",
    "commence_time": "2026-12-25T18:00:00Z",
    "market": "h2h",
-   "bet": "Chicago Bears moneyline",
+   "bet": "Green Bay Packers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-173"
+    "book": "BetMGM",
+    "price": "+155"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-190"
+    "book": "BetRivers",
+    "price": "+143"
    },
-   "extra_profit_per_100": 5.17,
-   "implied_gap_pts": 2.1
+   "extra_profit_per_100": 12,
+   "implied_gap_pts": 1.9
   }
  ]
 }
