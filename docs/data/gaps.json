@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T22:18:24.000Z",
- "odds_generated_at": "2026-12-25T22:18:06.933Z",
+ "generated_at": "2026-12-25T23:57:49.450Z",
+ "odds_generated_at": "2026-12-25T23:57:31.959Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -24,6 +24,24 @@
   },
   {
    "sport": "College Football",
+   "game": "Virginia Cavaliers @ Northwestern Wildcats",
+   "commence_time": "2026-12-26T17:00:00Z",
+   "market": "h2h",
+   "bet": "Northwestern Wildcats moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-135"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-157"
+   },
+   "extra_profit_per_100": 10.38,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "College Football",
    "game": "James Madison Dukes @ Pittsburgh Panthers",
    "commence_time": "2026-12-26T19:00:00Z",
    "market": "totals",
@@ -38,24 +56,6 @@
     "price": "-115"
    },
    "extra_profit_per_100": 13.04,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NHL",
-   "game": "New Jersey Devils @ Buffalo Sabres",
-   "commence_time": "2026-12-27T00:00:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-121"
-   },
-   "extra_profit_per_100": 12.6,
    "implied_gap_pts": 3.5
   },
   {
@@ -77,60 +77,6 @@
    "implied_gap_pts": 3.3
   },
   {
-   "sport": "NHL",
-   "game": "Pittsburgh Penguins @ Carolina Hurricanes",
-   "commence_time": "2026-12-27T00:00:00Z",
-   "market": "spreads",
-   "bet": "Pittsburgh Penguins +1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+116"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+102"
-   },
-   "extra_profit_per_100": 14,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "NHL",
-   "game": "Pittsburgh Penguins @ Carolina Hurricanes",
-   "commence_time": "2026-12-27T00:00:00Z",
-   "market": "spreads",
-   "bet": "Carolina Hurricanes -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "-127"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-145"
-   },
-   "extra_profit_per_100": 9.77,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "College Football",
-   "game": "Illinois Fighting Illini @ North Carolina Tar Heels",
-   "commence_time": "2026-12-26T20:30:00Z",
-   "market": "h2h",
-   "bet": "Illinois Fighting Illini moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "+225"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+195"
-   },
-   "extra_profit_per_100": 30,
-   "implied_gap_pts": 3.1
-  },
-  {
    "sport": "College Football",
    "game": "James Madison Dukes @ Pittsburgh Panthers",
    "commence_time": "2026-12-26T19:00:00Z",
@@ -138,7 +84,7 @@
    "bet": "Pittsburgh Panthers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
+    "book": "BetMGM",
     "price": "+195"
    },
    "worst": {
@@ -149,40 +95,94 @@
    "implied_gap_pts": 3.1
   },
   {
-   "sport": "NHL",
-   "game": "Columbus Blue Jackets @ Washington Capitals",
-   "commence_time": "2026-12-27T01:00:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
+   "sport": "NFL",
+   "game": "Cincinnati Bengals @ Indianapolis Colts",
+   "commence_time": "2026-12-26T21:30:00Z",
+   "market": "h2h",
+   "bet": "Indianapolis Colts moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "+108"
+    "book": "DraftKings",
+    "price": "+335"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-105"
+    "price": "+285"
    },
-   "extra_profit_per_100": 12.76,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 50,
+   "implied_gap_pts": 3
   },
   {
-   "sport": "College Football",
-   "game": "Illinois Fighting Illini @ North Carolina Tar Heels",
-   "commence_time": "2026-12-26T20:30:00Z",
+   "sport": "NHL",
+   "game": "Winnipeg Jets @ Minnesota Wild",
+   "commence_time": "2026-12-27T00:00:00Z",
    "market": "spreads",
-   "bet": "Illinois Fighting Illini +6.5",
-   "books_compared": 3,
+   "bet": "Minnesota Wild -1.5",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "+104"
+    "book": "DraftKings",
+    "price": "+130"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-109"
+    "book": "Hard Rock Bet",
+    "price": "+115"
    },
-   "extra_profit_per_100": 12.26,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 15,
+   "implied_gap_pts": 3
+  },
+  {
+   "sport": "NHL",
+   "game": "Tampa Bay Lightning @ Florida Panthers",
+   "commence_time": "2026-12-26T23:00:00Z",
+   "market": "spreads",
+   "bet": "Florida Panthers -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+205"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Utah Mammoth @ Los Angeles Kings",
+   "commence_time": "2026-12-27T03:00:00Z",
+   "market": "spreads",
+   "bet": "Utah Mammoth -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+205"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 2.9
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Islanders @ Boston Bruins",
+   "commence_time": "2026-12-27T00:00:00Z",
+   "market": "h2h",
+   "bet": "New York Islanders moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+118"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "+105"
+   },
+   "extra_profit_per_100": 13,
+   "implied_gap_pts": 2.9
   }
  ]
 }
