@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T18:18:39.468Z",
- "odds_generated_at": "2026-12-26T18:18:19.848Z",
+ "generated_at": "2026-12-26T18:50:39.226Z",
+ "odds_generated_at": "2026-12-26T18:50:19.339Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -23,6 +23,24 @@
    "implied_gap_pts": 4.5
   },
   {
+   "sport": "NHL",
+   "game": "New York Rangers @ St Louis Blues",
+   "commence_time": "2026-12-27T22:10:00Z",
+   "market": "spreads",
+   "bet": "New York Rangers +1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "-225"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-278"
+   },
+   "extra_profit_per_100": 8.47,
+   "implied_gap_pts": 4.3
+  },
+  {
    "sport": "NFL",
    "game": "Arizona Cardinals @ New Orleans Saints",
    "commence_time": "2026-12-27T18:00:00Z",
@@ -39,42 +57,6 @@
    },
    "extra_profit_per_100": 45,
    "implied_gap_pts": 4.2
-  },
-  {
-   "sport": "NFL",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "commence_time": "2026-12-26T21:30:00Z",
-   "market": "totals",
-   "bet": "Over 53.5",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "-117"
-   },
-   "extra_profit_per_100": 14.53,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "NFL",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "commence_time": "2026-12-26T21:30:00Z",
-   "market": "totals",
-   "bet": "Under 53.5",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "-103"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 13.76,
-   "implied_gap_pts": 3.8
   },
   {
    "sport": "NHL",
@@ -131,6 +113,24 @@
    "implied_gap_pts": 3.5
   },
   {
+   "sport": "NFL",
+   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "market": "totals",
+   "bet": "Over 41.5",
+   "books_compared": 4,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
    "sport": "NHL",
    "game": "Columbus Blue Jackets @ Washington Capitals",
    "commence_time": "2026-12-27T01:00:00Z",
@@ -149,24 +149,6 @@
    "implied_gap_pts": 3.4
   },
   {
-   "sport": "NFL",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "commence_time": "2026-12-26T21:30:00Z",
-   "market": "h2h",
-   "bet": "Indianapolis Colts moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+400"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+330"
-   },
-   "extra_profit_per_100": 70,
-   "implied_gap_pts": 3.3
-  },
-  {
    "sport": "College Football",
    "game": "Illinois Fighting Illini @ North Carolina Tar Heels",
    "commence_time": "2026-12-26T20:30:00Z",
@@ -182,6 +164,24 @@
     "price": "+230"
    },
    "extra_profit_per_100": 40,
+   "implied_gap_pts": 3.3
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Rangers @ St Louis Blues",
+   "commence_time": "2026-12-27T22:10:00Z",
+   "market": "spreads",
+   "bet": "St Louis Blues -1.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetRivers",
+    "price": "+215"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "+185"
+   },
+   "extra_profit_per_100": 30,
    "implied_gap_pts": 3.3
   }
  ]
