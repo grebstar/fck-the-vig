@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T08:18:25.696Z",
- "odds_generated_at": "2026-12-26T08:18:07.374Z",
+ "generated_at": "2026-12-26T10:18:34.009Z",
+ "odds_generated_at": "2026-12-26T10:18:14.189Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -20,6 +20,24 @@
     "price": "-175"
    },
    "extra_profit_per_100": 11.83,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Football",
+   "game": "Minnesota Golden Gophers @ UCF Knights",
+   "commence_time": "2026-12-27T00:30:00Z",
+   "market": "h2h",
+   "bet": "UCF Knights moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-164"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-200"
+   },
+   "extra_profit_per_100": 10.98,
    "implied_gap_pts": 4.5
   },
   {
@@ -57,6 +75,24 @@
    },
    "extra_profit_per_100": 20,
    "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Football",
+   "game": "Minnesota Golden Gophers @ UCF Knights",
+   "commence_time": "2026-12-27T00:30:00Z",
+   "market": "h2h",
+   "bet": "Minnesota Golden Gophers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+160"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+136"
+   },
+   "extra_profit_per_100": 24,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "NFL",
@@ -147,42 +183,6 @@
    },
    "extra_profit_per_100": 7.03,
    "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NFL",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "commence_time": "2026-12-27T18:00:00Z",
-   "market": "h2h",
-   "bet": "Cleveland Browns moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+145"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+128"
-   },
-   "extra_profit_per_100": 17,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "College Football",
-   "game": "Virginia Cavaliers @ Northwestern Wildcats",
-   "commence_time": "2026-12-26T17:00:00Z",
-   "market": "h2h",
-   "bet": "Virginia Cavaliers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+140"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "+124"
-   },
-   "extra_profit_per_100": 16,
-   "implied_gap_pts": 3
   }
  ]
 }
