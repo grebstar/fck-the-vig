@@ -1,43 +1,25 @@
 {
- "generated_at": "2026-12-27T12:18:24.577Z",
- "odds_generated_at": "2026-12-27T12:18:08.609Z",
+ "generated_at": "2026-12-27T13:09:10.573Z",
+ "odds_generated_at": "2026-12-27T13:08:51.382Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NBA",
-   "game": "Atlanta Hawks @ San Antonio Spurs",
-   "commence_time": "2026-12-28T00:10:00Z",
+   "sport": "NFL",
+   "game": "Arizona Cardinals @ New Orleans Saints",
+   "commence_time": "2026-12-27T18:00:00Z",
    "market": "h2h",
-   "bet": "San Antonio Spurs moneyline",
+   "bet": "Arizona Cardinals moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-194"
+    "price": "+285"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-250"
+    "price": "+225"
    },
-   "extra_profit_per_100": 11.55,
-   "implied_gap_pts": 5.4
-  },
-  {
-   "sport": "NBA",
-   "game": "Atlanta Hawks @ San Antonio Spurs",
-   "commence_time": "2026-12-28T00:10:00Z",
-   "market": "h2h",
-   "bet": "Atlanta Hawks moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+200"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+162"
-   },
-   "extra_profit_per_100": 38,
+   "extra_profit_per_100": 60,
    "implied_gap_pts": 4.8
   },
   {
@@ -53,46 +35,10 @@
    },
    "worst": {
     "book": "BetRivers",
-    "price": "+115"
+    "price": "+117"
    },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "NHL",
-   "game": "Boston Bruins @ New Jersey Devils",
-   "commence_time": "2026-12-28T00:10:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-122"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-145"
-   },
-   "extra_profit_per_100": 13,
-   "implied_gap_pts": 4.2
-  },
-  {
-   "sport": "NFL",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "commence_time": "2026-12-27T18:00:00Z",
-   "market": "h2h",
-   "bet": "Arizona Cardinals moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "+275"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+225"
-   },
-   "extra_profit_per_100": 50,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 23,
+   "implied_gap_pts": 4.4
   },
   {
    "sport": "NFL",
@@ -114,20 +60,20 @@
   },
   {
    "sport": "NHL",
-   "game": "Boston Bruins @ New Jersey Devils",
-   "commence_time": "2026-12-28T00:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
+   "game": "Philadelphia Flyers @ Chicago Blackhawks",
+   "commence_time": "2026-12-27T20:10:00Z",
+   "market": "h2h",
+   "bet": "Philadelphia Flyers moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "+120"
+    "book": "DraftKings",
+    "price": "-135"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "+102"
+    "book": "FanDuel",
+    "price": "-160"
    },
-   "extra_profit_per_100": 18,
+   "extra_profit_per_100": 11.57,
    "implied_gap_pts": 4.1
   },
   {
@@ -150,21 +96,39 @@
   },
   {
    "sport": "NHL",
-   "game": "Dallas Stars @ Montréal Canadiens",
-   "commence_time": "2026-12-28T00:10:00Z",
-   "market": "spreads",
-   "bet": "Dallas Stars -1.5",
-   "books_compared": 4,
+   "game": "Philadelphia Flyers @ Chicago Blackhawks",
+   "commence_time": "2026-12-27T20:10:00Z",
+   "market": "h2h",
+   "bet": "Chicago Blackhawks moneyline",
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+235"
+    "price": "+132"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+200"
+    "book": "DraftKings",
+    "price": "+114"
    },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 3.5
+   "extra_profit_per_100": 18,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "NFL",
+   "game": "Cleveland Browns @ Baltimore Ravens",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "market": "h2h",
+   "bet": "Baltimore Ravens moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-150"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-175"
+   },
+   "extra_profit_per_100": 9.53,
+   "implied_gap_pts": 3.6
   },
   {
    "sport": "NFL",
@@ -183,6 +147,42 @@
    },
    "extra_profit_per_100": 13.04,
    "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NFL",
+   "game": "Carolina Panthers @ Pittsburgh Steelers",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "market": "h2h",
+   "bet": "Carolina Panthers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "-143"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-165"
+   },
+   "extra_profit_per_100": 9.32,
+   "implied_gap_pts": 3.4
+  },
+  {
+   "sport": "NBA",
+   "game": "Portland Trail Blazers @ Detroit Pistons",
+   "commence_time": "2026-12-28T00:10:00Z",
+   "market": "h2h",
+   "bet": "Detroit Pistons moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-145"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-167"
+   },
+   "extra_profit_per_100": 9.09,
+   "implied_gap_pts": 3.4
   }
  ]
 }
