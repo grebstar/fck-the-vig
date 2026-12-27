@@ -1,26 +1,134 @@
 {
- "generated_at": "2026-12-27T14:18:21.997Z",
- "odds_generated_at": "2026-12-27T14:18:05.771Z",
+ "generated_at": "2026-12-27T16:18:25.703Z",
+ "odds_generated_at": "2026-12-27T16:18:07.456Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NFL",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "commence_time": "2026-12-27T18:00:00Z",
+   "sport": "College Basketball",
+   "game": "West Florida Argonauts @ Tarleton State Texans",
+   "commence_time": "2026-12-29T01:00:00Z",
    "market": "h2h",
-   "bet": "Atlanta Falcons moneyline",
-   "books_compared": 6,
+   "bet": "Tarleton State Texans moneyline",
+   "books_compared": 3,
    "best": {
-    "book": "theScore Bet",
-    "price": "+160"
+    "book": "BetMGM",
+    "price": "-300"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "+128"
+    "price": "-400"
    },
-   "extra_profit_per_100": 32,
-   "implied_gap_pts": 5.4
+   "extra_profit_per_100": 8.33,
+   "implied_gap_pts": 5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "West Florida Argonauts @ Tarleton State Texans",
+   "commence_time": "2026-12-29T01:00:00Z",
+   "market": "h2h",
+   "bet": "West Florida Argonauts moneyline",
+   "books_compared": 3,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+300"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "+240"
+   },
+   "extra_profit_per_100": 60,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "NHL",
+   "game": "Dallas Stars @ Montréal Canadiens",
+   "commence_time": "2026-12-28T00:10:00Z",
+   "market": "spreads",
+   "bet": "Dallas Stars -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+240"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+200"
+   },
+   "extra_profit_per_100": 40,
+   "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Dallas Stars @ Montréal Canadiens",
+   "commence_time": "2026-12-28T00:10:00Z",
+   "market": "spreads",
+   "bet": "Montréal Canadiens +1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-260"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-315"
+   },
+   "extra_profit_per_100": 6.71,
+   "implied_gap_pts": 3.7
+  },
+  {
+   "sport": "NHL",
+   "game": "Dallas Stars @ Montréal Canadiens",
+   "commence_time": "2026-12-28T00:10:00Z",
+   "market": "totals",
+   "bet": "Under 5.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-122"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-141"
+   },
+   "extra_profit_per_100": 11.05,
+   "implied_gap_pts": 3.6
+  },
+  {
+   "sport": "NHL",
+   "game": "New York Rangers @ St Louis Blues",
+   "commence_time": "2026-12-27T22:10:00Z",
+   "market": "spreads",
+   "bet": "St Louis Blues -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+185"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+160"
+   },
+   "extra_profit_per_100": 25,
+   "implied_gap_pts": 3.4
+  },
+  {
+   "sport": "NFL",
+   "game": "Arizona Cardinals @ New Orleans Saints",
+   "commence_time": "2026-12-27T18:00:00Z",
+   "market": "h2h",
+   "bet": "Arizona Cardinals moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "BetMGM",
+    "price": "+290"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+245"
+   },
+   "extra_profit_per_100": 45,
+   "implied_gap_pts": 3.3
   },
   {
    "sport": "College Football",
@@ -35,154 +143,46 @@
    },
    "worst": {
     "book": "BetRivers",
-    "price": "+180"
+    "price": "+190"
    },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "NFL",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "commence_time": "2026-12-27T18:00:00Z",
-   "market": "h2h",
-   "bet": "Tampa Bay Buccaneers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "-159"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-190"
-   },
-   "extra_profit_per_100": 10.26,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Football",
-   "game": "Duke Blue Devils @ Arizona Wildcats",
-   "commence_time": "2026-12-28T22:00:00Z",
-   "market": "h2h",
-   "bet": "Arizona Wildcats moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-225"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-275"
-   },
-   "extra_profit_per_100": 8.08,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Football",
-   "game": "Army Black Knights @ Virginia Tech Hokies",
-   "commence_time": "2026-12-28T19:00:00Z",
-   "market": "h2h",
-   "bet": "Virginia Tech Hokies moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 13.27,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "NFL",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "commence_time": "2026-12-27T18:00:00Z",
-   "market": "h2h",
-   "bet": "Baltimore Ravens moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-150"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-175"
-   },
-   "extra_profit_per_100": 9.53,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "NHL",
-   "game": "Dallas Stars @ Montréal Canadiens",
-   "commence_time": "2026-12-28T00:10:00Z",
-   "market": "spreads",
-   "bet": "Dallas Stars -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+235"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+200"
-   },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 3.5
-  },
-  {
-   "sport": "NBA",
-   "game": "Portland Trail Blazers @ Detroit Pistons",
-   "commence_time": "2026-12-28T00:10:00Z",
-   "market": "h2h",
-   "bet": "Detroit Pistons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-145"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-167"
-   },
-   "extra_profit_per_100": 9.09,
-   "implied_gap_pts": 3.4
-  },
-  {
-   "sport": "NBA",
-   "game": "Atlanta Hawks @ San Antonio Spurs",
-   "commence_time": "2026-12-28T00:10:00Z",
-   "market": "h2h",
-   "bet": "San Antonio Spurs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-215"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-250"
-   },
-   "extra_profit_per_100": 6.51,
+   "extra_profit_per_100": 30,
    "implied_gap_pts": 3.2
   },
   {
-   "sport": "NFL",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "commence_time": "2026-12-27T18:00:00Z",
-   "market": "h2h",
-   "bet": "Miami Dolphins moneyline",
+   "sport": "NHL",
+   "game": "Philadelphia Flyers @ Chicago Blackhawks",
+   "commence_time": "2026-12-27T20:10:00Z",
+   "market": "spreads",
+   "bet": "Philadelphia Flyers -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+180"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+158"
+   },
+   "extra_profit_per_100": 22,
+   "implied_gap_pts": 3
+  },
+  {
+   "sport": "NHL",
+   "game": "Philadelphia Flyers @ Chicago Blackhawks",
+   "commence_time": "2026-12-27T20:10:00Z",
+   "market": "spreads",
+   "bet": "Chicago Blackhawks +1.5",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "+195"
+    "price": "-190"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "+170"
+    "book": "DraftKings",
+    "price": "-218"
    },
-   "extra_profit_per_100": 25,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 6.76,
+   "implied_gap_pts": 3
   }
  ]
 }
