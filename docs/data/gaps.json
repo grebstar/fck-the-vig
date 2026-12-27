@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T18:18:26.726Z",
- "odds_generated_at": "2026-12-27T18:18:07.659Z",
+ "generated_at": "2026-12-27T18:51:54.554Z",
+ "odds_generated_at": "2026-12-27T18:51:34.302Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -13,14 +13,32 @@
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+220"
+    "price": "+250"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "+180"
+    "price": "+195"
    },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 55,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "NHL",
+   "game": "Detroit Red Wings @ Buffalo Sabres",
+   "commence_time": "2026-12-29T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 3,
+   "best": {
+    "book": "FanDuel",
+    "price": "+108"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-112"
+   },
+   "extra_profit_per_100": 18.71,
+   "implied_gap_pts": 4.8
   },
   {
    "sport": "College Football",
@@ -31,14 +49,68 @@
    "books_compared": 6,
    "best": {
     "book": "Hard Rock Bet",
-    "price": "-225"
+    "price": "-250"
    },
    "worst": {
     "book": "FanDuel",
-    "price": "-275"
+    "price": "-315"
    },
-   "extra_profit_per_100": 8.08,
+   "extra_profit_per_100": 8.25,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "NHL",
+   "game": "Detroit Red Wings @ Buffalo Sabres",
+   "commence_time": "2026-12-29T00:10:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
+   "books_compared": 3,
+   "best": {
+    "book": "DraftKings",
+    "price": "-112"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-132"
+   },
+   "extra_profit_per_100": 13.53,
    "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "NHL",
+   "game": "San Jose Sharks @ Winnipeg Jets",
+   "commence_time": "2026-12-29T00:10:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
+   "books_compared": 4,
+   "best": {
+    "book": "DraftKings",
+    "price": "+102"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-114"
+   },
+   "extra_profit_per_100": 14.28,
+   "implied_gap_pts": 3.8
+  },
+  {
+   "sport": "NHL",
+   "game": "Nashville Predators @ Florida Panthers",
+   "commence_time": "2026-12-29T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 3,
+   "best": {
+    "book": "FanDuel",
+    "price": "+112"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-103"
+   },
+   "extra_profit_per_100": 14.91,
+   "implied_gap_pts": 3.6
   },
   {
    "sport": "College Football",
@@ -60,6 +132,24 @@
   },
   {
    "sport": "NHL",
+   "game": "San Jose Sharks @ Winnipeg Jets",
+   "commence_time": "2026-12-29T00:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-106"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "-122"
+   },
+   "extra_profit_per_100": 12.37,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "NHL",
    "game": "New York Rangers @ St Louis Blues",
    "commence_time": "2026-12-27T22:10:00Z",
    "market": "spreads",
@@ -77,42 +167,6 @@
    "implied_gap_pts": 3.4
   },
   {
-   "sport": "NBA",
-   "game": "Washington Wizards @ Cleveland Cavaliers",
-   "commence_time": "2026-12-27T23:10:00Z",
-   "market": "h2h",
-   "bet": "Washington Wizards moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+360"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "+300"
-   },
-   "extra_profit_per_100": 60,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "College Football",
-   "game": "Army Black Knights @ Virginia Tech Hokies",
-   "commence_time": "2026-12-28T19:00:00Z",
-   "market": "spreads",
-   "bet": "Army Black Knights -2.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
-  },
-  {
    "sport": "NFL",
    "game": "San Francisco 49ers @ Kansas City Chiefs",
    "commence_time": "2026-12-27T21:25:00Z",
@@ -124,65 +178,11 @@
     "price": "+138"
    },
    "worst": {
-    "book": "DraftKings",
-    "price": "+121"
+    "book": "BetMGM",
+    "price": "+120"
    },
-   "extra_profit_per_100": 17,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "College Football",
-   "game": "Army Black Knights @ Virginia Tech Hokies",
-   "commence_time": "2026-12-28T19:00:00Z",
-   "market": "h2h",
-   "bet": "Virginia Tech Hokies moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+125"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+110"
-   },
-   "extra_profit_per_100": 15,
-   "implied_gap_pts": 3.2
-  },
-  {
-   "sport": "NBA",
-   "game": "Portland Trail Blazers @ Detroit Pistons",
-   "commence_time": "2026-12-28T00:10:00Z",
-   "market": "h2h",
-   "bet": "Detroit Pistons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-124"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-140"
-   },
-   "extra_profit_per_100": 9.22,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "NFL",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "commence_time": "2026-12-27T21:25:00Z",
-   "market": "h2h",
-   "bet": "San Francisco 49ers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-143"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-162"
-   },
-   "extra_profit_per_100": 8.2,
-   "implied_gap_pts": 3
+   "extra_profit_per_100": 18,
+   "implied_gap_pts": 3.4
   }
  ]
 }
