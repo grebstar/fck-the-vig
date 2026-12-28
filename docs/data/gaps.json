@@ -1,26 +1,80 @@
 {
- "generated_at": "2026-12-28T02:18:25.946Z",
- "odds_generated_at": "2026-12-28T02:18:08.264Z",
+ "generated_at": "2026-12-28T04:18:28.572Z",
+ "odds_generated_at": "2026-12-28T04:18:09.152Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "NBA",
-   "game": "New Orleans Pelicans @ Toronto Raptors",
-   "commence_time": "2026-12-29T00:40:00Z",
-   "market": "h2h",
-   "bet": "Toronto Raptors moneyline",
-   "books_compared": 6,
+   "sport": "College Basketball",
+   "game": "West Florida Argonauts @ Tarleton State Texans",
+   "commence_time": "2026-12-29T01:00:00Z",
+   "market": "spreads",
+   "bet": "West Florida Argonauts +7.5",
+   "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-215"
+    "book": "BetMGM",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 18.32,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "West Florida Argonauts @ Tarleton State Texans",
+   "commence_time": "2026-12-29T01:00:00Z",
+   "market": "spreads",
+   "bet": "Tarleton State Texans -7.5",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 18.04,
+   "implied_gap_pts": 4.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Miss Valley St Delta Devils @ Texas Tech Red Raiders",
+   "commence_time": "2026-12-29T00:30:00Z",
+   "market": "spreads",
+   "bet": "Miss Valley St Delta Devils +36.5",
+   "books_compared": 4,
+   "best": {
+    "book": "BetMGM",
+    "price": "-102"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-265"
+    "price": "-121"
    },
-   "extra_profit_per_100": 8.77,
+   "extra_profit_per_100": 15.4,
    "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Miss Valley St Delta Devils @ Texas Tech Red Raiders",
+   "commence_time": "2026-12-29T00:30:00Z",
+   "market": "spreads",
+   "bet": "Texas Tech Red Raiders -36.5",
+   "books_compared": 4,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-118"
+   },
+   "extra_profit_per_100": 15.25,
+   "implied_gap_pts": 4.1
   },
   {
    "sport": "NHL",
@@ -39,42 +93,6 @@
    },
    "extra_profit_per_100": 14.71,
    "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "NHL",
-   "game": "Edmonton Oilers @ Washington Capitals",
-   "commence_time": "2026-12-29T00:10:00Z",
-   "market": "totals",
-   "bet": "Over 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "DraftKings",
-    "price": "+110"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
-   },
-   "extra_profit_per_100": 14.76,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "NHL",
-   "game": "Nashville Predators @ Florida Panthers",
-   "commence_time": "2026-12-29T00:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-120"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-138"
-   },
-   "extra_profit_per_100": 10.87,
-   "implied_gap_pts": 3.4
   },
   {
    "sport": "NHL",
@@ -132,21 +150,21 @@
   },
   {
    "sport": "NHL",
-   "game": "Vegas Golden Knights @ Minnesota Wild",
-   "commence_time": "2026-12-28T19:10:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 5,
+   "game": "Detroit Red Wings @ Buffalo Sabres",
+   "commence_time": "2026-12-29T00:10:00Z",
+   "market": "spreads",
+   "bet": "Buffalo Sabres -1.5",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-114"
+    "book": "DraftKings",
+    "price": "+180"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-129"
+    "book": "Hard Rock Bet",
+    "price": "+160"
    },
-   "extra_profit_per_100": 10.2,
-   "implied_gap_pts": 3.1
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 2.7
   },
   {
    "sport": "NHL",
@@ -156,33 +174,15 @@
    "bet": "Carolina Hurricanes -1.5",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "+130"
+    "book": "BetRivers",
+    "price": "+128"
    },
    "worst": {
     "book": "Hard Rock Bet",
     "price": "+115"
    },
-   "extra_profit_per_100": 15,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "College Football",
-   "game": "Army Black Knights @ Virginia Tech Hokies",
-   "commence_time": "2026-12-28T19:00:00Z",
-   "market": "totals",
-   "bet": "Under 43.5",
-   "books_compared": 3,
-   "best": {
-    "book": "DraftKings",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 11.08,
-   "implied_gap_pts": 3
+   "extra_profit_per_100": 13,
+   "implied_gap_pts": 2.7
   }
  ]
 }
