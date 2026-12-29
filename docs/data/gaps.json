@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T02:41:10.402Z",
- "odds_generated_at": "2026-12-29T02:40:53.182Z",
+ "generated_at": "2026-12-29T02:56:42.671Z",
+ "odds_generated_at": "2026-12-29T02:56:23.372Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -39,24 +39,6 @@
    },
    "extra_profit_per_100": 38,
    "implied_gap_pts": 5.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Illinois St Redbirds @ Evansville Purple Aces",
-   "commence_time": "2026-12-30T01:00:00Z",
-   "market": "spreads",
-   "bet": "Illinois St Redbirds -6.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 18.03,
-   "implied_gap_pts": 5
   },
   {
    "sport": "NHL",
@@ -149,24 +131,6 @@
    "implied_gap_pts": 4.5
   },
   {
-   "sport": "College Basketball",
-   "game": "Illinois St Redbirds @ Evansville Purple Aces",
-   "commence_time": "2026-12-30T01:00:00Z",
-   "market": "spreads",
-   "bet": "Evansville Purple Aces +6.5",
-   "books_compared": 4,
-   "best": {
-    "book": "BetRivers",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
    "sport": "NHL",
    "game": "Philadelphia Flyers @ Seattle Kraken",
    "commence_time": "2026-12-30T02:50:00Z",
@@ -183,6 +147,42 @@
    },
    "extra_profit_per_100": 16.67,
    "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Air Force Falcons @ Utah Utes",
+   "commence_time": "2026-12-30T03:00:00Z",
+   "market": "spreads",
+   "bet": "Utah Utes -11.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-110"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-132"
+   },
+   "extra_profit_per_100": 15.15,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Quinnipiac Bobcats @ Rider Broncs",
+   "commence_time": "2026-12-30T00:00:00Z",
+   "market": "h2h",
+   "bet": "Quinnipiac Bobcats moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "FanDuel",
+    "price": "-205"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-250"
+   },
+   "extra_profit_per_100": 8.78,
+   "implied_gap_pts": 4.2
   }
  ]
 }
