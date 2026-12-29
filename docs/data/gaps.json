@@ -1,94 +1,112 @@
 {
- "generated_at": "2026-12-29T12:27:31.855Z",
- "odds_generated_at": "2026-12-29T12:27:14.580Z",
+ "generated_at": "2026-12-29T14:18:43.252Z",
+ "odds_generated_at": "2026-12-29T14:18:22.796Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Yale Bulldogs @ San Francisco Dons",
-   "commence_time": "2026-12-30T03:00:00Z",
-   "market": "h2h",
-   "bet": "San Francisco Dons moneyline",
+   "game": "Columbia Lions @ Albany Great Danes",
+   "commence_time": "2026-12-29T23:30:00Z",
+   "market": "spreads",
+   "bet": "Albany Great Danes +7.5",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-230"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-300"
-   },
-   "extra_profit_per_100": 10.15,
-   "implied_gap_pts": 5.3
-  },
-  {
-   "sport": "NHL",
-   "game": "Philadelphia Flyers @ Seattle Kraken",
-   "commence_time": "2026-12-30T02:50:00Z",
-   "market": "totals",
-   "bet": "Under 6.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 18.03,
-   "implied_gap_pts": 5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Valparaiso Beacons @ Bradley Braves",
-   "commence_time": "2026-12-30T02:00:00Z",
-   "market": "h2h",
-   "bet": "Valparaiso Beacons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-210"
+    "price": "-105"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-265"
+    "price": "-132"
    },
-   "extra_profit_per_100": 9.88,
+   "extra_profit_per_100": 19.48,
+   "implied_gap_pts": 5.7
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Columbia Lions @ Albany Great Danes",
+   "commence_time": "2026-12-29T23:30:00Z",
+   "market": "spreads",
+   "bet": "Columbia Lions -7.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+106"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 19.04,
    "implied_gap_pts": 4.9
   },
   {
    "sport": "College Basketball",
    "game": "Harvard Crimson @ Bryant Bulldogs",
    "commence_time": "2026-12-29T19:00:00Z",
-   "market": "h2h",
-   "bet": "Bryant Bulldogs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+115"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
-   },
-   "extra_profit_per_100": 19.76,
-   "implied_gap_pts": 4.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "UTSA Roadrunners @ Minnesota Golden Gophers",
-   "commence_time": "2026-12-30T01:00:00Z",
    "market": "spreads",
-   "bet": "Minnesota Golden Gophers -21.5",
+   "bet": "Bryant Bulldogs +1.5",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
     "price": "+100"
    },
    "worst": {
+    "book": "DraftKings",
+    "price": "-121"
+   },
+   "extra_profit_per_100": 17.36,
+   "implied_gap_pts": 4.8
+  },
+  {
+   "sport": "College Football",
+   "game": "Louisville Cardinals @ Auburn Tigers",
+   "commence_time": "2026-12-30T16:30:00Z",
+   "market": "h2h",
+   "bet": "Louisville Cardinals moneyline",
+   "books_compared": 6,
+   "best": {
     "book": "FanDuel",
+    "price": "+390"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+300"
+   },
+   "extra_profit_per_100": 90,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "NHL",
+   "game": "San Jose Sharks @ Calgary Flames",
+   "commence_time": "2026-12-30T01:10:00Z",
+   "market": "spreads",
+   "bet": "Calgary Flames -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+215"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+175"
+   },
+   "extra_profit_per_100": 40,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Harvard Crimson @ Bryant Bulldogs",
+   "commence_time": "2026-12-29T19:00:00Z",
+   "market": "spreads",
+   "bet": "Harvard Crimson -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "theScore Bet",
     "price": "-120"
    },
    "extra_profit_per_100": 16.67,
@@ -100,7 +118,7 @@
    "commence_time": "2026-12-30T02:50:00Z",
    "market": "totals",
    "bet": "Over 6.5",
-   "books_compared": 5,
+   "books_compared": 6,
    "best": {
     "book": "DraftKings",
     "price": "+100"
@@ -113,76 +131,58 @@
    "implied_gap_pts": 4.5
   },
   {
-   "sport": "College Basketball",
-   "game": "Columbia Lions @ Albany Great Danes",
-   "commence_time": "2026-12-29T23:30:00Z",
-   "market": "spreads",
-   "bet": "Albany Great Danes +7.5",
+   "sport": "NHL",
+   "game": "Philadelphia Flyers @ Seattle Kraken",
+   "commence_time": "2026-12-30T02:50:00Z",
+   "market": "totals",
+   "bet": "Under 6.5",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-110"
+    "book": "Hard Rock Bet",
+    "price": "+100"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-132"
+    "book": "FanDuel",
+    "price": "-120"
    },
-   "extra_profit_per_100": 15.15,
+   "extra_profit_per_100": 16.67,
    "implied_gap_pts": 4.5
   },
   {
    "sport": "College Basketball",
-   "game": "Harvard Crimson @ Bryant Bulldogs",
-   "commence_time": "2026-12-29T19:00:00Z",
-   "market": "spreads",
-   "bet": "Bryant Bulldogs +1.5",
-   "books_compared": 5,
+   "game": "Yale Bulldogs @ San Francisco Dons",
+   "commence_time": "2026-12-30T03:00:00Z",
+   "market": "h2h",
+   "bet": "San Francisco Dons moneyline",
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "+100"
+    "price": "-240"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-300"
+   },
+   "extra_profit_per_100": 8.34,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Siena Saints @ Fairfield Stags",
+   "commence_time": "2026-12-30T00:00:00Z",
+   "market": "h2h",
+   "bet": "Siena Saints moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-150"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-118"
+    "price": "-180"
    },
-   "extra_profit_per_100": 15.25,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Maine Black Bears @ Brown Bears",
-   "commence_time": "2026-12-29T23:00:00Z",
-   "market": "spreads",
-   "bet": "Brown Bears -9.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 14.71,
-   "implied_gap_pts": 4.1
-  },
-  {
-   "sport": "College Basketball",
-   "game": "UTSA Roadrunners @ Minnesota Golden Gophers",
-   "commence_time": "2026-12-30T01:00:00Z",
-   "market": "spreads",
-   "bet": "UTSA Roadrunners +21.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 14.71,
-   "implied_gap_pts": 4.1
+   "extra_profit_per_100": 11.11,
+   "implied_gap_pts": 4.3
   }
  ]
 }
