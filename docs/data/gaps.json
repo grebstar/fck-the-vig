@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T12:18:29.339Z",
- "odds_generated_at": "2026-12-29T12:18:09.657Z",
+ "generated_at": "2026-12-29T12:27:31.855Z",
+ "odds_generated_at": "2026-12-29T12:27:14.580Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -77,24 +77,6 @@
    "implied_gap_pts": 4.7
   },
   {
-   "sport": "NHL",
-   "game": "Carolina Hurricanes @ Pittsburgh Penguins",
-   "commence_time": "2026-12-30T00:10:00Z",
-   "market": "spreads",
-   "bet": "Carolina Hurricanes -1.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetMGM",
-    "price": "+115"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-105"
-   },
-   "extra_profit_per_100": 19.76,
-   "implied_gap_pts": 4.7
-  },
-  {
    "sport": "College Basketball",
    "game": "UTSA Roadrunners @ Minnesota Golden Gophers",
    "commence_time": "2026-12-30T01:00:00Z",
@@ -149,24 +131,6 @@
    "implied_gap_pts": 4.5
   },
   {
-   "sport": "NHL",
-   "game": "Carolina Hurricanes @ Pittsburgh Penguins",
-   "commence_time": "2026-12-30T00:10:00Z",
-   "market": "h2h",
-   "bet": "Pittsburgh Penguins moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+205"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+170"
-   },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 4.3
-  },
-  {
    "sport": "College Basketball",
    "game": "Harvard Crimson @ Bryant Bulldogs",
    "commence_time": "2026-12-29T19:00:00Z",
@@ -182,6 +146,42 @@
     "price": "-118"
    },
    "extra_profit_per_100": 15.25,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Maine Black Bears @ Brown Bears",
+   "commence_time": "2026-12-29T23:00:00Z",
+   "market": "spreads",
+   "bet": "Brown Bears -9.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 14.71,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Basketball",
+   "game": "UTSA Roadrunners @ Minnesota Golden Gophers",
+   "commence_time": "2026-12-30T01:00:00Z",
+   "market": "spreads",
+   "bet": "UTSA Roadrunners +21.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-102"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 14.71,
    "implied_gap_pts": 4.1
   }
  ]
