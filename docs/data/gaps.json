@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T10:18:26.816Z",
- "odds_generated_at": "2026-12-30T10:18:07.933Z",
+ "generated_at": "2026-12-30T11:50:25.175Z",
+ "odds_generated_at": "2026-12-30T11:50:07.755Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -24,6 +24,24 @@
   },
   {
    "sport": "College Basketball",
+   "game": "Xavier Musketeers @ Georgetown Hoyas",
+   "commence_time": "2026-12-31T01:00:00Z",
+   "market": "spreads",
+   "bet": "Xavier Musketeers -1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "BetMGM",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-129"
+   },
+   "extra_profit_per_100": 17.72,
+   "implied_gap_pts": 5.1
+  },
+  {
+   "sport": "College Basketball",
    "game": "California Golden Bears @ North Carolina Tar Heels",
    "commence_time": "2026-12-30T21:00:00Z",
    "market": "h2h",
@@ -39,6 +57,24 @@
    },
    "extra_profit_per_100": 44,
    "implied_gap_pts": 5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Xavier Musketeers @ Georgetown Hoyas",
+   "commence_time": "2026-12-31T01:00:00Z",
+   "market": "spreads",
+   "bet": "Georgetown Hoyas +1.5",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+105"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 18.04,
+   "implied_gap_pts": 4.7
   },
   {
    "sport": "College Basketball",
@@ -64,9 +100,9 @@
    "commence_time": "2026-12-31T02:40:00Z",
    "market": "spreads",
    "bet": "Seattle Kraken -1.5",
-   "books_compared": 4,
+   "books_compared": 3,
    "best": {
-    "book": "DraftKings",
+    "book": "FanDuel",
     "price": "+220"
    },
    "worst": {
@@ -75,6 +111,60 @@
    },
    "extra_profit_per_100": 40,
    "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Xavier Musketeers @ Georgetown Hoyas",
+   "commence_time": "2026-12-31T01:00:00Z",
+   "market": "h2h",
+   "bet": "Xavier Musketeers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-123"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-148"
+   },
+   "extra_profit_per_100": 13.73,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Milwaukee Panthers @ Detroit Mercy Titans",
+   "commence_time": "2026-12-31T00:00:00Z",
+   "market": "h2h",
+   "bet": "Milwaukee Panthers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-155"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-188"
+   },
+   "extra_profit_per_100": 11.33,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "VCU Rams @ St. Bonaventure Bonnies",
+   "commence_time": "2026-12-31T01:00:00Z",
+   "market": "spreads",
+   "bet": "St. Bonaventure Bonnies +6.5",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-114"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-136"
+   },
+   "extra_profit_per_100": 14.19,
+   "implied_gap_pts": 4.4
   },
   {
    "sport": "College Basketball",
@@ -93,96 +183,6 @@
    },
    "extra_profit_per_100": 11.85,
    "implied_gap_pts": 4.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Lafayette Leopards @ Navy Midshipmen",
-   "commence_time": "2026-12-30T21:00:00Z",
-   "market": "h2h",
-   "bet": "Navy Midshipmen moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-112"
-   },
-   "extra_profit_per_100": 15.71,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "American Eagles @ Lehigh Mountain Hawks",
-   "commence_time": "2026-12-30T21:30:00Z",
-   "market": "spreads",
-   "bet": "American Eagles -2.5",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "-104"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 14.18,
-   "implied_gap_pts": 4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Richmond Spiders @ George Mason Patriots",
-   "commence_time": "2026-12-31T00:00:00Z",
-   "market": "h2h",
-   "bet": "Richmond Spiders moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "BetRivers",
-    "price": "+360"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+290"
-   },
-   "extra_profit_per_100": 70,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Stanford Cardinal @ Notre Dame Fighting Irish",
-   "commence_time": "2026-12-30T19:00:00Z",
-   "market": "h2h",
-   "bet": "Notre Dame Fighting Irish moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-220"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-265"
-   },
-   "extra_profit_per_100": 7.71,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "VCU Rams @ St. Bonaventure Bonnies",
-   "commence_time": "2026-12-31T01:00:00Z",
-   "market": "h2h",
-   "bet": "VCU Rams moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "-265"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-325"
-   },
-   "extra_profit_per_100": 6.97,
-   "implied_gap_pts": 3.9
   }
  ]
 }
