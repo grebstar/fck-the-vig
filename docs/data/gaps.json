@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T08:18:22.979Z",
- "odds_generated_at": "2026-12-30T08:18:06.793Z",
+ "generated_at": "2026-12-30T10:18:26.816Z",
+ "odds_generated_at": "2026-12-30T10:18:07.933Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -41,6 +41,24 @@
    "implied_gap_pts": 5
   },
   {
+   "sport": "College Basketball",
+   "game": "Lafayette Leopards @ Navy Midshipmen",
+   "commence_time": "2026-12-30T21:00:00Z",
+   "market": "h2h",
+   "bet": "Lafayette Leopards moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-108"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 15.67,
+   "implied_gap_pts": 4.6
+  },
+  {
    "sport": "NHL",
    "game": "Seattle Kraken @ Vancouver Canucks",
    "commence_time": "2026-12-31T02:40:00Z",
@@ -60,6 +78,24 @@
   },
   {
    "sport": "College Basketball",
+   "game": "American Eagles @ Lehigh Mountain Hawks",
+   "commence_time": "2026-12-30T21:30:00Z",
+   "market": "h2h",
+   "bet": "American Eagles moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-138"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-165"
+   },
+   "extra_profit_per_100": 11.85,
+   "implied_gap_pts": 4.3
+  },
+  {
+   "sport": "College Basketball",
    "game": "Lafayette Leopards @ Navy Midshipmen",
    "commence_time": "2026-12-30T21:00:00Z",
    "market": "h2h",
@@ -74,6 +110,24 @@
     "price": "-112"
    },
    "extra_profit_per_100": 15.71,
+   "implied_gap_pts": 4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "American Eagles @ Lehigh Mountain Hawks",
+   "commence_time": "2026-12-30T21:30:00Z",
+   "market": "spreads",
+   "bet": "American Eagles -2.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "-104"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-122"
+   },
+   "extra_profit_per_100": 14.18,
    "implied_gap_pts": 4
   },
   {
@@ -129,60 +183,6 @@
    },
    "extra_profit_per_100": 6.97,
    "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "American Eagles @ Lehigh Mountain Hawks",
-   "commence_time": "2026-12-30T21:30:00Z",
-   "market": "h2h",
-   "bet": "Lehigh Mountain Hawks moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "FanDuel",
-    "price": "+128"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+110"
-   },
-   "extra_profit_per_100": 18,
-   "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Seton Hall Pirates @ DePaul Blue Demons",
-   "commence_time": "2026-12-30T21:00:00Z",
-   "market": "h2h",
-   "bet": "DePaul Blue Demons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-194"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-230"
-   },
-   "extra_profit_per_100": 8.07,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Lafayette Leopards @ Navy Midshipmen",
-   "commence_time": "2026-12-30T21:00:00Z",
-   "market": "h2h",
-   "bet": "Lafayette Leopards moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-108"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-125"
-   },
-   "extra_profit_per_100": 12.59,
-   "implied_gap_pts": 3.6
   }
  ]
 }
