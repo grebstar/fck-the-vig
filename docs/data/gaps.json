@@ -1,80 +1,44 @@
 {
- "generated_at": "2026-12-31T20:18:26.111Z",
- "odds_generated_at": "2026-12-31T20:18:07.734Z",
+ "generated_at": "2026-12-31T22:18:20.690Z",
+ "odds_generated_at": "2026-12-31T22:18:02.641Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
-   "sport": "College Football",
-   "game": "USC Trojans @ Ole Miss Rebels",
-   "commence_time": "2026-12-31T20:45:00Z",
+   "sport": "College Basketball",
+   "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+   "commence_time": "2027-01-01T19:00:00Z",
    "market": "h2h",
-   "bet": "Ole Miss Rebels moneyline",
-   "books_compared": 6,
+   "bet": "Sacred Heart Pioneers moneyline",
+   "books_compared": 3,
    "best": {
-    "book": "FanDuel",
-    "price": "-285"
+    "book": "DraftKings",
+    "price": "-189"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-400"
+    "price": "-235"
    },
-   "extra_profit_per_100": 10.09,
-   "implied_gap_pts": 6
-  },
-  {
-   "sport": "College Football",
-   "game": "USC Trojans @ Ole Miss Rebels",
-   "commence_time": "2026-12-31T20:45:00Z",
-   "market": "h2h",
-   "bet": "USC Trojans moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+300"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "+230"
-   },
-   "extra_profit_per_100": 70,
-   "implied_gap_pts": 5.3
-  },
-  {
-   "sport": "College Football",
-   "game": "Baylor Bears @ Missouri Tigers",
-   "commence_time": "2027-01-01T00:30:00Z",
-   "market": "h2h",
-   "bet": "Missouri Tigers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-165"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-200"
-   },
-   "extra_profit_per_100": 10.61,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 10.36,
+   "implied_gap_pts": 4.8
   },
   {
    "sport": "College Basketball",
-   "game": "CSU Bakersfield Roadrunners @ Utah Valley Wolverines",
-   "commence_time": "2026-12-31T21:00:00Z",
+   "game": "Merrimack Warriors @ Manhattan Jaspers",
+   "commence_time": "2027-01-01T19:00:00Z",
    "market": "h2h",
-   "bet": "Utah Valley Wolverines moneyline",
-   "books_compared": 6,
+   "bet": "Merrimack Warriors moneyline",
+   "books_compared": 3,
    "best": {
-    "book": "theScore Bet",
-    "price": "-240"
+    "book": "FanDuel",
+    "price": "-160"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-300"
+    "book": "BetRivers",
+    "price": "-195"
    },
-   "extra_profit_per_100": 8.34,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 11.22,
+   "implied_gap_pts": 4.6
   },
   {
    "sport": "NHL",
@@ -113,6 +77,24 @@
    "implied_gap_pts": 4.2
   },
   {
+   "sport": "College Basketball",
+   "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+   "commence_time": "2027-01-01T19:00:00Z",
+   "market": "h2h",
+   "bet": "Niagara Purple Eagles moneyline",
+   "books_compared": 3,
+   "best": {
+    "book": "BetRivers",
+    "price": "+185"
+   },
+   "worst": {
+    "book": "DraftKings",
+    "price": "+155"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 4.1
+  },
+  {
    "sport": "NHL",
    "game": "Minnesota Wild @ Pittsburgh Penguins",
    "commence_time": "2027-01-01T23:10:00Z",
@@ -128,6 +110,24 @@
     "price": "+112"
    },
    "extra_profit_per_100": 20,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Football",
+   "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
+   "commence_time": "2027-01-01T17:00:00Z",
+   "market": "spreads",
+   "bet": "Iowa Hawkeyes +10.5",
+   "books_compared": 5,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "-110"
+   },
+   "worst": {
+    "book": "theScore Bet",
+    "price": "-130"
+   },
+   "extra_profit_per_100": 13.99,
    "implied_gap_pts": 4.1
   },
   {
@@ -168,21 +168,21 @@
   },
   {
    "sport": "College Football",
-   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
-   "commence_time": "2027-01-02T01:00:00Z",
-   "market": "h2h",
-   "bet": "Texas Longhorns moneyline",
-   "books_compared": 6,
+   "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
+   "commence_time": "2027-01-01T17:00:00Z",
+   "market": "spreads",
+   "bet": "Notre Dame Fighting Irish -10.5",
+   "books_compared": 5,
    "best": {
-    "book": "FanDuel",
-    "price": "-170"
+    "book": "theScore Bet",
+    "price": "+105"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-200"
+    "price": "-112"
    },
-   "extra_profit_per_100": 8.82,
-   "implied_gap_pts": 3.7
+   "extra_profit_per_100": 15.71,
+   "implied_gap_pts": 4
   }
  ]
 }
