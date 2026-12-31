@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T18:18:22.707Z",
- "odds_generated_at": "2026-12-31T18:18:03.157Z",
+ "generated_at": "2026-12-31T20:18:26.111Z",
+ "odds_generated_at": "2026-12-31T20:18:07.734Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -12,33 +12,51 @@
    "bet": "Ole Miss Rebels moneyline",
    "books_compared": 6,
    "best": {
-    "book": "DraftKings",
-    "price": "-270"
+    "book": "FanDuel",
+    "price": "-285"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-360"
+    "price": "-400"
    },
-   "extra_profit_per_100": 9.26,
+   "extra_profit_per_100": 10.09,
+   "implied_gap_pts": 6
+  },
+  {
+   "sport": "College Football",
+   "game": "USC Trojans @ Ole Miss Rebels",
+   "commence_time": "2026-12-31T20:45:00Z",
+   "market": "h2h",
+   "bet": "USC Trojans moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+300"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+230"
+   },
+   "extra_profit_per_100": 70,
    "implied_gap_pts": 5.3
   },
   {
-   "sport": "NBA",
-   "game": "Brooklyn Nets @ Sacramento Kings",
-   "commence_time": "2026-12-31T23:10:00Z",
+   "sport": "College Football",
+   "game": "Baylor Bears @ Missouri Tigers",
+   "commence_time": "2027-01-01T00:30:00Z",
    "market": "h2h",
-   "bet": "Brooklyn Nets moneyline",
+   "bet": "Missouri Tigers moneyline",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-175"
+    "price": "-165"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-215"
+    "price": "-200"
    },
-   "extra_profit_per_100": 10.63,
-   "implied_gap_pts": 4.6
+   "extra_profit_per_100": 10.61,
+   "implied_gap_pts": 4.4
   },
   {
    "sport": "College Basketball",
@@ -59,40 +77,58 @@
    "implied_gap_pts": 4.4
   },
   {
-   "sport": "College Basketball",
-   "game": "Florida Gulf Coast Eagles @ Central Arkansas Bears",
-   "commence_time": "2026-12-31T19:00:00Z",
-   "market": "h2h",
-   "bet": "Central Arkansas Bears moneyline",
+   "sport": "NHL",
+   "game": "Minnesota Wild @ Pittsburgh Penguins",
+   "commence_time": "2027-01-01T23:10:00Z",
+   "market": "spreads",
+   "bet": "Pittsburgh Penguins +1.5",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-300"
+    "price": "-138"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-385"
+    "price": "-165"
    },
-   "extra_profit_per_100": 7.36,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 11.85,
+   "implied_gap_pts": 4.3
   },
   {
-   "sport": "College Basketball",
-   "game": "Portland St Vikings @ Montana St Bobcats",
-   "commence_time": "2026-12-31T21:00:00Z",
+   "sport": "NHL",
+   "game": "Minnesota Wild @ Pittsburgh Penguins",
+   "commence_time": "2027-01-01T23:10:00Z",
    "market": "h2h",
-   "bet": "Montana St Bobcats moneyline",
+   "bet": "Minnesota Wild moneyline",
    "books_compared": 6,
    "best": {
-    "book": "theScore Bet",
-    "price": "-300"
+    "book": "BetRivers",
+    "price": "-186"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-385"
+    "book": "FanDuel",
+    "price": "-225"
    },
-   "extra_profit_per_100": 7.36,
-   "implied_gap_pts": 4.4
+   "extra_profit_per_100": 9.32,
+   "implied_gap_pts": 4.2
+  },
+  {
+   "sport": "NHL",
+   "game": "Minnesota Wild @ Pittsburgh Penguins",
+   "commence_time": "2027-01-01T23:10:00Z",
+   "market": "spreads",
+   "bet": "Minnesota Wild -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "BetRivers",
+    "price": "+132"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+112"
+   },
+   "extra_profit_per_100": 20,
+   "implied_gap_pts": 4.1
   },
   {
    "sport": "College Basketball",
@@ -132,57 +168,21 @@
   },
   {
    "sport": "College Football",
-   "game": "USC Trojans @ Ole Miss Rebels",
-   "commence_time": "2026-12-31T20:45:00Z",
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "commence_time": "2027-01-02T01:00:00Z",
    "market": "h2h",
-   "bet": "USC Trojans moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+265"
-   },
-   "worst": {
-    "book": "DraftKings",
-    "price": "+220"
-   },
-   "extra_profit_per_100": 45,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "North Carolina A&T Aggies @ Elon Phoenix",
-   "commence_time": "2026-12-31T19:00:00Z",
-   "market": "h2h",
-   "bet": "North Carolina A&T Aggies moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+240"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "+200"
-   },
-   "extra_profit_per_100": 40,
-   "implied_gap_pts": 3.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Southern Utah Thunderbirds @ Eastern Washington Eagles",
-   "commence_time": "2026-12-31T22:00:00Z",
-   "market": "h2h",
-   "bet": "Eastern Washington Eagles moneyline",
+   "bet": "Texas Longhorns moneyline",
    "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "-220"
+    "price": "-170"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-265"
+    "price": "-200"
    },
-   "extra_profit_per_100": 7.71,
-   "implied_gap_pts": 3.9
+   "extra_profit_per_100": 8.82,
+   "implied_gap_pts": 3.7
   }
  ]
 }
