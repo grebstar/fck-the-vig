@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T08:18:23.102Z",
- "odds_generated_at": "2027-01-01T08:18:04.653Z",
+ "generated_at": "2027-01-01T10:18:19.280Z",
+ "odds_generated_at": "2027-01-01T10:18:01.556Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -17,10 +17,10 @@
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-265"
+    "price": "-275"
    },
-   "extra_profit_per_100": 8.77,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 10.15,
+   "implied_gap_pts": 5.1
   },
   {
    "sport": "NHL",
@@ -31,14 +31,50 @@
    "books_compared": 3,
    "best": {
     "book": "BetRivers",
-    "price": "+215"
+    "price": "+220"
    },
    "worst": {
     "book": "Hard Rock Bet",
     "price": "+180"
    },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 4
+   "extra_profit_per_100": 40,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "NFL",
+   "game": "Washington Commanders @ Jacksonville Jaguars",
+   "commence_time": "2027-01-02T21:31:00Z",
+   "market": "totals",
+   "bet": "Over 43.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-124"
+   },
+   "extra_profit_per_100": 14.59,
+   "implied_gap_pts": 4.1
+  },
+  {
+   "sport": "College Football",
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "commence_time": "2027-01-02T20:30:00Z",
+   "market": "h2h",
+   "bet": "Louisiana Tech Bulldogs moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+360"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "+290"
+   },
+   "extra_profit_per_100": 70,
+   "implied_gap_pts": 3.9
   },
   {
    "sport": "NHL",
@@ -75,6 +111,24 @@
    },
    "extra_profit_per_100": 14.53,
    "implied_gap_pts": 3.9
+  },
+  {
+   "sport": "NHL",
+   "game": "Philadelphia Flyers @ San Jose Sharks",
+   "commence_time": "2027-01-01T21:10:00Z",
+   "market": "totals",
+   "bet": "Over 6.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
+    "price": "+110"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-106"
+   },
+   "extra_profit_per_100": 15.66,
+   "implied_gap_pts": 3.8
   },
   {
    "sport": "College Basketball",
@@ -114,75 +168,21 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Merrimack Warriors @ Manhattan Jaspers",
+   "game": "Gardner-Webb Bulldogs @ Winthrop Eagles",
    "commence_time": "2027-01-01T19:00:00Z",
    "market": "h2h",
-   "bet": "Merrimack Warriors moneyline",
+   "bet": "Gardner-Webb Bulldogs moneyline",
    "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-166"
-   },
-   "worst": {
     "book": "BetRivers",
-    "price": "-195"
-   },
-   "extra_profit_per_100": 8.96,
-   "implied_gap_pts": 3.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Presbyterian Blue Hose @ Radford Highlanders",
-   "commence_time": "2027-01-01T21:00:00Z",
-   "market": "spreads",
-   "bet": "Presbyterian Blue Hose +1.5",
-   "books_compared": 5,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "-105"
+    "price": "+210"
    },
    "worst": {
     "book": "theScore Bet",
-    "price": "-120"
+    "price": "+180"
    },
-   "extra_profit_per_100": 11.91,
-   "implied_gap_pts": 3.3
-  },
-  {
-   "sport": "NBA",
-   "game": "Orlando Magic @ Detroit Pistons",
-   "commence_time": "2027-01-02T00:40:00Z",
-   "market": "h2h",
-   "bet": "Detroit Pistons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-225"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-260"
-   },
-   "extra_profit_per_100": 5.98,
-   "implied_gap_pts": 3
-  },
-  {
-   "sport": "NBA",
-   "game": "Orlando Magic @ Detroit Pistons",
-   "commence_time": "2027-01-02T00:40:00Z",
-   "market": "spreads",
-   "bet": "Orlando Magic +6.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-118"
-   },
-   "extra_profit_per_100": 10.49,
-   "implied_gap_pts": 2.9
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 3.5
   }
  ]
 }
