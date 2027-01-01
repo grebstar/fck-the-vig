@@ -1,44 +1,80 @@
 {
- "generated_at": "2027-01-01T22:18:23.007Z",
- "odds_generated_at": "2027-01-01T22:18:02.923Z",
+ "generated_at": "2027-01-01T23:33:17.097Z",
+ "odds_generated_at": "2027-01-01T23:32:53.917Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Arizona Wildcats @ Iowa State Cyclones",
-   "commence_time": "2027-01-02T17:00:00Z",
+   "game": "South Alabama Jaguars @ Appalachian St Mountaineers",
+   "commence_time": "2027-01-02T18:00:00Z",
    "market": "h2h",
-   "bet": "Arizona Wildcats moneyline",
-   "books_compared": 6,
+   "bet": "Appalachian St Mountaineers moneyline",
+   "books_compared": 5,
    "best": {
-    "book": "BetMGM",
-    "price": "+145"
+    "book": "FanDuel",
+    "price": "-215"
    },
    "worst": {
-    "book": "Hard Rock Bet",
-    "price": "+115"
+    "book": "BetRivers",
+    "price": "-286"
    },
-   "extra_profit_per_100": 30,
+   "extra_profit_per_100": 11.54,
+   "implied_gap_pts": 5.8
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Chattanooga Mocs @ The Citadel Bulldogs",
+   "commence_time": "2027-01-02T18:00:00Z",
+   "market": "h2h",
+   "bet": "Chattanooga Mocs moneyline",
+   "books_compared": 4,
+   "best": {
+    "book": "FanDuel",
+    "price": "-265"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-360"
+   },
+   "extra_profit_per_100": 9.96,
    "implied_gap_pts": 5.7
   },
   {
    "sport": "College Basketball",
-   "game": "Alabama Crimson Tide @ Mississippi St Bulldogs",
-   "commence_time": "2027-01-02T23:00:00Z",
+   "game": "Santa Clara Broncos @ Pacific Tigers",
+   "commence_time": "2027-01-03T00:00:00Z",
    "market": "h2h",
-   "bet": "Alabama Crimson Tide moneyline",
-   "books_compared": 6,
+   "bet": "Pacific Tigers moneyline",
+   "books_compared": 3,
    "best": {
-    "book": "FanDuel",
-    "price": "-104"
+    "book": "BetMGM",
+    "price": "+230"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-127"
+    "book": "DraftKings",
+    "price": "+181"
    },
-   "extra_profit_per_100": 17.41,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 49,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Santa Clara Broncos @ Pacific Tigers",
+   "commence_time": "2027-01-03T00:00:00Z",
+   "market": "h2h",
+   "bet": "Santa Clara Broncos moneyline",
+   "books_compared": 3,
+   "best": {
+    "book": "DraftKings",
+    "price": "-221"
+   },
+   "worst": {
+    "book": "BetMGM",
+    "price": "-285"
+   },
+   "extra_profit_per_100": 10.16,
+   "implied_gap_pts": 5.2
   },
   {
    "sport": "College Basketball",
@@ -59,58 +95,22 @@
    "implied_gap_pts": 4.9
   },
   {
-   "sport": "College Basketball",
-   "game": "Arizona Wildcats @ Iowa State Cyclones",
-   "commence_time": "2027-01-02T17:00:00Z",
-   "market": "h2h",
-   "bet": "Iowa State Cyclones moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "-143"
-   },
-   "worst": {
-    "book": "BetMGM",
-    "price": "-175"
-   },
-   "extra_profit_per_100": 12.79,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Alabama Crimson Tide @ Mississippi St Bulldogs",
-   "commence_time": "2027-01-02T23:00:00Z",
-   "market": "h2h",
-   "bet": "Mississippi St Bulldogs moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-115"
-   },
-   "extra_profit_per_100": 18.04,
-   "implied_gap_pts": 4.7
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Auburn Tigers @ Texas A&M Aggies",
-   "commence_time": "2027-01-03T01:30:00Z",
-   "market": "h2h",
-   "bet": "Texas A&M Aggies moneyline",
+   "sport": "NHL",
+   "game": "Chicago Blackhawks @ Dallas Stars",
+   "commence_time": "2027-01-03T01:10:00Z",
+   "market": "spreads",
+   "bet": "Chicago Blackhawks +1.5",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-175"
+    "price": "+110"
    },
    "worst": {
-    "book": "BetRivers",
-    "price": "-215"
+    "book": "BetMGM",
+    "price": "-110"
    },
-   "extra_profit_per_100": 10.63,
-   "implied_gap_pts": 4.6
+   "extra_profit_per_100": 19.09,
+   "implied_gap_pts": 4.8
   },
   {
    "sport": "NHL",
@@ -128,6 +128,24 @@
     "price": "+225"
    },
    "extra_profit_per_100": 55,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "South Alabama Jaguars @ Appalachian St Mountaineers",
+   "commence_time": "2027-01-02T18:00:00Z",
+   "market": "h2h",
+   "bet": "South Alabama Jaguars moneyline",
+   "books_compared": 5,
+   "best": {
+    "book": "BetRivers",
+    "price": "+220"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+180"
+   },
+   "extra_profit_per_100": 40,
    "implied_gap_pts": 4.5
   },
   {
@@ -149,40 +167,22 @@
    "implied_gap_pts": 4.5
   },
   {
-   "sport": "NHL",
-   "game": "Nashville Predators @ Carolina Hurricanes",
-   "commence_time": "2027-01-03T00:10:00Z",
-   "market": "spreads",
-   "bet": "Nashville Predators +1.5",
-   "books_compared": 5,
+   "sport": "College Basketball",
+   "game": "Auburn Tigers @ Texas A&M Aggies",
+   "commence_time": "2027-01-03T01:30:00Z",
+   "market": "h2h",
+   "bet": "Texas A&M Aggies moneyline",
+   "books_compared": 6,
    "best": {
     "book": "FanDuel",
-    "price": "+116"
+    "price": "-176"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-103"
+    "price": "-215"
    },
-   "extra_profit_per_100": 18.91,
-   "implied_gap_pts": 4.4
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Alabama Crimson Tide @ Mississippi St Bulldogs",
-   "commence_time": "2027-01-02T23:00:00Z",
-   "market": "spreads",
-   "bet": "Alabama Crimson Tide -1.5",
-   "books_compared": 4,
-   "best": {
-    "book": "BetMGM",
-    "price": "+105"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-113"
-   },
-   "extra_profit_per_100": 16.5,
-   "implied_gap_pts": 4.3
+   "extra_profit_per_100": 10.31,
+   "implied_gap_pts": 4.5
   }
  ]
 }
