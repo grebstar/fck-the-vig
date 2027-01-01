@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T16:18:27.387Z",
- "odds_generated_at": "2027-01-01T16:18:10.565Z",
+ "generated_at": "2027-01-01T16:39:33.300Z",
+ "odds_generated_at": "2027-01-01T16:39:10.114Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
@@ -23,6 +23,24 @@
    "implied_gap_pts": 4.2
   },
   {
+   "sport": "College Basketball",
+   "game": "Gardner-Webb Bulldogs @ Winthrop Eagles",
+   "commence_time": "2027-01-01T19:00:00Z",
+   "market": "h2h",
+   "bet": "Winthrop Eagles moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-225"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-275"
+   },
+   "extra_profit_per_100": 8.08,
+   "implied_gap_pts": 4.1
+  },
+  {
    "sport": "NHL",
    "game": "Philadelphia Flyers @ San Jose Sharks",
    "commence_time": "2027-01-01T21:10:00Z",
@@ -39,24 +57,6 @@
    },
    "extra_profit_per_100": 15.66,
    "implied_gap_pts": 3.8
-  },
-  {
-   "sport": "College Football",
-   "game": "Iowa State Cyclones @ LSU Tigers",
-   "commence_time": "2027-01-03T00:30:00Z",
-   "market": "h2h",
-   "bet": "Iowa State Cyclones moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "DraftKings",
-    "price": "+225"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "+190"
-   },
-   "extra_profit_per_100": 35,
-   "implied_gap_pts": 3.7
   },
   {
    "sport": "NFL",
@@ -96,24 +96,6 @@
   },
   {
    "sport": "College Basketball",
-   "game": "Gardner-Webb Bulldogs @ Winthrop Eagles",
-   "commence_time": "2027-01-01T19:00:00Z",
-   "market": "h2h",
-   "bet": "Winthrop Eagles moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-230"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-275"
-   },
-   "extra_profit_per_100": 7.12,
-   "implied_gap_pts": 3.6
-  },
-  {
-   "sport": "College Basketball",
    "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
    "commence_time": "2027-01-01T19:00:00Z",
    "market": "h2h",
@@ -136,7 +118,7 @@
    "commence_time": "2027-01-01T21:10:00Z",
    "market": "spreads",
    "bet": "San Jose Sharks -1.5",
-   "books_compared": 6,
+   "books_compared": 5,
    "best": {
     "book": "DraftKings",
     "price": "+210"
@@ -150,13 +132,31 @@
   },
   {
    "sport": "College Football",
-   "game": "Ohio Bobcats @ North Dakota State Bison",
-   "commence_time": "2027-01-02T21:30:00Z",
-   "market": "spreads",
-   "bet": "North Dakota State Bison -10.5",
-   "books_compared": 3,
+   "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
+   "commence_time": "2027-01-01T17:10:00Z",
+   "market": "totals",
+   "bet": "Under 44.5",
+   "books_compared": 5,
    "best": {
     "book": "FanDuel",
+    "price": "+100"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-115"
+   },
+   "extra_profit_per_100": 13.04,
+   "implied_gap_pts": 3.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Canisius Golden Griffins @ Marist Red Foxes",
+   "commence_time": "2027-01-01T19:00:00Z",
+   "market": "spreads",
+   "bet": "Marist Red Foxes -13.5",
+   "books_compared": 5,
+   "best": {
+    "book": "theScore Bet",
     "price": "+100"
    },
    "worst": {
