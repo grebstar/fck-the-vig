@@ -1,9 +1,45 @@
 {
- "generated_at": "2027-01-02T14:18:26.500Z",
- "odds_generated_at": "2027-01-02T14:18:06.891Z",
+ "generated_at": "2027-01-02T16:18:29.368Z",
+ "odds_generated_at": "2027-01-02T16:18:04.485Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
+  {
+   "sport": "College Basketball",
+   "game": "Southern Jaguars @ Texas Southern Tigers",
+   "commence_time": "2027-01-02T22:00:00Z",
+   "market": "h2h",
+   "bet": "Texas Southern Tigers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-155"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-195"
+   },
+   "extra_profit_per_100": 13.24,
+   "implied_gap_pts": 5.3
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Middle Tennessee Blue Raiders @ Kennesaw St Owls",
+   "commence_time": "2027-01-02T19:00:00Z",
+   "market": "h2h",
+   "bet": "Kennesaw St Owls moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-215"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-275"
+   },
+   "extra_profit_per_100": 10.15,
+   "implied_gap_pts": 5.1
+  },
   {
    "sport": "College Basketball",
    "game": "Dayton Flyers @ Davidson Wildcats",
@@ -23,22 +59,112 @@
    "implied_gap_pts": 5.1
   },
   {
+   "sport": "NHL",
+   "game": "Toronto Maple Leafs @ San Jose Sharks",
+   "commence_time": "2027-01-03T00:10:00Z",
+   "market": "spreads",
+   "bet": "Toronto Maple Leafs -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "DraftKings",
+    "price": "+170"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "+140"
+   },
+   "extra_profit_per_100": 30,
+   "implied_gap_pts": 4.6
+  },
+  {
    "sport": "College Basketball",
-   "game": "South Alabama Jaguars @ Appalachian St Mountaineers",
-   "commence_time": "2027-01-02T18:00:00Z",
-   "market": "h2h",
-   "bet": "Appalachian St Mountaineers moneyline",
+   "game": "Southern Jaguars @ Texas Southern Tigers",
+   "commence_time": "2027-01-02T22:00:00Z",
+   "market": "spreads",
+   "bet": "Texas Southern Tigers -3.5",
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-230"
+    "price": "+100"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "-120"
+   },
+   "extra_profit_per_100": 16.67,
+   "implied_gap_pts": 4.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Missouri Tigers @ Arkansas Razorbacks",
+   "commence_time": "2027-01-02T21:00:00Z",
+   "market": "h2h",
+   "bet": "Missouri Tigers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "Hard Rock Bet",
+    "price": "+300"
+   },
+   "worst": {
+    "book": "FanDuel",
+    "price": "+240"
+   },
+   "extra_profit_per_100": 60,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "West Georgia Wolves @ Bellarmine Knights",
+   "commence_time": "2027-01-02T19:00:00Z",
+   "market": "h2h",
+   "bet": "Bellarmine Knights moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-135"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-295"
+    "price": "-162"
    },
-   "extra_profit_per_100": 9.58,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 12.34,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Missouri Tigers @ Arkansas Razorbacks",
+   "commence_time": "2027-01-02T21:00:00Z",
+   "market": "h2h",
+   "bet": "Arkansas Razorbacks moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "FanDuel",
+    "price": "-300"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-385"
+   },
+   "extra_profit_per_100": 7.36,
+   "implied_gap_pts": 4.4
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Delaware St Hornets @ Coppin St Eagles",
+   "commence_time": "2027-01-02T22:00:00Z",
+   "market": "spreads",
+   "bet": "Coppin St Eagles -1.5",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-105"
+   },
+   "worst": {
+    "book": "Hard Rock Bet",
+    "price": "-125"
+   },
+   "extra_profit_per_100": 15.24,
+   "implied_gap_pts": 4.3
   },
   {
    "sport": "College Basketball",
@@ -49,140 +175,14 @@
    "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-195"
+    "price": "-185"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-245"
+    "price": "-225"
    },
-   "extra_profit_per_100": 10.46,
-   "implied_gap_pts": 4.9
-  },
-  {
-   "sport": "NHL",
-   "game": "New Jersey Devils @ Los Angeles Kings",
-   "commence_time": "2027-01-03T02:10:00Z",
-   "market": "spreads",
-   "bet": "Los Angeles Kings +1.5",
-   "books_compared": 3,
-   "best": {
-    "book": "BetMGM",
-    "price": "-235"
-   },
-   "worst": {
-    "book": "Hard Rock Bet",
-    "price": "-300"
-   },
-   "extra_profit_per_100": 9.22,
-   "implied_gap_pts": 4.9
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Ohio Bobcats @ Bowling Green Falcons",
-   "commence_time": "2027-01-02T19:00:00Z",
-   "market": "h2h",
-   "bet": "Bowling Green Falcons moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-121"
-   },
-   "extra_profit_per_100": 17.36,
-   "implied_gap_pts": 4.8
-  },
-  {
-   "sport": "College Basketball",
-   "game": "East Carolina Pirates @ UAB Blazers",
-   "commence_time": "2027-01-02T19:00:00Z",
-   "market": "h2h",
-   "bet": "UAB Blazers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-280"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-360"
-   },
-   "extra_profit_per_100": 7.93,
-   "implied_gap_pts": 4.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Ohio Bobcats @ Bowling Green Falcons",
-   "commence_time": "2027-01-02T19:00:00Z",
-   "market": "h2h",
-   "bet": "Ohio Bobcats moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "Hard Rock Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "theScore Bet",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Indiana St Sycamores @ Illinois St Redbirds",
-   "commence_time": "2027-01-02T22:00:00Z",
-   "market": "spreads",
-   "bet": "Illinois St Redbirds -12.5",
-   "books_compared": 6,
-   "best": {
-    "book": "BetRivers",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Northern Arizona Lumberjacks @ Idaho State Bengals",
-   "commence_time": "2027-01-02T23:00:00Z",
-   "market": "spreads",
-   "bet": "Idaho State Bengals +2.5",
-   "books_compared": 4,
-   "best": {
-    "book": "theScore Bet",
-    "price": "+100"
-   },
-   "worst": {
-    "book": "FanDuel",
-    "price": "-120"
-   },
-   "extra_profit_per_100": 16.67,
-   "implied_gap_pts": 4.5
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Indiana St Sycamores @ Illinois St Redbirds",
-   "commence_time": "2027-01-02T22:00:00Z",
-   "market": "spreads",
-   "bet": "Indiana St Sycamores +12.5",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-102"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-122"
-   },
-   "extra_profit_per_100": 16.07,
-   "implied_gap_pts": 4.5
+   "extra_profit_per_100": 9.61,
+   "implied_gap_pts": 4.3
   }
  ]
 }
