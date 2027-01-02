@@ -1,44 +1,62 @@
 {
- "generated_at": "2027-01-02T06:18:24.249Z",
- "odds_generated_at": "2027-01-02T06:18:03.697Z",
+ "generated_at": "2027-01-02T08:18:23.720Z",
+ "odds_generated_at": "2027-01-02T08:18:02.727Z",
  "window_hours": 36,
  "note": "Same bet, same line, sportsbooks only (exchanges excluded). extra_profit_per_100 = profit on a $100 bet at the best price minus at the worst price; implied_gap_pts = difference in implied win probability (percentage points), used for ranking. Prices beyond +/-400 are skipped.",
  "gaps": [
   {
    "sport": "College Basketball",
-   "game": "Grambling St Tigers @ Prairie View Panthers",
-   "commence_time": "2027-01-02T22:30:00Z",
+   "game": "New Hampshire Wildcats @ UMass Lowell River Hawks",
+   "commence_time": "2027-01-02T17:00:00Z",
    "market": "h2h",
-   "bet": "Grambling St Tigers moneyline",
-   "books_compared": 4,
+   "bet": "UMass Lowell River Hawks moneyline",
+   "books_compared": 6,
    "best": {
-    "book": "FanDuel",
-    "price": "-166"
+    "book": "DraftKings",
+    "price": "-216"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-220"
+    "price": "-335"
    },
-   "extra_profit_per_100": 14.79,
-   "implied_gap_pts": 6.3
+   "extra_profit_per_100": 16.45,
+   "implied_gap_pts": 8.7
   },
   {
    "sport": "College Basketball",
-   "game": "Grambling St Tigers @ Prairie View Panthers",
-   "commence_time": "2027-01-02T22:30:00Z",
+   "game": "New Hampshire Wildcats @ UMass Lowell River Hawks",
+   "commence_time": "2027-01-02T17:00:00Z",
    "market": "h2h",
-   "bet": "Prairie View Panthers moneyline",
-   "books_compared": 4,
+   "bet": "New Hampshire Wildcats moneyline",
+   "books_compared": 6,
    "best": {
     "book": "BetRivers",
-    "price": "+175"
+    "price": "+250"
    },
    "worst": {
-    "book": "FanDuel",
-    "price": "+138"
+    "book": "DraftKings",
+    "price": "+177"
    },
-   "extra_profit_per_100": 37,
-   "implied_gap_pts": 5.7
+   "extra_profit_per_100": 73,
+   "implied_gap_pts": 7.5
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Boston Univ. Terriers @ Lehigh Mountain Hawks",
+   "commence_time": "2027-01-02T19:00:00Z",
+   "market": "h2h",
+   "bet": "Boston Univ. Terriers moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-175"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-230"
+   },
+   "extra_profit_per_100": 13.66,
+   "implied_gap_pts": 6.1
   },
   {
    "sport": "College Basketball",
@@ -46,7 +64,7 @@
    "commence_time": "2027-01-03T00:00:00Z",
    "market": "spreads",
    "bet": "Jacksonville Dolphins +5.5",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "DraftKings",
     "price": "-108"
@@ -77,58 +95,22 @@
    "implied_gap_pts": 5.7
   },
   {
-   "sport": "College Basketball",
-   "game": "North Carolina Central Eagles @ Norfolk St Spartans",
-   "commence_time": "2027-01-02T19:00:00Z",
-   "market": "h2h",
-   "bet": "Norfolk St Spartans moneyline",
-   "books_compared": 5,
-   "best": {
-    "book": "theScore Bet",
-    "price": "-290"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-400"
-   },
-   "extra_profit_per_100": 9.48,
-   "implied_gap_pts": 5.6
-  },
-  {
-   "sport": "College Basketball",
-   "game": "Miss Valley St Delta Devils @ Alabama St Hornets",
-   "commence_time": "2027-01-02T21:00:00Z",
+   "sport": "NHL",
+   "game": "New Jersey Devils @ Los Angeles Kings",
+   "commence_time": "2027-01-03T02:10:00Z",
    "market": "spreads",
-   "bet": "Miss Valley St Delta Devils +3.5",
-   "books_compared": 6,
+   "bet": "New Jersey Devils -1.5",
+   "books_compared": 4,
    "best": {
-    "book": "BetMGM",
-    "price": "-105"
+    "book": "DraftKings",
+    "price": "+230"
    },
    "worst": {
     "book": "Hard Rock Bet",
-    "price": "-130"
+    "price": "+180"
    },
-   "extra_profit_per_100": 18.32,
-   "implied_gap_pts": 5.3
-  },
-  {
-   "sport": "College Basketball",
-   "game": "South Alabama Jaguars @ Appalachian St Mountaineers",
-   "commence_time": "2027-01-02T18:00:00Z",
-   "market": "h2h",
-   "bet": "Appalachian St Mountaineers moneyline",
-   "books_compared": 6,
-   "best": {
-    "book": "FanDuel",
-    "price": "-220"
-   },
-   "worst": {
-    "book": "BetRivers",
-    "price": "-286"
-   },
-   "extra_profit_per_100": 10.48,
-   "implied_gap_pts": 5.3
+   "extra_profit_per_100": 50,
+   "implied_gap_pts": 5.4
   },
   {
    "sport": "College Basketball",
@@ -136,7 +118,7 @@
    "commence_time": "2027-01-03T00:00:00Z",
    "market": "spreads",
    "bet": "Abilene Christian Wildcats -5.5",
-   "books_compared": 4,
+   "books_compared": 5,
    "best": {
     "book": "BetRivers",
     "price": "+110"
@@ -150,39 +132,57 @@
   },
   {
    "sport": "College Basketball",
-   "game": "New Hampshire Wildcats @ UMass Lowell River Hawks",
-   "commence_time": "2027-01-02T17:00:00Z",
+   "game": "South Alabama Jaguars @ Appalachian St Mountaineers",
+   "commence_time": "2027-01-02T18:00:00Z",
    "market": "h2h",
-   "bet": "UMass Lowell River Hawks moneyline",
-   "books_compared": 5,
+   "bet": "Appalachian St Mountaineers moneyline",
+   "books_compared": 6,
    "best": {
     "book": "theScore Bet",
-    "price": "-300"
+    "price": "-225"
    },
    "worst": {
     "book": "BetRivers",
-    "price": "-400"
+    "price": "-286"
    },
-   "extra_profit_per_100": 8.33,
-   "implied_gap_pts": 5
+   "extra_profit_per_100": 9.47,
+   "implied_gap_pts": 4.9
   },
   {
    "sport": "College Basketball",
-   "game": "Miss Valley St Delta Devils @ Alabama St Hornets",
-   "commence_time": "2027-01-02T21:00:00Z",
-   "market": "spreads",
-   "bet": "Alabama St Hornets -3.5",
+   "game": "Bucknell Bison @ Navy Midshipmen",
+   "commence_time": "2027-01-02T19:00:00Z",
+   "market": "h2h",
+   "bet": "Bucknell Bison moneyline",
    "books_compared": 6,
    "best": {
-    "book": "BetRivers",
-    "price": "+105"
+    "book": "Hard Rock Bet",
+    "price": "+130"
    },
    "worst": {
-    "book": "BetMGM",
-    "price": "-115"
+    "book": "FanDuel",
+    "price": "+108"
    },
-   "extra_profit_per_100": 18.04,
-   "implied_gap_pts": 4.7
+   "extra_profit_per_100": 22,
+   "implied_gap_pts": 4.6
+  },
+  {
+   "sport": "College Basketball",
+   "game": "Bucknell Bison @ Navy Midshipmen",
+   "commence_time": "2027-01-02T19:00:00Z",
+   "market": "h2h",
+   "bet": "Navy Midshipmen moneyline",
+   "books_compared": 6,
+   "best": {
+    "book": "theScore Bet",
+    "price": "-130"
+   },
+   "worst": {
+    "book": "BetRivers",
+    "price": "-157"
+   },
+   "extra_profit_per_100": 13.23,
+   "implied_gap_pts": 4.6
   }
  ]
 }
